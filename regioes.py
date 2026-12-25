@@ -27,7 +27,7 @@ TERMOS = {
  azerbaijan azerbaijao balkans balcas""",
 "Europa central (grandes)": """germany german alemanha alemao alemania berlin berlim merz france french franca frances macron paris united-kingdom britain british reino-unido britanico london londres
  starmer italy italian italia italiano rome roma meloni spain spanish espanha espanhol espana madrid netherlands dutch holanda belgium belgica austria switzerland suica
- europe europa european europeu european-union uniao-europeia brussels bruxelas vatican vaticano""",
+ europe europa european europeu pope pontiff leao-14 leon-xiv papa-leao european-union uniao-europeia brussels bruxelas vatican vaticano""",
 "Índia e Sul da Ásia": """india indian indiano modi new-delhi delhi mumbai pakistan paquistao bangladesh sri-lanka nepal bhutan maldives afghanistan afeganistao taliban""",
 "China e Leste da Ásia": """china chinese chines xi-jinping beijing pequim shanghai hong-kong taiwan japan japanese japao tokyo toquio korea coreia corea seoul seul pyongyang mongolia""",
 "Sudeste Asiático e Oceania": """indonesia indonesian vietnam vietna thailand tailandia philippines filipinas malaysia malasia singapore singapura myanmar mianmar cambodia camboja laos asean
@@ -50,12 +50,17 @@ for r, t in TERMOS.items():
     ts = sorted({x.replace("-", " ") for x in t.split()}, key=len, reverse=True)
     _RE[r] = re.compile(r"(?<![a-z0-9])(" + "|".join(_flex(x) for x in ts) + r")(?![a-z0-9])")
 
-DESENV = re.compile(r"(?<![a-z])(" + "|".join("""health vaccin hospital school educat universit student women girls startup innovat solar renewable energy infrastructure railway
- agricultur farmer invest growth econom trade export technolog launch build electri water climate conservation scholarship literacy
- saude vacina escola educac educaci universidad mulher mujer nina inovac innovaci energia infraestrutura infraestructura ferrovia agricult invers investiment crescimento
- crecimiento comerci exporta tecnolog inaugur sante ecole femme eau croissance""".split()) + ")")
-CRISE = re.compile(r"(?<![a-z])(" + "|".join("""kill dead death attack war bomb murder massacre coup clash rebel militia terror kidnap gunm strike shot famine violence
- morto morte mata ataque guerra bomba golpe milicia sequestro fome violencia muert asesin tiroteo secuestr hambre tue mort attaque""".split()) + ")")
+_L = r"(?<![a-z])(?:"
+DESENV = re.compile(_L + "|".join("""health(?:care)? vaccin\\w+ hospitals? schools? education universit\\w+ scholarships? literacy startups? innovation solar renewables? wind-farm infrastructure railway
+ agricultur\\w+ farmers? investments? gdp inflation economy economic exports? trade-deal jobs unemployment tourism minerals refinery climate-finance conservation women-s gender-equality maternal malaria polio ebola
+ saude vacina\\w* escolas? educacao universidades? inovacao energia-solar renovav\\w+ infraestrutura ferrovia agricultura investimentos? pib inflacao economia exporta\\w+ emprego desemprego turismo
+ salud vacunas? hospital(?:es)? escuelas? educacion innovacion energia infraestructura ferrocarril inversion(?:es)? inflacion empleo desempleo exportaciones turismo litio mercosur
+ sante ecoles? economie investissements? croissance agriculture""".split()).replace("-", r"[\s\-\u2019']") + r")(?![a-z])")
+RUIDO = re.compile(_L + "|".join("""football soccer nba nfl cricket tennis boxing boxeo futbol futebol afcon champions-league gol goles liga knicks celebrity influencer singer actress actor cantante cantor atriz concert album series-tv
+ horoscop\\w+ loteria euromillones sorteo lottery quiniela receta recipe chocaron choco accidente-de-transito car-crash break-ins stolen robbery asalto robo parricidio femicidio cuchilladas apunalad\\w+ apuñal\\w+
+ clima-hoy pronostico alerta-naranja alerta-meteorologica temblor-hoy dolar-blue dolar-hoy a-cuanto-cotiza santa claus papa-noel promoted quiz crossword podcast obituary netflix streaming harry-potter""".split()).replace("-", r"[\s\-]") + r")(?![a-z])")
+CRISE = re.compile(r"(?<![a-z])(" + "|".join("""kill dead death attack war bomb murder massacre coup clash rebel militia terror kidnap gunm strike shot famine violence flood landslide stampede murder earthquake
+ morto morte matam mata mortos avalanche ataque guerra bomba golpe milicia sequestro fome violencia muert asesin tiroteo secuestr hambre inundaci terremoto enchente tue mort attaque""".split()) + ")")
 
 def regioes(titulo, resumo=""):
     """Regiões citadas, da mais forte para a mais fraca (título vale 3x)."""
@@ -63,7 +68,11 @@ def regioes(titulo, resumo=""):
     p = {r: 3 * len(rx.findall(a)) + min(2, len(rx.findall(b))) for r, rx in _RE.items()}
     return [r for r, v in sorted(p.items(), key=lambda x: -x[1]) if v]
 
-def pegada(texto):
-    t = limpar(texto)
-    d, c = len(DESENV.findall(t)), len(CRISE.findall(t))
-    return "desenvolvimento" if d and d > c else "crise" if c else "geral"
+def pegada(titulo, resto=""):
+    t, r = limpar(titulo), limpar(resto)
+    d, c = 2 * len(DESENV.findall(t)) + len(DESENV.findall(r)), 2 * len(CRISE.findall(t)) + len(CRISE.findall(r))
+    return "desenvolvimento" if d >= 2 and d > c else "crise" if c and c >= d else "geral"
+
+def ruido(titulo, link=""):
+    """Esporte, celebridade, crime local, serviço: não entra nas vagas do dia."""
+    return bool(RUIDO.search(limpar(titulo)) or re.search(r"/(deportes?|sports?|espectaculos|show|gente|lifestyle|loterias|policiales|seguridad|promoted|video[s]?|entertainment|horoscopo|recetas|sociedad|el-jalapeno|esporte)/", link))

@@ -7,7 +7,7 @@ import xml.etree.ElementTree as ET
 import feedparser
 from sklearn.cluster import AgglomerativeClustering
 from sklearn.feature_extraction.text import TfidfVectorizer
-from regioes import TERMOS, limpar, regioes, pegada
+from regioes import TERMOS, limpar, regioes, pegada, ruido
 
 BAHIA = dt.timezone(dt.timedelta(hours=-3))
 SATURADAS = {"Estados Unidos", "Europa central (grandes)"}
@@ -51,12 +51,12 @@ def coletar(fontes, horas, agora):
     itens, saude, vistos = [], [], set()
     with cf.ThreadPoolExecutor(12) as ex:
         for f, ents, erro in ex.map(baixar, fontes):
-            n = 0
+            n, limite = 0, int(f.get('horas') or horas)
             for pos, e in enumerate(ents):
                 quando = e.get("published_parsed") or e.get("updated_parsed")
                 if not quando: continue
                 q = dt.datetime.fromtimestamp(calendar.timegm(quando), dt.timezone.utc)
-                if not dt.timedelta(hours=-3) <= agora - q <= dt.timedelta(hours=horas): continue
+                if not dt.timedelta(hours=-3) <= agora - q <= dt.timedelta(hours=limite): continue
                 t, link = texto(e.get("title")), e.get("link", "")
                 if len(t) < 15: continue
                 n += 1
@@ -77,7 +77,37 @@ def agrupar(itens, corte=0.72):
     rot = AgglomerativeClustering(n_clusters=None, distance_threshold=corte, metric="cosine", linkage="average").fit_predict(X.toarray())
     g = {}
     for i, r in zip(itens, rot): g.setdefault(r, []).append(i)
-    return list(g.values())
+    return juntar_idiomas(list(g.values()))
+
+def sinais(grupo):
+    """Nomes próprios e números do título: servem para casar a mesma história em línguas diferentes."""
+    s = set()
+    for i in grupo:
+        pal = i["titulo"].split()
+        for k, p in enumerate(pal):
+            q = re.sub(r"[^a-z0-9]", "", limpar(p))
+            if (q.isdigit() and int(q) > 12 and q not in ("2025", "2026", "2027")) or (k and p[:1].isupper() and len(q) >= 5): s.add(q[:7])
+    return s
+
+def juntar_idiomas(gs):
+    sig = [sinais(g) for g in gs]
+    regs = [next((i["regioes"][0] for i in g if i["regioes"]), "") for g in gs]
+    freq = {}
+    for s in sig:
+        for t in s: freq[t] = freq.get(t, 0) + 1
+    pai = list(range(len(gs)))
+    def raiz(x):
+        while pai[x] != x: x = pai[x]
+        return x
+    for a in range(len(gs)):
+        for b in range(a):
+            if regs[a] != regs[b] or not regs[a]: continue
+            comum = [t for t in sig[a] & sig[b] if freq[t] <= 25]
+            forte = sum(freq[t] <= 8 for t in comum)
+            if len(comum) >= 3 or (len(comum) == 2 and forte >= 1 and min(len(sig[a]), len(sig[b])) <= 6): pai[raiz(a)] = raiz(b)
+    out = {}
+    for k, g in enumerate(gs): out.setdefault(raiz(k), []).extend(g)
+    return list(out.values())
 
 def resumir(grupo, agora):
     marcas = sorted({i["marca"] for i in grupo})
@@ -89,7 +119,7 @@ def resumir(grupo, agora):
     idade = min((agora - dt.datetime.fromisoformat(i["quando"])).total_seconds() / 3600 for i in grupo)
     destaque = max(0, 1 - principal["pos"] / 20)
     return {"titulo": principal["titulo"], "resumo": principal["resumo"], "regiao": regs[0] if regs else "Sem país definido", "regioes": regs[:3],
-            "tipo": pegada(" ".join(i["titulo"] + " " + i["resumo"][:200] for i in grupo)),
+            "tipo": pegada(principal["titulo"], principal["resumo"][:300]), "ruido": sum(ruido(i["titulo"], i["link"]) for i in grupo) * 2 >= len(grupo),
             "n_veiculos": len(marcas), "veiculos": marcas,
             "locais": len({i["local"] for i in grupo}),
             "nota": round(3 * len(marcas) + 1.5 * len({i["local"] for i in grupo}) + 2 * destaque + max(0, 1 - idade / 24), 2),
@@ -100,10 +130,10 @@ def montar(h, agora):
     dia = agora.astimezone(BAHIA).weekday()
     usados = set()
     def pega(filtro, n=3, chave=lambda x: x["nota"]):
-        out = sorted((x for x in h if id(x) not in usados and filtro(x)), key=chave, reverse=True)[:n]
+        out = sorted((x for x in h if id(x) not in usados and not x["ruido"] and filtro(x)), key=chave, reverse=True)[:n]
         usados.update(id(x) for x in out); return out
     af = lambda x: x["regiao"] == "África"
-    dev = lambda x: x["nota"] + (4 if x["tipo"] == "desenvolvimento" else -3 if x["tipo"] == "crise" else 0)
+    dev = lambda x: x["nota"] + (7 if x["tipo"] == "desenvolvimento" else 0) + (0 if len(x["regioes"]) > 1 or x["n_veiculos"] > 1 else -1)
     am = lambda x: x["regiao"] == "América do Sul"
     rod = RODIZIO[dia]
     v = {"nao_ignorar": [x for x in pega(lambda x: x["n_veiculos"] >= 3)],
@@ -118,7 +148,7 @@ def main():
     itens, saude = coletar(fontes, a.horas, agora)
     hist = sorted((resumir(g, agora) for g in agrupar(itens)), key=lambda x: -x["nota"])
     vagas, rod = montar(hist, agora)
-    por_regiao = {r: [x for x in hist if x["regiao"] == r][:8] for r in TERMOS}
+    por_regiao = {r: [x for x in hist if x["regiao"] == r and not x["ruido"]][:10] for r in TERMOS}
     cont = {r: sum(x["regiao"] == r for x in hist) for r in TERMOS}
     hora = agora.astimezone(BAHIA)
     os.makedirs(a.saida, exist_ok=True)
