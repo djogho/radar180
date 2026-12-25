@@ -1,0 +1,104 @@
+regiao,veiculo,url,origem
+Mundo,BBC World,https://feeds.bbci.co.uk/news/world/rss.xml,inicial
+Mundo,The Guardian,https://www.theguardian.com/world/rss,inicial
+Mundo,Al Jazeera,https://www.aljazeera.com/xml/rss/all.xml,inicial
+Mundo,Deutsche Welle,https://rss.dw.com/rdf/rss-en-world,inicial
+Mundo,France 24,https://www.france24.com/en/rss,inicial
+Mundo,New York Times,https://rss.nytimes.com/services/xml/rss/nyt/World.xml,inicial
+Mundo,NPR,https://feeds.npr.org/1004/rss.xml,inicial
+Mundo,Euronews,https://www.euronews.com/rss,inicial
+Mundo,ONU News,https://news.un.org/feed/subscribe/pt/news/all/rss.xml,inicial
+Mundo,Global Voices,https://globalvoices.org/feed/,inicial
+Brasil,BBC News Brasil,https://feeds.bbci.co.uk/portuguese/rss.xml,inicial
+Brasil,DW Brasil,https://rss.dw.com/rdf/rss-br-all,inicial
+Brasil,RFI Brasil,https://www.rfi.fr/br/rss,inicial
+Brasil,Folha Mundo,https://feeds.folha.uol.com.br/mundo/rss091.xml,inicial
+Brasil,g1 Mundo,https://g1.globo.com/rss/g1/mundo/,inicial
+África,Africanews,https://www.africanews.com/feed/rss,inicial
+África,AllAfrica,https://allafrica.com/tools/headlines/rdf/latest/headlines.rdf,inicial
+África,AllAfrica Negócios,https://allafrica.com/tools/headlines/rdf/business/headlines.rdf,inicial
+África,AllAfrica Mulheres,https://allafrica.com/tools/headlines/rdf/women/headlines.rdf,inicial
+África,AllAfrica Saúde,https://allafrica.com/tools/headlines/rdf/health/headlines.rdf,inicial
+África,AllAfrica Educação,https://allafrica.com/tools/headlines/rdf/education/headlines.rdf,inicial
+África,BBC Africa,https://feeds.bbci.co.uk/news/world/africa/rss.xml,inicial
+África,The Guardian África,https://www.theguardian.com/world/africa/rss,inicial
+África,France 24 África,https://www.france24.com/en/africa/rss,inicial
+África,RFI Afrique,https://www.rfi.fr/fr/afrique/rss,inicial
+África,ONU News África,https://news.un.org/feed/subscribe/en/news/region/africa/feed/rss.xml,inicial
+África,The Conversation Africa,https://theconversation.com/africa/articles.atom,inicial
+África,African Arguments,https://africanarguments.org/feed,inicial
+África,African Business,https://african.business/feed,inicial
+África,How we made it in Africa,https://www.howwemadeitinafrica.com/feed,inicial
+África,Techpoint Africa,https://techpoint.africa/feed/,inicial
+África,Daily Maverick (África do Sul),https://www.dailymaverick.co.za/dmrss/,inicial
+África,Premium Times (Nigéria),https://www.premiumtimesng.com/feed,inicial
+África,Club of Mozambique,https://clubofmozambique.com/feed/,inicial
+América do Sul,MercoPress,https://en.mercopress.com/rss/,inicial
+América do Sul,Buenos Aires Times,https://www.batimes.com.ar/feed,inicial
+América do Sul,Buenos Aires Herald,https://buenosairesherald.com/feed,inicial
+América do Sul,Infobae,https://www.infobae.com/arc/outboundfeeds/rss/,inicial
+América do Sul,Clarín,https://www.clarin.com/rss/lo-ultimo/,inicial
+América do Sul,El País América,https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/america/portada,inicial
+América do Sul,BBC Mundo,https://feeds.bbci.co.uk/mundo/rss.xml,inicial
+América do Sul,ABC Color (Paraguai),https://www.abc.com.py/arc/outboundfeeds/rss/,inicial
+América do Sul,El Tiempo (Colômbia),https://www.eltiempo.com/rss/mundo_latinoamerica.xml,inicial
+América do Sul,NODAL,https://www.nodal.am/feed/,inicial
+"México, América Central e Caribe",La Jornada,https://www.jornada.com.mx/rss/edicion.xml,inicial
+"México, América Central e Caribe",Mexico News Daily,https://mexiconewsdaily.com/feed/,inicial
+"México, América Central e Caribe",Haitian Times,https://haitiantimes.com/feed/,inicial
+Canadá,CBC,https://www.cbc.ca/webfeed/rss/rss-canada,inicial
+Canadá,Global News,https://globalnews.ca/canada/feed/,inicial
+Europa além do centro,Notes from Poland,https://notesfrompoland.com/feed/,inicial
+Europa além do centro,Balkan Insight,https://balkaninsight.com/feed/,inicial
+Europa além do centro,Kyiv Independent,https://kyivindependent.com/news-archive/rss/,inicial
+Europa além do centro,ERR News (Estônia),https://news.err.ee/rss,inicial
+Europa central (grandes),Politico Europe,https://www.politico.eu/feed/,inicial
+Índia e Sul da Ásia,The Hindu,https://www.thehindu.com/news/national/feeder/default.rss,inicial
+Índia e Sul da Ásia,Indian Express,https://indianexpress.com/section/india/feed/,inicial
+Índia e Sul da Ásia,Dawn (Paquistão),https://www.dawn.com/feeds/home,inicial
+China e Leste da Ásia,South China Morning Post,https://www.scmp.com/rss/91/feed,inicial
+China e Leste da Ásia,Nikkei Asia,https://asia.nikkei.com/rss/feed/nar,inicial
+Sudeste Asiático e Oceania,The Diplomat,https://thediplomat.com/feed/,inicial
+Sudeste Asiático e Oceania,RNZ Pacific,https://www.rnz.co.nz/rss/pacific.xml,inicial
+Oriente Médio,Middle East Eye,https://www.middleeasteye.net/rss,inicial
+Oriente Médio,Times of Israel,https://www.timesofisrael.com/feed/,inicial
+Mundo,Washington Post,http://www.washingtonpost.com/rss/homepage,feedly
+Mundo,The Independent,http://www.independent.co.uk/news/world/rss,feedly
+África,Sudan Tribune,https://sudantribune.com/feed/,feedly
+Mundo,Los Angeles Times,http://feeds.latimes.com/latimes/news/nationworld/world,feedly
+Mundo,HuffPost,http://www.huffingtonpost.com/feeds/verticals/world/index.xml,feedly
+África,NPR África,http://www.npr.org/rss/rss.php?id=1126,feedly
+América do Sul,Clarín Política,http://www.clarin.com/rss/politica/,feedly
+América do Sul,Clarín Economía,http://www.clarin.com/rss/economia/,feedly
+Europa central (grandes),Der Spiegel Economia,http://www.spiegel.de/wirtschaft/index.rss,feedly
+Europa central (grandes),Der Spiegel Política,"http://www.spiegel.de/schlagzeilen/rss/0,5291,20,00.xml",feedly
+América do Sul,La Tercera (Chile),https://www.latercera.com/arcio/rss/,feedly
+Mundo,Financial Times,http://www.ft.com/rss/world,feedly
+África,Financial Times África,http://www.ft.com/rss/world/africa,feedly
+Estados Unidos,The Guardian EUA,http://www.guardian.co.uk/world/usa/rss,feedly
+"México, América Central e Caribe",La Nación (Costa Rica),http://www.nacion.com/Generales/RSS/EdicionRss.aspx?section=portada,feedly
+Mundo,El País em inglês,https://feeds.elpais.com/mrss-s/pages/ep/site/english.elpais.com/portada,feedly
+Mundo,El País,https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada,feedly
+Europa central (grandes),Le Monde,"http://www.lemonde.fr/rss/sequence/0,2-3208,1-0,0.xml",feedly
+China e Leste da Ásia,Yonhap (Coreia do Sul),https://en.yna.co.kr/RSS/news.xml,feedly
+Mundo,Le Monde diplomatique em inglês,http://mondediplo.com/backend,feedly
+Mundo,Le Monde diplomatique,http://www.monde-diplomatique.fr/recents.xml,feedly
+Mundo,Newsweek,http://www.newsweek.com/rss,feedly
+Estados Unidos,Sky News EUA,http://news.sky.com/feeds/rss/us.xml,feedly
+Mundo,AFP,https://www.afp.com/en/rss.xml,feedly
+Europa central (grandes),L'Express,http://www.lexpress.fr/rss/alaune.xml,feedly
+Mundo,Europa Press,http://www.europapress.es/rss/rss.aspx?ult=1,feedly
+Mundo,New York Times Capa,http://www.nytimes.com/services/xml/rss/nyt/HomePage.xml,feedly
+África,New York Times África,http://www.nytimes.com/services/xml/rss/nyt/Africa.xml,feedly
+América do Sul,La Nación (Argentina),http://contenidos.lanacion.com.ar/herramientas/rss-origen=2,feedly
+Mundo,NBC News,http://feeds.nbcnews.com/feeds/worldnews,feedly
+Mundo,ABC News,http://feeds.abcnews.com/abcnews/internationalheadlines,feedly
+América do Sul,Todo Noticias (Argentina),http://tn.com.ar/rss.xml,feedly
+Mundo,Associated Press,https://feedx.pw/rss/ap.xml,feedly
+Índia e Sul da Ásia,Daily Sun (Bangladesh),http://www.daily-sun.com/rss.xml,feedly
+Índia e Sul da Ásia,The Daily Star (Bangladesh),http://www.thedailystar.net/latest/rss/rss.xml,feedly
+Europa central (grandes),Le Figaro,http://www.lefigaro.fr/rss/figaro_une.xml,feedly
+Europa além do centro,Expresso (Portugal),http://feeds.feedburner.com/expresso-geral,feedly
+Europa além do centro,Radio Free Europe,http://www.rferl.org/api/,feedly
+Europa central (grandes),The Telegraph,http://www.telegraph.co.uk/rss,feedly
+África,The Namibian,http://www.namibian.com.na/rssfeed.php,feedly

@@ -1,0 +1,31 @@
+name: Radar 180
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["*.py", "fontes.csv", "requirements.txt", ".github/**"]
+  schedule:            # horário UTC; Bahia = UTC-3
+    - cron: "12 8 * * *"    # 5h12
+    - cron: "12 14 * * *"   # 11h12
+    - cron: "12 20 * * *"   # 17h12
+permissions:
+  contents: write
+concurrency: radar
+jobs:
+  radar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -r requirements.txt
+      - run: python radar.py
+      - name: Salvar a pauta
+        run: |
+          git config user.name "radar180"
+          git config user.email "radar180@users.noreply.github.com"
+          git add -A pauta
+          git commit -m "Pauta $(TZ=America/Bahia date '+%d/%m %Hh%M')" || exit 0
+          git pull --rebase
+          git push
