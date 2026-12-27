@@ -1,6 +1,6 @@
 {
- "gerado": "2026-12-27T11:23-03:00",
- "noticias_lidas": 1576,
+ "gerado": "2026-12-27T12:19-03:00",
+ "noticias_lidas": 1569,
  "historias": 1238,
  "rodizio_do_dia": "Índia e Sul da Ásia",
  "vagas": {
@@ -14,7 +14,7 @@
     ],
     "tipo": "crise",
     "ruido": false,
-    "n_veiculos": 12,
+    "n_veiculos": 14,
     "veiculos": [
      "Al Jazeera",
      "BBC",
@@ -24,13 +24,15 @@
      "Financial Times",
      "France 24",
      "La Jornada",
+     "Le Monde",
+     "NPR",
      "New York Times",
      "South China Morning Post",
      "The Guardian",
      "Washington Post"
     ],
-    "locais": 4,
-    "nota": 44.97,
+    "locais": 5,
+    "nota": 52.49,
     "links": [
      {
       "veiculo": "BBC World",
@@ -38,14 +40,9 @@
       "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
      },
      {
-      "veiculo": "France 24",
-      "titulo": "Hezbollah commander killed near Beirut",
-      "link": "https://www.france24.com/en/hezbollah-commander-killed-near-beirut"
-     },
-     {
-      "veiculo": "Deutsche Welle",
-      "titulo": "Israel hits east Lebanon after strike kills Hezbollah leader",
-      "link": "https://www.dw.com/en/israel-hits-east-lebanon-after-strike-kills-hezbollah-leader/a-80300556?maca=en-rss-en-world-4025-rdf"
+      "veiculo": "NPR",
+      "titulo": "Israel kills Hezbollah military chief in major attack in Lebanon",
+      "link": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon"
      },
      {
       "veiculo": "Financial Times",
@@ -53,24 +50,96 @@
       "link": "https://www.ft.com/content/9d0b3304-8b2e-4b7b-ba77-d8d7afdf9363"
      },
      {
+      "veiculo": "Deutsche Welle",
+      "titulo": "Israel hits east Lebanon after strike kills Hezbollah leader",
+      "link": "https://www.dw.com/en/israel-hits-east-lebanon-after-strike-kills-hezbollah-leader/a-80300556?maca=en-rss-en-world-4025-rdf"
+     },
+     {
+      "veiculo": "France 24",
+      "titulo": "Hezbollah commander killed near Beirut",
+      "link": "https://www.france24.com/en/hezbollah-commander-killed-near-beirut"
+     },
+     {
+      "veiculo": "Al Jazeera",
+      "titulo": "Jerusalem Daily: Israel kills a Hezbollah leader as protests in Tel Aviv in",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/jerusalem-daily-israel-kills-a-hezbollah-leader-as-protests-in-tel-aviv-in?traffic_source=rss"
+     },
+     {
       "veiculo": "Washington Post",
       "titulo": "Israel targets senior Hezbollah commander in strike on Beirut suburb",
       "link": "https://www.washingtonpost.com/world/2026/12/26/israel-targets-senior-hezbollah-commander-strike-beirut-suburb/"
      },
      {
-      "veiculo": "Al Jazeera",
-      "titulo": "Hezbollah commander’s killing thrusts Lebanon into new round of uncertainty",
-      "link": "https://www.aljazeera.com/features/2026/12/27/hezbollah-commanders-killing-thrusts-lebanon-into-new-round-of-uncertainty?traffic_source=rss"
-     },
-     {
       "veiculo": "New York Times",
       "titulo": "Israel Targets Senior Hezbollah Leader in Lebanon",
       "link": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-hezbollah-lebanon.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Israeli Protest Against New Government Turns Violent As Eisenkot Warns Against Incitement",
+    "resumo": "Thousands of Israelis have gathered for the latest anti-government protests, with some clashing with police and blocking Tel Aviv's main highway.",
+    "regiao": "Oriente Médio",
+    "regioes": [
+     "Oriente Médio"
+    ],
+    "tipo": "crise",
+    "ruido": false,
+    "n_veiculos": 10,
+    "veiculos": [
+     "Euronews",
+     "Expresso (Portugal)",
+     "Folha Mundo",
+     "HuffPost",
+     "La Tercera (Chile)",
+     "Latinus (México)",
+     "NPR",
+     "New York Times",
+     "Observador (Portugal)",
+     "South China Morning Post"
+    ],
+    "locais": 6,
+    "nota": 41.78,
+    "links": [
+     {
+      "veiculo": "HuffPost",
+      "titulo": "Israeli Protest Against New Government Turns Violent As Eisenkot Warns Against Incitement",
+      "link": "https://www.huffpost.com/entry/israeli-protest-against-new-government-turns-violent-as-eisenkot-warns-against-incitement_n_6b307c8fe4b08ac840958932"
      },
      {
-      "veiculo": "Dawn (Paquistão)",
-      "titulo": "Israeli military kills Hezbollah commander, group says",
-      "link": "https://www.dawn.com/news/2054124/israeli-military-kills-hezbollah-commander-group-says"
+      "veiculo": "Latinus (México)",
+      "titulo": "Protestas contra el nuevo gobierno de Israel dejan 31 policías heridos; Netanyahu llama a seguir \"luchando\"",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b312c7d32ae455eba00fd941089ef33&url=https%3a%2f%2flatinus.us%2fmundo%2f2026%2f12%2f27%2fprotestas-contra-el-nuevo-gobierno-de-israel-dejan-31-policias-heridos-netanyahu-llama-a-seguir-luchando-186433.html&c=13118586712123357090&mkt=es-mx"
+     },
+     {
+      "veiculo": "NPR",
+      "titulo": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
+      "link": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement"
+     },
+     {
+      "veiculo": "Folha Mundo",
+      "titulo": "Em novo protesto em Israel, Netanyahu acusa Eisenkot de agir sob ordens de árabes",
+      "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/em-novo-protesto-em-israel-netanyahu-acusa-eisenkot-de-agir-sob-ordens-de-arabes.shtml"
+     },
+     {
+      "veiculo": "Euronews",
+      "titulo": "At least 31 police officers injured as anti-government protests continue in Israel",
+      "link": "https://www.euronews.com/2026/12/27/at-least-31-police-officers-injured-as-anti-government-protests-continue-in-israel"
+     },
+     {
+      "veiculo": "New York Times",
+      "titulo": "What to Know About the Anti-Government Protests in Israel",
+      "link": "https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html"
+     },
+     {
+      "veiculo": "Expresso (Portugal)",
+      "titulo": "Cem detidos em Telavive após protesto convocado por Netanyahu contra Governo de Eisenkot",
+      "link": "https://expresso.pt/medio-oriente/2026-12-27-cem-detidos-em-telavive-apos-protesto-convocado-por-netanyahu-contra-governo-de-eisenkot-03c89d72"
+     },
+     {
+      "veiculo": "Expresso (Portugal)",
+      "titulo": "Netanyahu volta a mobilizar apoiantes contra Eisenkot: confrontos em Telavive deixam cinco polícias feridos",
+      "link": "https://expresso.pt/medio-oriente/2026-12-26-netanyahu-volta-a-mobilizar-apoiantes-contra-eisenkot-confrontos-em-telavive-deixam-cinco-policias-feridos-b3b99b04"
      }
     ]
    },
@@ -83,10 +152,8 @@
     ],
     "tipo": "crise",
     "ruido": false,
-    "n_veiculos": 10,
+    "n_veiculos": 8,
     "veiculos": [
-     "ABC Color (Paraguai)",
-     "Clarín",
      "Deutsche Welle",
      "Expresso (Portugal)",
      "Folha Mundo",
@@ -97,7 +164,7 @@
      "g1 Mundo"
     ],
     "locais": 4,
-    "nota": 38.98,
+    "nota": 32.97,
     "links": [
      {
       "veiculo": "Folha Mundo",
@@ -120,14 +187,14 @@
       "link": "https://g1.globo.com/mundo/noticia/2026/12/27/israel-lanca-onda-de-ataques-no-libano-apos-matar-comandante-do-hezbollah.ghtml"
      },
      {
-      "veiculo": "Latinus (México)",
-      "titulo": "Israel lanza oleada de ataques en el Líbano tras agresión mortal contra el jefe del Estado Mayor de Hezbolá",
-      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b311f8228ba45aab03c448fd0959bc4&url=https%3a%2f%2flatinus.us%2fmundo%2f2026%2f12%2f27%2fisrael-lanza-oleada-de-ataques-en-el-libano-tras-agresion-mortal-contra-el-jefe-del-estado-mayor-de-hezbola-186431.html&c=9051289486967631347&mkt=es-mx"
-     },
-     {
       "veiculo": "RFI Brasil",
       "titulo": "Após trégua de Natal, Hezbollah retoma protestos no Líbano e bloqueia acesso ao aeroporto de Beirute",
       "link": "https://www.rfi.fr/br/mundo/20261226-ap%C3%B3s-tr%C3%A9gua-de-natal-hezbollah-retoma-protestos-no-l%C3%ADbano-e-bloqueia-acesso-ao-aeroporto-de-beirute"
+     },
+     {
+      "veiculo": "Latinus (México)",
+      "titulo": "Israel lanza oleada de ataques en el Líbano tras agresión mortal contra el jefe del Estado Mayor de Hezbolá",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b312c7d32ae455eba00fd941089ef33&url=https%3a%2f%2flatinus.us%2fmundo%2f2026%2f12%2f27%2fisrael-lanza-oleada-de-ataques-en-el-libano-tras-agresion-mortal-contra-el-jefe-del-estado-mayor-de-hezbola-186431.html&c=9051289486967631347&mkt=es-mx"
      },
      {
       "veiculo": "Todo Noticias (Argentina)",
@@ -135,12 +202,14 @@
       "link": "https://tn.com.ar/internacional/2026/12/27/israel-confirmo-la-muerte-de-un-jefe-militar-de-hezbollah-en-un-bombardeo-e-intensifico-los-ataques-en-el-libano/"
      },
      {
-      "veiculo": "Clarín",
-      "titulo": "Un alto mando militar de Hezbollah murió en un bombardeo de Israel y El Líbano denuncia una \"escalada\" de los ataques",
-      "link": "https://www.clarin.com/mundo/alto-mando-militar-hezbollah-murio-bombardeo-israel-libano-denuncia-escalada-ataques_0_HLLC78AYVo.html"
+      "veiculo": "Expresso (Portugal)",
+      "titulo": "Israel anuncia ataque contra alto responsável militar do Hezbollah no Líbano",
+      "link": "https://expresso.pt/medio-oriente/conflito/2026-12-26-israel-anuncia-ataque-contra-alto-responsavel-militar-do-hezbollah-no-libano-9d103195"
      }
     ]
-   },
+   }
+  ],
+  "africa": [
    {
     "titulo": "Cairo condemns Lake Chad attack that killed 56 Chadian soldiers",
     "resumo": "Egypt has condemned a terrorist attack on Chadian troops in the Lake Chad region, which Chad’s army says killed 56 soldiers and wounded 145. The army blamed Boko Haram for the attack on a military patrol near the border with Niger on Thursday. Army spokesman General Chanane Issakha Acheikh said on national television that three […] The post Cairo condemns Lake Chad attack that killed 56 Chadian so",
@@ -163,7 +232,7 @@
      "RFI"
     ],
     "locais": 2,
-    "nota": 32.4,
+    "nota": 32.37,
     "links": [
      {
       "veiculo": "Daily News Egypt",
@@ -171,14 +240,14 @@
       "link": "https://dailynewsegypt.com/2026/12/26/cairo-condemns-lake-chad-attack-that-killed-56-chadian-soldiers/"
      },
      {
+      "veiculo": "France 24 África",
+      "titulo": "Boko Haram attacks kill 56 in Chad",
+      "link": "https://www.france24.com/en/boko-haram-attacks-kill-56-in-chad"
+     },
+     {
       "veiculo": "Jeune Afrique",
       "titulo": "Tchad : 56 soldats tués dans des combats contre Boko Haram",
       "link": "https://www.jeuneafrique.com/1874113/politique/tchad-56-soldats-tues-dans-des-combats-contre-boko-haram/"
-     },
-     {
-      "veiculo": "NPR",
-      "titulo": "Boko Haram attack kills dozens of Chadian soldiers",
-      "link": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers"
      },
      {
       "veiculo": "RFI Afrique",
@@ -186,9 +255,9 @@
       "link": "https://www.rfi.fr/fr/afrique/20261226-tchad-des-hommages-aux-soldats-tchadiens-apr%C3%A8s-les-affrontements-meurtriers-contre-boko-haram"
      },
      {
-      "veiculo": "ABC News",
-      "titulo": "An attack by Boko Haram killed 56 Chadian soldiers; some 200 militia members also died",
-      "link": "https://abcnews.com/International/wireStory/attack-boko-haram-killed-56-chadian-soldiers-200-139184059"
+      "veiculo": "NPR",
+      "titulo": "Boko Haram attack kills dozens of Chadian soldiers",
+      "link": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers"
      },
      {
       "veiculo": "BBC World",
@@ -196,9 +265,9 @@
       "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss"
      },
      {
-      "veiculo": "France 24",
-      "titulo": "Boko Haram attacks kill 56 in Chad",
-      "link": "https://www.france24.com/en/boko-haram-attacks-kill-56-in-chad"
+      "veiculo": "ABC News",
+      "titulo": "An attack by Boko Haram killed 56 Chadian soldiers; some 200 militia members also died",
+      "link": "https://abcnews.com/International/wireStory/attack-boko-haram-killed-56-chadian-soldiers-200-139184059"
      },
      {
       "veiculo": "MyJoyOnline (Gana)",
@@ -206,9 +275,7 @@
       "link": "https://www.myjoyonline.com/chad-president-deby-says-boko-haram-militants-who-killed-56-fled-to-niger/"
      }
     ]
-   }
-  ],
-  "africa": [
+   },
    {
     "titulo": "More than 7,000 dead in DR Congo Ebola outbreak, government data shows",
     "resumo": "Congo's Ebola outbreak has killed more than 7,000 people, according to government data.",
@@ -229,17 +296,12 @@
      "Sky News"
     ],
     "locais": 2,
-    "nota": 26.78,
+    "nota": 26.74,
     "links": [
      {
       "veiculo": "Sky News",
       "titulo": "More than 7,000 dead in DR Congo Ebola outbreak, government data shows",
       "link": "https://news.sky.com/story/more-than-7000-dead-in-dr-congo-ebola-outbreak-government-data-shows-13627472"
-     },
-     {
-      "veiculo": "Africanews",
-      "titulo": "Beni clinic faces attempted arson amid DR Congo Ebola outbreak",
-      "link": "http://www.africanews.com/2026/12/27/beni-clinic-faces-attempted-arson-amid-dr-congo-ebola-outbreak/"
      },
      {
       "veiculo": "France 24 África",
@@ -248,13 +310,13 @@
      },
      {
       "veiculo": "Africanews",
-      "titulo": "Ebola deaths top 7,000 in DR Congo as violence hinders response",
-      "link": "http://www.africanews.com/2026/12/26/ebola-deaths-top-7000-in-dr-congo-as-violence-hinders-response/"
+      "titulo": "Beni clinic faces attempted arson amid DR Congo Ebola outbreak",
+      "link": "http://www.africanews.com/2026/12/27/beni-clinic-faces-attempted-arson-amid-dr-congo-ebola-outbreak/"
      },
      {
-      "veiculo": "Al Jazeera",
-      "titulo": "Nurse survives DR Congo clinic attack as Ebola cases soar",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/nurse-survives-dr-congo-clinic-attack-as-ebola-cases-soar?traffic_source=rss"
+      "veiculo": "Africanews",
+      "titulo": "Ebola deaths top 7,000 in DR Congo as violence hinders response",
+      "link": "http://www.africanews.com/2026/12/26/ebola-deaths-top-7000-in-dr-congo-as-violence-hinders-response/"
      },
      {
       "veiculo": "Deutsche Welle",
@@ -265,6 +327,11 @@
       "veiculo": "ABC News",
       "titulo": "Death toll in Congo's Ebola outbreak surpasses 7,000 people",
       "link": "https://abcnews.com/International/wireStory/death-toll-congos-ebola-outbreak-surpasses-7000-people-139184347"
+     },
+     {
+      "veiculo": "Al Jazeera",
+      "titulo": "Nurse survives DR Congo clinic attack as Ebola cases soar",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/nurse-survives-dr-congo-clinic-attack-as-ebola-cases-soar?traffic_source=rss"
      },
      {
       "veiculo": "MyJoyOnline (Gana)",
@@ -291,7 +358,7 @@
      "g1 Mundo"
     ],
     "locais": 4,
-    "nota": 23.44,
+    "nota": 23.3,
     "links": [
      {
       "veiculo": "Africanews",
@@ -319,53 +386,12 @@
       "link": "https://www.scmp.com/news/world/africa/article/3379420/20-women-killed-second-nigeria-stampede-during-christmas-food-distribution-officials"
      }
     ]
-   },
-   {
-    "titulo": "Tragedia en Nigeria: nueva estampida deja 11 muertos y varios lesionados durante evento navideño",
-    "resumo": "Los dos hechos previos dejaron al menos 40 víctimas mortales en el país; las autoridades informaron que el accidente ocurrió tras la concentración de personas en la residencia de un empresario que ent ...",
-    "regiao": "África",
-    "regioes": [
-     "África"
-    ],
-    "tipo": "crise",
-    "ruido": false,
-    "n_veiculos": 4,
-    "veiculos": [
-     "ABC Color (Paraguai)",
-     "Al Jazeera",
-     "Latinus (México)",
-     "Sky News"
-    ],
-    "locais": 3,
-    "nota": 19.34,
-    "links": [
-     {
-      "veiculo": "Latinus (México)",
-      "titulo": "Tragedia en Nigeria: nueva estampida deja 11 muertos y varios lesionados durante evento navideño",
-      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b311f8228ba45aab03c448fd0959bc4&url=https%3a%2f%2flatinus.us%2fmundo%2f2026%2f12%2f27%2ftragedia-en-nigeria-nueva-estampida-deja-11-muertos-y-varios-lesionados-durante-evento-navideno-186430.html&c=6981072853873792590&mkt=es-mx"
-     },
-     {
-      "veiculo": "Sky News",
-      "titulo": "Almost 40 people killed in crushes in Nigeria",
-      "link": "https://news.sky.com/story/almost-40-people-killed-in-crushes-in-nigeria-13627546"
-     },
-     {
-      "veiculo": "Al Jazeera",
-      "titulo": "Crowd crushes at Christmas charity events kill dozens in Nigeria",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/crowd-crushes-at-christmas-charity-events-kill-dozens-in-nigeria?traffic_source=rss"
-     },
-     {
-      "veiculo": "ABC Color (Paraguai)",
-      "titulo": "Al menos 11 muertos en Nigeria por una nueva estampida tras otras dos con 40 muertos",
-      "link": "https://www.abc.com.py/internacionales/2026/12/27/al-menos-11-muertos-en-nigeria-por-una-nueva-estampida-tras-otras-dos-con-40-muertos/"
-     }
-    ]
    }
   ],
   "america_do_sul": [
    {
-    "titulo": "Ola de calor en Bolivia deja 13 muertos; temperaturas superan los 40 grados por fenómeno de El Niño",
-    "resumo": "Entre las víctimas hay dos mayores de 90 años, una persona en situación de calle y otra con problemas de insuficiencia renal ...",
+    "titulo": "Ola de calor asociada al Niño deja 13 muertos en dos regiones en Bolivia mientras que en La Paz las lluvias causan la muerte de 9 personas",
+    "resumo": "Varios países sudamericanos están sufriendo las consecuencias mortales de fenómenos meteorológicos vinculados a El Niño, entre ellos Bolivia.",
     "regiao": "América do Sul",
     "regioes": [
      "América do Sul"
@@ -382,13 +408,8 @@
      "Observador (Portugal)"
     ],
     "locais": 4,
-    "nota": 26.99,
+    "nota": 26.75,
     "links": [
-     {
-      "veiculo": "Latinus (México)",
-      "titulo": "Ola de calor en Bolivia deja 13 muertos; temperaturas superan los 40 grados por fenómeno de El Niño",
-      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b311f8228ba45aab03c448fd0959bc4&url=https%3a%2f%2flatinus.us%2flatam%2f2026%2f12%2f27%2fola-de-calor-en-bolivia-deja-13-muertos-temperaturas-superan-los-40-grados-por-fenomeno-de-el-nino-186434.html&c=6557446751254991255&mkt=es-mx"
-     },
      {
       "veiculo": "BBC Mundo",
       "titulo": "Ola de calor asociada al Niño deja 13 muertos en dos regiones en Bolivia mientras que en La Paz las lluvias causan la muerte de 9 personas",
@@ -405,14 +426,19 @@
       "link": "https://www.france24.com/en/el-nino-to-persist-well-into-2027"
      },
      {
-      "veiculo": "La Tercera (Chile)",
-      "titulo": "Autoridades reportan al menos 13 fallecidos en medio de ola de calor por El Niño en Bolivia",
-      "link": "https://www.latercera.com/mundo/noticia/autoridades-reportan-al-menos-13-fallecidos-en-medio-de-ola-de-calor-por-el-nino-en-bolivia/"
+      "veiculo": "Latinus (México)",
+      "titulo": "Ola de calor en Bolivia deja 13 muertos; temperaturas superan los 40 grados por fenómeno de El Niño",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b312c7d32ae455eba00fd941089ef33&url=https%3a%2f%2flatinus.us%2flatam%2f2026%2f12%2f27%2fola-de-calor-en-bolivia-deja-13-muertos-temperaturas-superan-los-40-grados-por-fenomeno-de-el-nino-186434.html&c=6557446751254991255&mkt=es-mx"
      },
      {
       "veiculo": "Expresso (Portugal)",
       "titulo": "Calor extremo associado ao El Niño causa 13 mortos em três dias na Bolívia",
       "link": "https://expresso.pt/internacional/2026-12-27-calor-extremo-associado-ao-el-nino-causa-13-mortos-em-tres-dias-na-bolivia-b9eb7fe3"
+     },
+     {
+      "veiculo": "La Tercera (Chile)",
+      "titulo": "Autoridades reportan al menos 13 fallecidos en medio de ola de calor por El Niño en Bolivia",
+      "link": "https://www.latercera.com/mundo/noticia/autoridades-reportan-al-menos-13-fallecidos-en-medio-de-ola-de-calor-por-el-nino-en-bolivia/"
      },
      {
       "veiculo": "Observador (Portugal)",
@@ -422,8 +448,8 @@
     ]
    },
    {
-    "titulo": "Lluvias en Esmeraldas dejan 17 fallecidos por deslizamientos en Esmeraldas - Diario La Hora",
-    "resumo": "Lluvias en Esmeraldas dejan 17 fallecidos por deslizamientos en Esmeraldas Diario La Hora",
+    "titulo": "Javier Milei y sus medidas, EN VIVO: Karina Milei y una comitiva oficial evalúan el impacto de El Niño en Corrientes",
+    "resumo": "La secretaria de la Presidente visita junto a Diego Santilli y los ministros Monteoliva y Presti a las zonas inundadas en medio del fenómeno climático que afecta a toda la región. Todas las novedades del Gobierno, minuto a minuto.",
     "regiao": "América do Sul",
     "regioes": [
      "América do Sul"
@@ -432,63 +458,52 @@
     "ruido": false,
     "n_veiculos": 4,
     "veiculos": [
-     "BBC",
-     "El Tiempo (Colômbia)",
-     "La Hora (Equador)",
-     "Latinus (México)"
+     "Clarín",
+     "Infobae",
+     "La Nación (Argentina)",
+     "Todo Noticias (Argentina)"
     ],
-    "locais": 2,
-    "nota": 17.86,
+    "locais": 1,
+    "nota": 16.5,
     "links": [
      {
-      "veiculo": "La Hora (Equador)",
-      "titulo": "Lluvias en Esmeraldas dejan 17 fallecidos por deslizamientos en Esmeraldas - Diario La Hora",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQeXFFT240UGhmWk9CVjBSZzV0SlhWTGUxQnc4TGh5STZHQmsySGJDRWRST3hmemdrbm5XTExQUjByU1g5OEJ6MXo3bkJSbjQzMnZJTnpnbmR1bzR6Tld0ODlwNHVxTmRaREktMnVBUzVXRjZ0QVp6RktDTjRzWHEtWkYxZEF0WmtEUFl4dFRETGNWVklzbFEtclBURWdJbjFCN3R1ZU5aTmdwa0hoVlZHaUpPczRoaTdqNElvcWRpUnJyUW9O?oc=5"
+      "veiculo": "Clarín Política",
+      "titulo": "Javier Milei y sus medidas, EN VIVO: Karina Milei y una comitiva oficial evalúan el impacto de El Niño en Corrientes",
+      "link": "https://www.clarin.com/politica/javier-milei-medidas-vivo-karina-milei-comitiva-oficial-evaluan-impacto-nino-corrientes_0_e7vpk1iVOZ.html"
      },
      {
-      "veiculo": "El Tiempo (Colômbia)",
-      "titulo": "Videos muestran la magnitud de las tragedias por lluvias en Ecuador, que ya dejan 17 muertos",
-      "link": "https://www.eltiempo.com/mundo/latinoamerica/videos-muestran-la-magnitud-de-las-tragedias-por-lluvias-en-ecuador-que-ya-dejan-17-muertos-3612005"
+      "veiculo": "La Nación (Argentina)",
+      "titulo": "Karina Milei visitó Corrientes: se complica la situación en las provincias del Litoral con las inundaciones que no dan tregua",
+      "link": "https://www.lanacion.com.ar/sociedad/karina-milei-visito-corrientes-se-complica-la-situacion-en-las-provincias-del-litoral-con-las-nid27122026/"
      },
      {
-      "veiculo": "La Hora (Equador)",
-      "titulo": "Lluvias dejan 24 ríos y esteros desbordados en Ecuador - Diario La Hora",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeXZzVXoySjZLM1Y5X2lQZDdjM1NEUnhHTzhDUUgwWmdzVThlTEJQNVpxN21DNERnYzVYZm40MDkwTFFINmJOQXk5Vkc4dDBpRWJOeVF0azMtTGw5VmtjanVQb0VwRkYxNm43Vnh1cjltSG9XRGFLYWNMWWV4LUFFUzNNMG5ZNVhXRENWeEFNVHRzOVlUOEwyUWhvLVB6VEVyeDd3SUg4RHl5eTRBcHNR?oc=5"
+      "veiculo": "Todo Noticias (Argentina)",
+      "titulo": "Acompañada de ministros, Karina Milei llegó a Corrientes para monitorear la situación de las zonas inundadas",
+      "link": "https://tn.com.ar/politica/2026/12/27/karina-milei-viaja-a-corrientes-junto-a-ministros-para-monitorear-la-situacion-de-las-zonas-inundadas/"
      },
      {
-      "veiculo": "BBC Mundo",
-      "titulo": "Al menos 17 muertos en Esmeraldas, Ecuador, tras lluvias intensas vinculadas a El Niño",
-      "link": "https://www.bbc.com/mundo/articles/c9622zv2yyd0o?at_medium=RSS&at_campaign=rss"
+      "veiculo": "Infobae",
+      "titulo": "Karina Milei y varios ministros recorrieron las zonas inundadas: aseguraron que la asistencia nacional continuará",
+      "link": "https://www.infobae.com/politica/2026/12/27/karina-milei-y-varios-ministros-recorrieron-las-zonas-inundadas-aseguraron-que-la-asistencia-nacional-continuara/"
      },
      {
-      "veiculo": "Latinus (México)",
-      "titulo": "Las tormentas vinculadas a El Niño en Ecuador causan 18 fallecimientos; desde agosto suman 108 casos",
-      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b311f8228ba45aab03c448fd0959bc4&url=https%3a%2f%2flatinus.us%2flatam%2f2026%2f12%2f26%2flas-tormentas-vinculadas-a-el-nino-en-ecuador-causan-18-fallecimientos-desde-agosto-suman-108-casos-186427.html&c=6466203660002546902&mkt=es-mx"
+      "veiculo": "Clarín Política",
+      "titulo": "Javier Milei, EN VIVO: el Presidente envía a su hermana y una comitiva al Litoral para monitorear las inundaciones",
+      "link": "https://www.clarin.com/politica/javier-milei-vivo-juez-federal-declaro-inconstitucional-resolucion-prohibe-incluir-tasas-municipales-facturas-servicios_0_VzPh3RrtCs.html"
      },
      {
-      "veiculo": "La Hora (Equador)",
-      "titulo": "Lluvias por El Niño en Ecuador: al menos 106 fallecidos y 372.017 impactados - Diario La Hora",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNampMYmIybm40YU4ya3Q5Nk1fWFZXamRDbG0xQXZDS3Q2UHpKcXlkOW1HRkhEcC1VdTNFWWF4UlF4Nml5Vlo2ZFcyU1I4bm1qcElQMmNMQTNzUjQtdDk3OTRweklYQng0Uk9tbHBlTkVlSERTNmREeWNnOTdJU3QxMVB6dWNia2RUN2c4S1hySzFoVHpfNVc0eDBHQUtKTjM5ZVdfTlFYaDhPUlpyWVppWllyaEpPVEZHMVMxakpGMEhQeExWSzJodg?oc=5"
-     },
-     {
-      "veiculo": "La Hora (Equador)",
-      "titulo": "Esmeraldas: lluvias dejan 17 muertos y más de 25.800 afectados - Diario La Hora",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQ0RSSlNobzEwcm0tb0RnQkpuVnZOaHd1cXYyZE5aYXBIOF9VZzBVSFBhdF9aME5SUVpfODNoVy1Za19kQW5MY0ZxSHFTeWxsMXhFR3dsMzFwa1hoSFVtcmFMb2pfdFFmbHBUd3ZtY0JBWTl4T3ZNSGxTLUlTeVotaDM2MEVfNE04VEVjWnQ4TEgzbWtOM0thZUlyTjd5c3dOamJ5dFEtSU9aQUpFZnYtbzdZcnZSX2Jq?oc=5"
-     },
-     {
-      "veiculo": "La Hora (Equador)",
-      "titulo": "Disponen evacuación inmediata en zonas de alto riesgo de Esmeraldas por deslizamientos - Diario La Hora",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPQnpGekE3bU9BQVhNclB2M09kaHk0M2ZjekFXX19tSUY0ek5IbXhZRVJCZGNTdHhqd1lBNHhGUWUwVzUwSEpaaUsyUmxNZ1IzWmlpNElQUmxmbWF3ZVFPWTg3YWpCSTAweWIxTDBUSm5HUWlVcm1lajhSM3BpODhlQUFQaDI4VGlpV192XzdxNkI0bTJ3UnhNSE03d25Rb3lMYmtiYklpbWNVR3J3aVYtNVRRSjRyMlhndnQ4QktYMkJ0YVU0SWNvMVBuSGtOZWlsa0xMenliZw?oc=5"
+      "veiculo": "Infobae",
+      "titulo": "Karina Milei recorre las zonas inundadas por el fenómeno El Niño junto a varios ministros y los gobernadores de Corrientes y Chaco",
+      "link": "https://www.infobae.com/politica/2026/12/27/karina-milei-viajara-a-las-zonas-inundadas-por-el-fenomeno-el-nino-junto-a-varios-ministros/"
      }
     ]
    },
    {
-    "titulo": "El Gobierno camerunés confirma 20 muertos en la estampida previa al concierto de un rapero",
-    "resumo": "",
+    "titulo": "El presidente colombiano ordena bombardear una carretera construida por la guerrilla",
+    "resumo": "El presidente de Colombia, Abelardo de la Espriella, ha ordenado bombardear en la madrugada del domingo una carretera \"ilegal\" en el norte del departamento de Cauca que habría sido construida por la guerrilla de las Fuerzas Armadas Revolucionarias de Colombia.",
     "regiao": "América do Sul",
     "regioes": [
-     "América do Sul",
-     "Europa central (grandes)"
+     "América do Sul"
     ],
     "tipo": "crise",
     "ruido": false,
@@ -499,37 +514,22 @@
      "Infobae"
     ],
     "locais": 2,
-    "nota": 13.89,
+    "nota": 14.8,
     "links": [
      {
-      "veiculo": "ABC Color (Paraguai)",
-      "titulo": "El Gobierno camerunés confirma 20 muertos en la estampida previa al concierto de un rapero",
-      "link": "https://www.abc.com.py/internacionales/2026/12/27/el-gobierno-camerunes-confirma-20-muertos-en-la-estampida-previa-al-concierto-de-un-rapero/"
-     },
-     {
-      "veiculo": "Infobae",
-      "titulo": "Tragedia en Camerún: al menos nueve jóvenes murieron en una estampida antes de un concierto",
-      "link": "https://www.infobae.com/america/mundo/2026/12/27/tragedia-en-camerun-al-menos-nueve-jovenes-murieron-en-una-estampida-antes-de-un-concierto/"
-     },
-     {
       "veiculo": "Europa Press",
-      "titulo": "Al menos diez muertos y una docena de heridos en una estampida antes de un concierto en Camerún",
-      "link": "https://www.europapress.es/internacional/noticia-menos-diez-muertos-docena-heridos-estampida-antes-concierto-camerun-20261227141726.html"
+      "titulo": "El presidente colombiano ordena bombardear una carretera construida por la guerrilla",
+      "link": "https://www.europapress.es/internacional/noticia-presidente-colombiano-ordena-bombardear-carretera-construida-guerrilla-20261227155030.html"
      },
      {
       "veiculo": "Infobae",
-      "titulo": "El Gobierno camerunés confirma 20 muertos en la estampida previa al concierto de un rapero",
-      "link": "https://www.infobae.com/america/agencias/2026/12/27/el-gobierno-camerunes-confirma-20-muertos-en-la-estampida-previa-al-concierto-de-un-rapero/"
-     },
-     {
-      "veiculo": "Infobae",
-      "titulo": "Al menos diez muertos y una docena de heridos en una estampida antes de un concierto en Camerún",
-      "link": "https://www.infobae.com/america/agencias/2026/12/27/al-menos-diez-muertos-y-una-docena-de-heridos-en-una-estampida-antes-de-un-concierto-en-camerun/"
+      "titulo": "El presidente colombiano ordena bombardear una carretera construida por la guerrilla",
+      "link": "https://www.infobae.com/america/agencias/2026/12/27/el-presidente-colombiano-ordena-bombardear-una-carretera-construida-por-la-guerrilla/"
      },
      {
       "veiculo": "ABC Color (Paraguai)",
-      "titulo": "Al menos nueve muertas en una estampida en Camerún antes del concierto del rapero Tiakola",
-      "link": "https://www.abc.com.py/internacionales/2026/12/27/al-menos-nueve-muertas-en-una-estampida-en-camerun-antes-del-concierto-del-rapero-tiakola/"
+      "titulo": "De la Espriella ordena bombardear una carretera presuntamente construida por disidencias",
+      "link": "https://www.abc.com.py/internacionales/2026/12/27/de-la-espriella-ordena-bombardear-una-carretera-presuntamente-construida-por-disidencias/"
      }
     ]
    }
@@ -544,16 +544,15 @@
     ],
     "tipo": "crise",
     "ruido": false,
-    "n_veiculos": 5,
+    "n_veiculos": 4,
     "veiculos": [
-     "Al Jazeera",
      "BBC",
      "Dawn (Paquistão)",
      "France 24",
      "The Guardian"
     ],
     "locais": 2,
-    "nota": 20.85,
+    "nota": 17.72,
     "links": [
      {
       "veiculo": "France 24",
@@ -581,11 +580,6 @@
       "link": "https://www.dawn.com/news/2054128/indian-border-traders-fear-disruption-from-hasinas-promised-return"
      },
      {
-      "veiculo": "Al Jazeera",
-      "titulo": "Why Sheikh Hasina wants to return to Bangladesh despite a death sentence",
-      "link": "https://www.aljazeera.com/news/2026/12/27/why-sheikh-hasina-wants-to-return-to-bangladesh-despite-a-death-sentence?traffic_source=rss"
-     },
-     {
       "veiculo": "The Guardian",
       "titulo": "Bangladesh’s ousted PM Sheikh Hasina faces ‘immediate’ arrest if she returns Monday, prosecutor warns",
       "link": "https://www.theguardian.com/world/2026/dec/27/bangladesh-sheikh-hasina-return-immediate-arrest-prosecutor"
@@ -608,7 +602,7 @@
      "South China Morning Post"
     ],
     "locais": 3,
-    "nota": 16.2,
+    "nota": 16.07,
     "links": [
      {
       "veiculo": "ABC News",
@@ -628,8 +622,8 @@
     ]
    },
    {
-    "titulo": "What does Tamil Nadu government’s declaration of drought mean to farmers and other sections of society | Explained",
-    "resumo": "Tamil Nadu suffered a huge deficit in the rainfall during the Northeast monsoon, which ordinarily yields about 50% of the State’s annual rainfall",
+    "titulo": "Medical student arrested over AI-based morphing of women’s images",
+    "resumo": "Police seize laptop, tablet and mobile phone, say photographs of female students were stored in concealed folders and cloud storage",
     "regiao": "Índia e Sul da Ásia",
     "regioes": [
      "Índia e Sul da Ásia"
@@ -641,12 +635,12 @@
      "The Hindu"
     ],
     "locais": 1,
-    "nota": 7.09,
+    "nota": 6.59,
     "links": [
      {
       "veiculo": "The Hindu",
-      "titulo": "What does Tamil Nadu government’s declaration of drought mean to farmers and other sections of society | Explained",
-      "link": "https://www.thehindu.com/news/national/tamil-nadu/what-does-tamil-nadu-governments-declaration-of-drought-mean-to-farmers-and-other-sections-of-society-explained/article71861665.ece"
+      "titulo": "Medical student arrested over AI-based morphing of women’s images",
+      "link": "https://www.thehindu.com/news/national/telangana/kamineni-medical-student-arrested-over-alleged-ai-based-morphing-of-womens-images/article71861530.ece"
      }
     ]
    }
@@ -676,7 +670,7 @@
      "RFI"
     ],
     "locais": 2,
-    "nota": 32.4,
+    "nota": 32.37,
     "links": [
      {
       "veiculo": "Daily News Egypt",
@@ -684,14 +678,14 @@
       "link": "https://dailynewsegypt.com/2026/12/26/cairo-condemns-lake-chad-attack-that-killed-56-chadian-soldiers/"
      },
      {
+      "veiculo": "France 24 África",
+      "titulo": "Boko Haram attacks kill 56 in Chad",
+      "link": "https://www.france24.com/en/boko-haram-attacks-kill-56-in-chad"
+     },
+     {
       "veiculo": "Jeune Afrique",
       "titulo": "Tchad : 56 soldats tués dans des combats contre Boko Haram",
       "link": "https://www.jeuneafrique.com/1874113/politique/tchad-56-soldats-tues-dans-des-combats-contre-boko-haram/"
-     },
-     {
-      "veiculo": "NPR",
-      "titulo": "Boko Haram attack kills dozens of Chadian soldiers",
-      "link": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers"
      },
      {
       "veiculo": "RFI Afrique",
@@ -699,9 +693,9 @@
       "link": "https://www.rfi.fr/fr/afrique/20261226-tchad-des-hommages-aux-soldats-tchadiens-apr%C3%A8s-les-affrontements-meurtriers-contre-boko-haram"
      },
      {
-      "veiculo": "ABC News",
-      "titulo": "An attack by Boko Haram killed 56 Chadian soldiers; some 200 militia members also died",
-      "link": "https://abcnews.com/International/wireStory/attack-boko-haram-killed-56-chadian-soldiers-200-139184059"
+      "veiculo": "NPR",
+      "titulo": "Boko Haram attack kills dozens of Chadian soldiers",
+      "link": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers"
      },
      {
       "veiculo": "BBC World",
@@ -709,9 +703,9 @@
       "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss"
      },
      {
-      "veiculo": "France 24",
-      "titulo": "Boko Haram attacks kill 56 in Chad",
-      "link": "https://www.france24.com/en/boko-haram-attacks-kill-56-in-chad"
+      "veiculo": "ABC News",
+      "titulo": "An attack by Boko Haram killed 56 Chadian soldiers; some 200 militia members also died",
+      "link": "https://abcnews.com/International/wireStory/attack-boko-haram-killed-56-chadian-soldiers-200-139184059"
      },
      {
       "veiculo": "MyJoyOnline (Gana)",
@@ -740,17 +734,12 @@
      "Sky News"
     ],
     "locais": 2,
-    "nota": 26.78,
+    "nota": 26.74,
     "links": [
      {
       "veiculo": "Sky News",
       "titulo": "More than 7,000 dead in DR Congo Ebola outbreak, government data shows",
       "link": "https://news.sky.com/story/more-than-7000-dead-in-dr-congo-ebola-outbreak-government-data-shows-13627472"
-     },
-     {
-      "veiculo": "Africanews",
-      "titulo": "Beni clinic faces attempted arson amid DR Congo Ebola outbreak",
-      "link": "http://www.africanews.com/2026/12/27/beni-clinic-faces-attempted-arson-amid-dr-congo-ebola-outbreak/"
      },
      {
       "veiculo": "France 24 África",
@@ -759,13 +748,13 @@
      },
      {
       "veiculo": "Africanews",
-      "titulo": "Ebola deaths top 7,000 in DR Congo as violence hinders response",
-      "link": "http://www.africanews.com/2026/12/26/ebola-deaths-top-7000-in-dr-congo-as-violence-hinders-response/"
+      "titulo": "Beni clinic faces attempted arson amid DR Congo Ebola outbreak",
+      "link": "http://www.africanews.com/2026/12/27/beni-clinic-faces-attempted-arson-amid-dr-congo-ebola-outbreak/"
      },
      {
-      "veiculo": "Al Jazeera",
-      "titulo": "Nurse survives DR Congo clinic attack as Ebola cases soar",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/nurse-survives-dr-congo-clinic-attack-as-ebola-cases-soar?traffic_source=rss"
+      "veiculo": "Africanews",
+      "titulo": "Ebola deaths top 7,000 in DR Congo as violence hinders response",
+      "link": "http://www.africanews.com/2026/12/26/ebola-deaths-top-7000-in-dr-congo-as-violence-hinders-response/"
      },
      {
       "veiculo": "Deutsche Welle",
@@ -776,6 +765,11 @@
       "veiculo": "ABC News",
       "titulo": "Death toll in Congo's Ebola outbreak surpasses 7,000 people",
       "link": "https://abcnews.com/International/wireStory/death-toll-congos-ebola-outbreak-surpasses-7000-people-139184347"
+     },
+     {
+      "veiculo": "Al Jazeera",
+      "titulo": "Nurse survives DR Congo clinic attack as Ebola cases soar",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/nurse-survives-dr-congo-clinic-attack-as-ebola-cases-soar?traffic_source=rss"
      },
      {
       "veiculo": "MyJoyOnline (Gana)",
@@ -802,7 +796,7 @@
      "g1 Mundo"
     ],
     "locais": 4,
-    "nota": 23.44,
+    "nota": 23.3,
     "links": [
      {
       "veiculo": "Africanews",
@@ -832,38 +826,32 @@
     ]
    },
    {
-    "titulo": "Tragedia en Nigeria: nueva estampida deja 11 muertos y varios lesionados durante evento navideño",
-    "resumo": "Los dos hechos previos dejaron al menos 40 víctimas mortales en el país; las autoridades informaron que el accidente ocurrió tras la concentración de personas en la residencia de un empresario que ent ...",
+    "titulo": "Almost 40 people killed in crushes in Nigeria",
+    "resumo": "Almost 40 people have been killed in two crushes in Nigeria over the Christmas period.",
     "regiao": "África",
     "regioes": [
      "África"
     ],
     "tipo": "crise",
     "ruido": false,
-    "n_veiculos": 4,
+    "n_veiculos": 3,
     "veiculos": [
      "ABC Color (Paraguai)",
-     "Al Jazeera",
      "Latinus (México)",
      "Sky News"
     ],
     "locais": 3,
-    "nota": 19.34,
+    "nota": 16.2,
     "links": [
-     {
-      "veiculo": "Latinus (México)",
-      "titulo": "Tragedia en Nigeria: nueva estampida deja 11 muertos y varios lesionados durante evento navideño",
-      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b311f8228ba45aab03c448fd0959bc4&url=https%3a%2f%2flatinus.us%2fmundo%2f2026%2f12%2f27%2ftragedia-en-nigeria-nueva-estampida-deja-11-muertos-y-varios-lesionados-durante-evento-navideno-186430.html&c=6981072853873792590&mkt=es-mx"
-     },
      {
       "veiculo": "Sky News",
       "titulo": "Almost 40 people killed in crushes in Nigeria",
       "link": "https://news.sky.com/story/almost-40-people-killed-in-crushes-in-nigeria-13627546"
      },
      {
-      "veiculo": "Al Jazeera",
-      "titulo": "Crowd crushes at Christmas charity events kill dozens in Nigeria",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/crowd-crushes-at-christmas-charity-events-kill-dozens-in-nigeria?traffic_source=rss"
+      "veiculo": "Latinus (México)",
+      "titulo": "Tragedia en Nigeria: nueva estampida deja 11 muertos y varios lesionados durante evento navideño",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b312c7d32ae455eba00fd941089ef33&url=https%3a%2f%2flatinus.us%2fmundo%2f2026%2f12%2f27%2ftragedia-en-nigeria-nueva-estampida-deja-11-muertos-y-varios-lesionados-durante-evento-navideno-186430.html&c=6981072853873792590&mkt=es-mx"
      },
      {
       "veiculo": "ABC Color (Paraguai)",
@@ -889,7 +877,7 @@
      "The Telegraph"
     ],
     "locais": 2,
-    "nota": 14.25,
+    "nota": 14.21,
     "links": [
      {
       "veiculo": "The Telegraph",
@@ -909,42 +897,6 @@
     ]
    },
    {
-    "titulo": "Carnival Calabar: the history, bands and politics of Nigeria’s Christmas festival",
-    "resumo": "What started as a Caribbean carnival has become infused with local culture, storytelling, pageantry – and politics.",
-    "regiao": "África",
-    "regioes": [
-     "África",
-     "México, América Central e Caribe"
-    ],
-    "tipo": "geral",
-    "ruido": false,
-    "n_veiculos": 3,
-    "veiculos": [
-     "Daily Trust (Nigéria)",
-     "Premium Times (Nigéria)",
-     "The Conversation Africa"
-    ],
-    "locais": 1,
-    "nota": 13.18,
-    "links": [
-     {
-      "veiculo": "The Conversation Africa",
-      "titulo": "Carnival Calabar: the history, bands and politics of Nigeria’s Christmas festival",
-      "link": "https://theconversation.com/carnival-calabar-the-history-bands-and-politics-of-nigerias-christmas-festival-298512"
-     },
-     {
-      "veiculo": "Daily Trust (Nigéria)",
-      "titulo": "Stampedes: No Nigerian should die while receiving ‘help’ – Tinubu",
-      "link": "https://dailytrust.com/stampedes-no-nigerian-should-die-while-receiving-help-tinubu/"
-     },
-     {
-      "veiculo": "Premium Times (Nigéria)",
-      "titulo": "Tinubu orders probe into Calabar, Bauchi stampedes",
-      "link": "https://www.premiumtimesng.com/news/top-news/935038-tinubu-orders-probe-into-calabar-bauchi-stampedes.html"
-     }
-    ]
-   },
-   {
     "titulo": "El virus de ébola en el Congo, con 50 por ciento de letalidad: autoridades",
     "resumo": "Kinshasa. La epidemia de ébola causó 7 mil 21 muertes en la República Democrática del Congo de los 13 mil 946 casos confirmados, lo que representa una letalidad de 50 por ciento, informaron las autoridades sanitarias del país africano ayer a la Afp.",
     "regiao": "África",
@@ -959,7 +911,7 @@
      "g1 Mundo"
     ],
     "locais": 2,
-    "nota": 10.66,
+    "nota": 10.62,
     "links": [
      {
       "veiculo": "La Jornada",
@@ -988,7 +940,7 @@
      "g1 Mundo"
     ],
     "locais": 1,
-    "nota": 10.32,
+    "nota": 10.28,
     "links": [
      {
       "veiculo": "g1 Mundo",
@@ -1018,7 +970,7 @@
      "g1 Mundo"
     ],
     "locais": 1,
-    "nota": 9.89,
+    "nota": 9.85,
     "links": [
      {
       "veiculo": "Folha Mundo",
@@ -1046,7 +998,7 @@
      "Daily Maverick (África do Sul)"
     ],
     "locais": 1,
-    "nota": 7.57,
+    "nota": 7.53,
     "links": [
      {
       "veiculo": "Daily Maverick (África do Sul)",
@@ -1054,12 +1006,35 @@
       "link": "https://www.dailymaverick.co.za/article/2026-12-27-sa-athletics-mourns-death-of-elite-sprinter-clarence-munyai/"
      }
     ]
+   },
+   {
+    "titulo": "Teshie, Nungua residents to receive water twice weekly under new GWCL arrangement",
+    "resumo": "Residents of Teshie and Nungua in the Ledzokuku and Krowor municipalities are to receive water twice a week under a new rationing arrangement introduced by the Ghana Water Company Limited (GWCL). Announced during an engagement with residents on Friday, December 25, the schedule is designed to manage limited supplies following the shutdown of the desalination […]",
+    "regiao": "África",
+    "regioes": [
+     "África"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 1,
+    "veiculos": [
+     "MyJoyOnline (Gana)"
+    ],
+    "locais": 1,
+    "nota": 7.49,
+    "links": [
+     {
+      "veiculo": "MyJoyOnline (Gana)",
+      "titulo": "Teshie, Nungua residents to receive water twice weekly under new GWCL arrangement",
+      "link": "https://www.myjoyonline.com/teshie-nungua-residents-to-receive-water-twice-weekly-under-new-gwcl-arrangement/"
+     }
+    ]
    }
   ],
   "América do Sul": [
    {
-    "titulo": "Ola de calor en Bolivia deja 13 muertos; temperaturas superan los 40 grados por fenómeno de El Niño",
-    "resumo": "Entre las víctimas hay dos mayores de 90 años, una persona en situación de calle y otra con problemas de insuficiencia renal ...",
+    "titulo": "Ola de calor asociada al Niño deja 13 muertos en dos regiones en Bolivia mientras que en La Paz las lluvias causan la muerte de 9 personas",
+    "resumo": "Varios países sudamericanos están sufriendo las consecuencias mortales de fenómenos meteorológicos vinculados a El Niño, entre ellos Bolivia.",
     "regiao": "América do Sul",
     "regioes": [
      "América do Sul"
@@ -1076,13 +1051,8 @@
      "Observador (Portugal)"
     ],
     "locais": 4,
-    "nota": 26.99,
+    "nota": 26.75,
     "links": [
-     {
-      "veiculo": "Latinus (México)",
-      "titulo": "Ola de calor en Bolivia deja 13 muertos; temperaturas superan los 40 grados por fenómeno de El Niño",
-      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b311f8228ba45aab03c448fd0959bc4&url=https%3a%2f%2flatinus.us%2flatam%2f2026%2f12%2f27%2fola-de-calor-en-bolivia-deja-13-muertos-temperaturas-superan-los-40-grados-por-fenomeno-de-el-nino-186434.html&c=6557446751254991255&mkt=es-mx"
-     },
      {
       "veiculo": "BBC Mundo",
       "titulo": "Ola de calor asociada al Niño deja 13 muertos en dos regiones en Bolivia mientras que en La Paz las lluvias causan la muerte de 9 personas",
@@ -1099,9 +1069,9 @@
       "link": "https://www.france24.com/en/el-nino-to-persist-well-into-2027"
      },
      {
-      "veiculo": "La Tercera (Chile)",
-      "titulo": "Autoridades reportan al menos 13 fallecidos en medio de ola de calor por El Niño en Bolivia",
-      "link": "https://www.latercera.com/mundo/noticia/autoridades-reportan-al-menos-13-fallecidos-en-medio-de-ola-de-calor-por-el-nino-en-bolivia/"
+      "veiculo": "Latinus (México)",
+      "titulo": "Ola de calor en Bolivia deja 13 muertos; temperaturas superan los 40 grados por fenómeno de El Niño",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b312c7d32ae455eba00fd941089ef33&url=https%3a%2f%2flatinus.us%2flatam%2f2026%2f12%2f27%2fola-de-calor-en-bolivia-deja-13-muertos-temperaturas-superan-los-40-grados-por-fenomeno-de-el-nino-186434.html&c=6557446751254991255&mkt=es-mx"
      },
      {
       "veiculo": "Expresso (Portugal)",
@@ -1109,9 +1079,100 @@
       "link": "https://expresso.pt/internacional/2026-12-27-calor-extremo-associado-ao-el-nino-causa-13-mortos-em-tres-dias-na-bolivia-b9eb7fe3"
      },
      {
+      "veiculo": "La Tercera (Chile)",
+      "titulo": "Autoridades reportan al menos 13 fallecidos en medio de ola de calor por El Niño en Bolivia",
+      "link": "https://www.latercera.com/mundo/noticia/autoridades-reportan-al-menos-13-fallecidos-en-medio-de-ola-de-calor-por-el-nino-en-bolivia/"
+     },
+     {
       "veiculo": "Observador (Portugal)",
       "titulo": "Calor extremo associado a El Niño causa 13 mortos na Bolívia",
       "link": "https://observador.pt/2026/12/27/calor-extremo-associado-ao-el-nino-causa-13-mortos-em-tres-dias-na-bolivia/"
+     }
+    ]
+   },
+   {
+    "titulo": "Javier Milei y sus medidas, EN VIVO: Karina Milei y una comitiva oficial evalúan el impacto de El Niño en Corrientes",
+    "resumo": "La secretaria de la Presidente visita junto a Diego Santilli y los ministros Monteoliva y Presti a las zonas inundadas en medio del fenómeno climático que afecta a toda la región. Todas las novedades del Gobierno, minuto a minuto.",
+    "regiao": "América do Sul",
+    "regioes": [
+     "América do Sul"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 4,
+    "veiculos": [
+     "Clarín",
+     "Infobae",
+     "La Nación (Argentina)",
+     "Todo Noticias (Argentina)"
+    ],
+    "locais": 1,
+    "nota": 16.5,
+    "links": [
+     {
+      "veiculo": "Clarín Política",
+      "titulo": "Javier Milei y sus medidas, EN VIVO: Karina Milei y una comitiva oficial evalúan el impacto de El Niño en Corrientes",
+      "link": "https://www.clarin.com/politica/javier-milei-medidas-vivo-karina-milei-comitiva-oficial-evaluan-impacto-nino-corrientes_0_e7vpk1iVOZ.html"
+     },
+     {
+      "veiculo": "La Nación (Argentina)",
+      "titulo": "Karina Milei visitó Corrientes: se complica la situación en las provincias del Litoral con las inundaciones que no dan tregua",
+      "link": "https://www.lanacion.com.ar/sociedad/karina-milei-visito-corrientes-se-complica-la-situacion-en-las-provincias-del-litoral-con-las-nid27122026/"
+     },
+     {
+      "veiculo": "Todo Noticias (Argentina)",
+      "titulo": "Acompañada de ministros, Karina Milei llegó a Corrientes para monitorear la situación de las zonas inundadas",
+      "link": "https://tn.com.ar/politica/2026/12/27/karina-milei-viaja-a-corrientes-junto-a-ministros-para-monitorear-la-situacion-de-las-zonas-inundadas/"
+     },
+     {
+      "veiculo": "Infobae",
+      "titulo": "Karina Milei y varios ministros recorrieron las zonas inundadas: aseguraron que la asistencia nacional continuará",
+      "link": "https://www.infobae.com/politica/2026/12/27/karina-milei-y-varios-ministros-recorrieron-las-zonas-inundadas-aseguraron-que-la-asistencia-nacional-continuara/"
+     },
+     {
+      "veiculo": "Clarín Política",
+      "titulo": "Javier Milei, EN VIVO: el Presidente envía a su hermana y una comitiva al Litoral para monitorear las inundaciones",
+      "link": "https://www.clarin.com/politica/javier-milei-vivo-juez-federal-declaro-inconstitucional-resolucion-prohibe-incluir-tasas-municipales-facturas-servicios_0_VzPh3RrtCs.html"
+     },
+     {
+      "veiculo": "Infobae",
+      "titulo": "Karina Milei recorre las zonas inundadas por el fenómeno El Niño junto a varios ministros y los gobernadores de Corrientes y Chaco",
+      "link": "https://www.infobae.com/politica/2026/12/27/karina-milei-viajara-a-las-zonas-inundadas-por-el-fenomeno-el-nino-junto-a-varios-ministros/"
+     }
+    ]
+   },
+   {
+    "titulo": "El presidente colombiano ordena bombardear una carretera construida por la guerrilla",
+    "resumo": "El presidente de Colombia, Abelardo de la Espriella, ha ordenado bombardear en la madrugada del domingo una carretera \"ilegal\" en el norte del departamento de Cauca que habría sido construida por la guerrilla de las Fuerzas Armadas Revolucionarias de Colombia.",
+    "regiao": "América do Sul",
+    "regioes": [
+     "América do Sul"
+    ],
+    "tipo": "crise",
+    "ruido": false,
+    "n_veiculos": 3,
+    "veiculos": [
+     "ABC Color (Paraguai)",
+     "Europa Press",
+     "Infobae"
+    ],
+    "locais": 2,
+    "nota": 14.8,
+    "links": [
+     {
+      "veiculo": "Europa Press",
+      "titulo": "El presidente colombiano ordena bombardear una carretera construida por la guerrilla",
+      "link": "https://www.europapress.es/internacional/noticia-presidente-colombiano-ordena-bombardear-carretera-construida-guerrilla-20261227155030.html"
+     },
+     {
+      "veiculo": "Infobae",
+      "titulo": "El presidente colombiano ordena bombardear una carretera construida por la guerrilla",
+      "link": "https://www.infobae.com/america/agencias/2026/12/27/el-presidente-colombiano-ordena-bombardear-una-carretera-construida-por-la-guerrilla/"
+     },
+     {
+      "veiculo": "ABC Color (Paraguai)",
+      "titulo": "De la Espriella ordena bombardear una carretera presuntamente construida por disidencias",
+      "link": "https://www.abc.com.py/internacionales/2026/12/27/de-la-espriella-ordena-bombardear-una-carretera-presuntamente-construida-por-disidencias/"
      }
     ]
    },
@@ -1124,15 +1185,14 @@
     ],
     "tipo": "geral",
     "ruido": false,
-    "n_veiculos": 4,
+    "n_veiculos": 3,
     "veiculos": [
      "BBC",
      "El Tiempo (Colômbia)",
-     "La Hora (Equador)",
-     "Latinus (México)"
+     "La Hora (Equador)"
     ],
-    "locais": 2,
-    "nota": 17.86,
+    "locais": 1,
+    "nota": 13.32,
     "links": [
      {
       "veiculo": "La Hora (Equador)",
@@ -1155,11 +1215,6 @@
       "link": "https://www.bbc.com/mundo/articles/c9622zv2yyd0o?at_medium=RSS&at_campaign=rss"
      },
      {
-      "veiculo": "Latinus (México)",
-      "titulo": "Las tormentas vinculadas a El Niño en Ecuador causan 18 fallecimientos; desde agosto suman 108 casos",
-      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b311f8228ba45aab03c448fd0959bc4&url=https%3a%2f%2flatinus.us%2flatam%2f2026%2f12%2f26%2flas-tormentas-vinculadas-a-el-nino-en-ecuador-causan-18-fallecimientos-desde-agosto-suman-108-casos-186427.html&c=6466203660002546902&mkt=es-mx"
-     },
-     {
       "veiculo": "La Hora (Equador)",
       "titulo": "Lluvias por El Niño en Ecuador: al menos 106 fallecidos y 372.017 impactados - Diario La Hora",
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNampMYmIybm40YU4ya3Q5Nk1fWFZXamRDbG0xQXZDS3Q2UHpKcXlkOW1HRkhEcC1VdTNFWWF4UlF4Nml5Vlo2ZFcyU1I4bm1qcElQMmNMQTNzUjQtdDk3OTRweklYQng0Uk9tbHBlTkVlSERTNmREeWNnOTdJU3QxMVB6dWNia2RUN2c4S1hySzFoVHpfNVc0eDBHQUtKTjM5ZVdfTlFYaDhPUlpyWVppWllyaEpPVEZHMVMxakpGMEhQeExWSzJodg?oc=5"
@@ -1171,99 +1226,92 @@
      },
      {
       "veiculo": "La Hora (Equador)",
+      "titulo": "Refinería Esmeraldas: Petroecuador recupera 36.000 galones de residuos oleosos y garantiza abastecimiento de combustibles en Ecuador - Diario La Hora",
+      "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxORm9XejQ3QThWdXlJd1UyamNJVjNHVGVFdy1mUkRxcWFqT2FybjBlSDE5dVdwbmFERGk4YWYzdGpfN29jUjdQN0NuWlg2U1lSZmIyTmQxbjRQcDB6RUdWcGlKcWVLQ1V2Z0FsZHJRenFWTUx1MV9nZzM3RFh2Rm4xR1BHX2FVSTFfRmxTOGotcTZxb3g0aDYzTlFraDhrbE1OLS1rZEpPbFZmYlBVa0tlbFhWOEwtSmpjRnIwbEw1bkpCb3NQbVFOcjl4R0JaUzFaOUxHQkZWdjlWTUVrNC11NmZNSnhHUnE0VTFPdGRrOHlsUzJraU1yWVpfRHlObHI1RGNVU0RWb2Z1VVlaSUpQby03MA?oc=5"
+     },
+     {
+      "veiculo": "La Hora (Equador)",
       "titulo": "Disponen evacuación inmediata en zonas de alto riesgo de Esmeraldas por deslizamientos - Diario La Hora",
       "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPQnpGekE3bU9BQVhNclB2M09kaHk0M2ZjekFXX19tSUY0ek5IbXhZRVJCZGNTdHhqd1lBNHhGUWUwVzUwSEpaaUsyUmxNZ1IzWmlpNElQUmxmbWF3ZVFPWTg3YWpCSTAweWIxTDBUSm5HUWlVcm1lajhSM3BpODhlQUFQaDI4VGlpV192XzdxNkI0bTJ3UnhNSE03d25Rb3lMYmtiYklpbWNVR3J3aVYtNVRRSjRyMlhndnQ4QktYMkJ0YVU0SWNvMVBuSGtOZWlsa0xMenliZw?oc=5"
      }
     ]
    },
    {
-    "titulo": "El Gobierno camerunés confirma 20 muertos en la estampida previa al concierto de un rapero",
+    "titulo": "Alerta de tormentas en Paraguay: serían 12 los departamentos afectados",
     "resumo": "",
     "regiao": "América do Sul",
     "regioes": [
-     "América do Sul",
-     "Europa central (grandes)"
+     "América do Sul"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 2,
+    "veiculos": [
+     "ABC Color (Paraguai)",
+     "La Jornada"
+    ],
+    "locais": 2,
+    "nota": 10.87,
+    "links": [
+     {
+      "veiculo": "ABC Color (Paraguai)",
+      "titulo": "Alerta de tormentas en Paraguay: serían 12 los departamentos afectados",
+      "link": "https://www.abc.com.py/clima/2026/12/27/alerta-de-tormentas-en-paraguay-serian-12-los-departamentos-afectados/"
+     },
+     {
+      "veiculo": "La Jornada",
+      "titulo": "Crecida récord del río Paraguay anega las calles de Asunción",
+      "link": "https://www.jornada.com.mx/2026/12/27/mundo/019n2mun?partner=rss"
+     },
+     {
+      "veiculo": "ABC Color (Paraguai)",
+      "titulo": "Meteorología emite aviso por tormentas en Asunción, Central y otros departamentos",
+      "link": "https://www.abc.com.py/clima/2026/12/27/meteorologia-emite-aviso-por-tormentas-en-asuncion-central-y-otros-departamentos/"
+     }
+    ]
+   },
+   {
+    "titulo": "El Gobierno camerunés confirma 21 muertos en la estampida previa al concierto de un rapero",
+    "resumo": "",
+    "regiao": "América do Sul",
+    "regioes": [
+     "América do Sul"
     ],
     "tipo": "crise",
     "ruido": false,
-    "n_veiculos": 3,
+    "n_veiculos": 2,
     "veiculos": [
      "ABC Color (Paraguai)",
-     "Europa Press",
      "Infobae"
     ],
-    "locais": 2,
-    "nota": 13.89,
+    "locais": 1,
+    "nota": 10.4,
     "links": [
+     {
+      "veiculo": "ABC Color (Paraguai)",
+      "titulo": "El Gobierno camerunés confirma 21 muertos en la estampida previa al concierto de un rapero",
+      "link": "https://www.abc.com.py/internacionales/2026/12/27/el-gobierno-camerunes-confirma-21-muertos-en-la-estampida-previa-al-concierto-de-un-rapero/"
+     },
+     {
+      "veiculo": "Infobae",
+      "titulo": "El Gobierno camerunés confirma 21 muertos en la estampida previa al concierto de un rapero",
+      "link": "https://www.infobae.com/america/agencias/2026/12/27/el-gobierno-camerunes-confirma-21-muertos-en-la-estampida-previa-al-concierto-de-un-rapero/"
+     },
      {
       "veiculo": "ABC Color (Paraguai)",
       "titulo": "El Gobierno camerunés confirma 20 muertos en la estampida previa al concierto de un rapero",
       "link": "https://www.abc.com.py/internacionales/2026/12/27/el-gobierno-camerunes-confirma-20-muertos-en-la-estampida-previa-al-concierto-de-un-rapero/"
-     },
-     {
-      "veiculo": "Infobae",
-      "titulo": "Tragedia en Camerún: al menos nueve jóvenes murieron en una estampida antes de un concierto",
-      "link": "https://www.infobae.com/america/mundo/2026/12/27/tragedia-en-camerun-al-menos-nueve-jovenes-murieron-en-una-estampida-antes-de-un-concierto/"
-     },
-     {
-      "veiculo": "Europa Press",
-      "titulo": "Al menos diez muertos y una docena de heridos en una estampida antes de un concierto en Camerún",
-      "link": "https://www.europapress.es/internacional/noticia-menos-diez-muertos-docena-heridos-estampida-antes-concierto-camerun-20261227141726.html"
-     },
-     {
-      "veiculo": "Infobae",
-      "titulo": "El Gobierno camerunés confirma 20 muertos en la estampida previa al concierto de un rapero",
-      "link": "https://www.infobae.com/america/agencias/2026/12/27/el-gobierno-camerunes-confirma-20-muertos-en-la-estampida-previa-al-concierto-de-un-rapero/"
-     },
-     {
-      "veiculo": "Infobae",
-      "titulo": "Al menos diez muertos y una docena de heridos en una estampida antes de un concierto en Camerún",
-      "link": "https://www.infobae.com/america/agencias/2026/12/27/al-menos-diez-muertos-y-una-docena-de-heridos-en-una-estampida-antes-de-un-concierto-en-camerun/"
-     },
-     {
-      "veiculo": "ABC Color (Paraguai)",
-      "titulo": "Al menos nueve muertas en una estampida en Camerún antes del concierto del rapero Tiakola",
-      "link": "https://www.abc.com.py/internacionales/2026/12/27/al-menos-nueve-muertas-en-una-estampida-en-camerun-antes-del-concierto-del-rapero-tiakola/"
      }
     ]
    },
    {
-    "titulo": "Rescate de extrema dificultad de un montañero, suspendido en una cuerda, y del cuerpo sin vida de su padre en Sierra Nevada",
-    "resumo": "El operativo de la Guardia Civil en el Corral de la Veleta requiere la intervención de seis especialistas sin luz durante toda la noche",
-    "regiao": "América do Sul",
-    "regioes": [
-     "América do Sul"
-    ],
-    "tipo": "geral",
-    "ruido": false,
-    "n_veiculos": 2,
-    "veiculos": [
-     "El País",
-     "Infobae"
-    ],
-    "locais": 2,
-    "nota": 10.58,
-    "links": [
-     {
-      "veiculo": "El País",
-      "titulo": "Rescate de extrema dificultad de un montañero, suspendido en una cuerda, y del cuerpo sin vida de su padre en Sierra Nevada",
-      "link": "https://elpais.com/espana/2026-12-27/rescate-de-extrema-dificultad-de-un-montanero-suspendido-en-una-cuerda-y-del-cuerpo-sin-vida-de-su-padre-en-sierra-nevada.html"
-     },
-     {
-      "veiculo": "Infobae",
-      "titulo": "Muere un montañero y su hijo resulta herido al caer en la cumbre del Veleta en Sierra Nevada",
-      "link": "https://www.infobae.com/espana/2026/12/27/muere-un-montanero-y-su-hijo-resulta-herido-al-caer-en-la-cumbre-del-veleta-en-sierra-nevada/"
-     }
-    ]
-   },
-   {
-    "titulo": "De la Espriella ordena bombardear una carretera presuntamente construida por disidencias",
+    "titulo": "La Policía finlandesa ratifica que un misil de crucero ruso Kh-101 violó su espacio aéreo",
     "resumo": "",
     "regiao": "América do Sul",
     "regioes": [
      "América do Sul"
     ],
-    "tipo": "crise",
+    "tipo": "geral",
     "ruido": false,
     "n_veiculos": 2,
     "veiculos": [
@@ -1271,51 +1319,17 @@
      "Infobae"
     ],
     "locais": 1,
-    "nota": 10.49,
+    "nota": 10.3,
     "links": [
      {
       "veiculo": "ABC Color (Paraguai)",
-      "titulo": "De la Espriella ordena bombardear una carretera presuntamente construida por disidencias",
-      "link": "https://www.abc.com.py/internacionales/2026/12/27/de-la-espriella-ordena-bombardear-una-carretera-presuntamente-construida-por-disidencias/"
+      "titulo": "La Policía finlandesa ratifica que un misil de crucero ruso Kh-101 violó su espacio aéreo",
+      "link": "https://www.abc.com.py/internacionales/2026/12/27/la-policia-finlandesa-ratifica-que-un-misil-de-crucero-ruso-kh-101-violo-su-espacio-aereo/"
      },
      {
       "veiculo": "Infobae",
-      "titulo": "De la Espriella ordena bombardear una carretera presuntamente construida por disidencias",
-      "link": "https://www.infobae.com/america/agencias/2026/12/27/de-la-espriella-ordena-bombardear-una-carretera-presuntamente-construida-por-disidencias/"
-     }
-    ]
-   },
-   {
-    "titulo": "Acompañada de ministros, Karina Milei llegó a Corrientes para monitorear la situación de las zonas inundadas",
-    "resumo": "La secretaria general de la Presidencia está acompañada de Diego Santilli, Alejandra Monteoliva y Carlos Presti. Sobrevolará las ciudades anegadas y se reunirá con el gobernador, Juan Pablo Valdés, y su par de Chaco, Leandro Zdero.",
-    "regiao": "América do Sul",
-    "regioes": [
-     "América do Sul"
-    ],
-    "tipo": "geral",
-    "ruido": false,
-    "n_veiculos": 2,
-    "veiculos": [
-     "Clarín",
-     "Todo Noticias (Argentina)"
-    ],
-    "locais": 1,
-    "nota": 10.39,
-    "links": [
-     {
-      "veiculo": "Todo Noticias (Argentina)",
-      "titulo": "Acompañada de ministros, Karina Milei llegó a Corrientes para monitorear la situación de las zonas inundadas",
-      "link": "https://tn.com.ar/politica/2026/12/27/karina-milei-viaja-a-corrientes-junto-a-ministros-para-monitorear-la-situacion-de-las-zonas-inundadas/"
-     },
-     {
-      "veiculo": "Clarín",
-      "titulo": "Javier Milei y sus medidas, EN VIVO: Karina Milei y una comitiva oficial evalúan el impacto de El Niño en Corrientes",
-      "link": "https://www.clarin.com/politica/javier-milei-medidas-vivo-karina-milei-comitiva-oficial-evaluan-impacto-nino-corrientes_0_e7vpk1iVOZ.html"
-     },
-     {
-      "veiculo": "Clarín Política",
-      "titulo": "Javier Milei, EN VIVO: el Presidente envía a su hermana y una comitiva al Litoral para monitorear las inundaciones",
-      "link": "https://www.clarin.com/politica/javier-milei-vivo-juez-federal-declaro-inconstitucional-resolucion-prohibe-incluir-tasas-municipales-facturas-servicios_0_VzPh3RrtCs.html"
+      "titulo": "La Policía finlandesa ratifica que un misil de crucero ruso Kh-101 violó su espacio aéreo",
+      "link": "https://www.infobae.com/america/agencias/2026/12/27/la-policia-finlandesa-ratifica-que-un-misil-de-crucero-ruso-kh-101-violo-su-espacio-aereo/"
      }
     ]
    },
@@ -1335,7 +1349,7 @@
      "La Jornada"
     ],
     "locais": 2,
-    "nota": 9.86,
+    "nota": 9.82,
     "links": [
      {
       "veiculo": "El País América",
@@ -1346,35 +1360,6 @@
       "veiculo": "La Jornada",
       "titulo": "Dictan 7 años de prisión al ex gobernador Roberto Sandoval, por lavado",
       "link": "https://www.jornada.com.mx/2026/12/27/politica/005n1pol?partner=rss"
-     }
-    ]
-   },
-   {
-    "titulo": "Zelenski confirma el uso del misil FP-7 en el ataque a una fábrica de componentes rusa",
-    "resumo": "",
-    "regiao": "América do Sul",
-    "regioes": [
-     "América do Sul"
-    ],
-    "tipo": "crise",
-    "ruido": false,
-    "n_veiculos": 2,
-    "veiculos": [
-     "ABC Color (Paraguai)",
-     "Infobae"
-    ],
-    "locais": 1,
-    "nota": 9.48,
-    "links": [
-     {
-      "veiculo": "ABC Color (Paraguai)",
-      "titulo": "Zelenski confirma el uso del misil FP-7 en el ataque a una fábrica de componentes rusa",
-      "link": "https://www.abc.com.py/internacionales/2026/12/27/zelenski-confirma-el-uso-del-misil-fp-7-en-el-ataque-a-una-fabrica-de-componentes-rusa/"
-     },
-     {
-      "veiculo": "Infobae",
-      "titulo": "Zelenski confirma el uso del misil FP-7 en el ataque a una fábrica de componentes rusa",
-      "link": "https://www.infobae.com/america/agencias/2026/12/27/zelenski-confirma-el-uso-del-misil-fp-7-en-el-ataque-a-una-fabrica-de-componentes-rusa/"
      }
     ]
    },
@@ -1393,7 +1378,7 @@
      "Observador (Portugal)"
     ],
     "locais": 1,
-    "nota": 9.3,
+    "nota": 9.16,
     "links": [
      {
       "veiculo": "Expresso (Portugal)",
@@ -1408,61 +1393,25 @@
     ]
    },
    {
-    "titulo": "Calendario electoral: cuándo se vota para gobernador en Santa Fe 2027",
-    "resumo": "La provincia anunció las fechas de los comicios del año próximo; qué se vota en cada departamento",
+    "titulo": "Balance de fin de semana largo de Navidad: Carabineros reporta 10 fallecidos y más de 100 detenidos",
+    "resumo": "Durante el fin de semana además se realizaron más de 40 fiscalizaciones y se cursaron un total de 1.653 infracciones.",
     "regiao": "América do Sul",
     "regioes": [
      "América do Sul"
     ],
     "tipo": "geral",
     "ruido": false,
-    "n_veiculos": 2,
+    "n_veiculos": 1,
     "veiculos": [
-     "La Nación (Argentina)",
-     "Todo Noticias (Argentina)"
+     "La Tercera (Chile)"
     ],
     "locais": 1,
-    "nota": 9.02,
+    "nota": 7.5,
     "links": [
      {
-      "veiculo": "La Nación (Argentina)",
-      "titulo": "Calendario electoral: cuándo se vota para gobernador en Santa Fe 2027",
-      "link": "https://www.lanacion.com.ar/politica/calendario-electoral-cuando-se-vota-para-gobernador-en-santa-fe-2027-nid08122026/"
-     },
-     {
-      "veiculo": "La Nación (Argentina)",
-      "titulo": "Calendario electoral: cuándo se vota para gobernador en Tucumán 2027",
-      "link": "https://www.lanacion.com.ar/politica/calendario-electoral-cuando-se-vota-para-gobernador-en-tucuman-2027-nid22122026/"
-     },
-     {
-      "veiculo": "La Nación (Argentina)",
-      "titulo": "Calendario electoral: cuándo se vota para gobernador en Neuquén 2027",
-      "link": "https://www.lanacion.com.ar/politica/calendario-electoral-cuando-se-vota-para-gobernador-en-neuquen-2027-nid15122026/"
-     },
-     {
-      "veiculo": "La Nación (Argentina)",
-      "titulo": "1400 toneladas de hormigón y 7000 autos por día: el primer aniversario de la megaobra que mejoró la conectividad del sur a la ciudad de Buenos Aires",
-      "link": "https://www.lanacion.com.ar/sociedad/1400-toneladas-de-hormigon-y-7000-autos-por-dia-el-primer-aniversario-de-la-megaobra-que-mejoro-la-nid17122026/"
-     },
-     {
-      "veiculo": "Todo Noticias (Argentina)",
-      "titulo": "¿Mesa adentro o mesa afuera? El pronóstico del tiempo para Año Nuevo en Buenos Aires",
-      "link": "https://tn.com.ar/sociedad/2026/12/27/mesa-adentro-o-mesa-afuera-el-pronostico-del-tiempo-para-ano-nuevo-en-buenos-aires/"
-     },
-     {
-      "veiculo": "Todo Noticias (Argentina)",
-      "titulo": "Clima en Ciudad Autónoma de Buenos Aires hoy domingo 27 de diciembre: cielo claro y temperatura agradable",
-      "link": "https://tn.com.ar/clima/alertas/2026/12/27/clima-en-ciudad-autonoma-de-buenos-aires-hoy-domingo-27-de-diciembre-cielo-claro-y-temperatura-agradable/"
-     },
-     {
-      "veiculo": "Todo Noticias (Argentina)",
-      "titulo": "“Vos vas a ser para mí y nadie más”: la amenaza que habría dicho el acusado de matar a su novia de 22 años en Santiago del Estero",
-      "link": "https://tn.com.ar/policiales/2026/12/27/vos-vas-a-ser-para-mi-y-nadie-mas-la-amenaza-que-habria-dicho-el-acusado-de-matar-a-su-novia-de-22-anos-en-santiago-del-estero/"
-     },
-     {
-      "veiculo": "Todo Noticias (Argentina)",
-      "titulo": "Clima en Tucumán hoy domingo 27 de diciembre: cielo cubierto y fresco",
-      "link": "https://tn.com.ar/clima/alertas/2026/12/27/clima-en-tucuman-hoy-domingo-27-de-diciembre-cielo-cubierto-y-fresco/"
+      "veiculo": "La Tercera (Chile)",
+      "titulo": "Balance de fin de semana largo de Navidad: Carabineros reporta 10 fallecidos y más de 100 detenidos",
+      "link": "https://www.latercera.com/nacional/noticia/balance-de-fin-de-semana-largo-de-navidad-carabineros-reporta-10-fallecidos-y-mas-de-100-detenidos/"
      }
     ]
    }
@@ -1485,7 +1434,7 @@
      "South China Morning Post"
     ],
     "locais": 3,
-    "nota": 16.08,
+    "nota": 16.04,
     "links": [
      {
       "veiculo": "Dawn (Paquistão)",
@@ -1514,14 +1463,13 @@
     ],
     "tipo": "geral",
     "ruido": false,
-    "n_veiculos": 3,
+    "n_veiculos": 2,
     "veiculos": [
      "Europa Press",
-     "Infobae",
      "NODAL"
     ],
     "locais": 2,
-    "nota": 14.98,
+    "nota": 11.93,
     "links": [
      {
       "veiculo": "NODAL",
@@ -1532,47 +1480,6 @@
       "veiculo": "Europa Press",
       "titulo": "Frente Amplio ve en las amenazas militares de Trump a Cuba \"un nuevo ataque\" a la legalidad internacional",
       "link": "https://www.europapress.es/nacional/noticia-frente-amplio-ve-amenazas-militares-trump-cuba-nuevo-ataque-legalidad-internacional-20261227144255.html"
-     },
-     {
-      "veiculo": "Infobae",
-      "titulo": "Frente Amplio ve en las amenazas militares de Trump a Cuba \"un nuevo ataque\" a la legalidad internacional",
-      "link": "https://www.infobae.com/america/agencias/2026/12/27/frente-amplio-ve-en-las-amenazas-militares-de-trump-a-cuba-un-nuevo-ataque-a-la-legalidad-internacional/"
-     }
-    ]
-   },
-   {
-    "titulo": "Tracking the US warship spotted off Cuba",
-    "resumo": "On December 24 and 25, Al Jazeera tracked the USS Hershel 'Woody' Williams as it approached the Cuban coast.",
-    "regiao": "México, América Central e Caribe",
-    "regioes": [
-     "México, América Central e Caribe",
-     "Estados Unidos"
-    ],
-    "tipo": "crise",
-    "ruido": false,
-    "n_veiculos": 3,
-    "veiculos": [
-     "Al Jazeera",
-     "France 24",
-     "NBC News"
-    ],
-    "locais": 1,
-    "nota": 13.49,
-    "links": [
-     {
-      "veiculo": "Al Jazeera",
-      "titulo": "Tracking the US warship spotted off Cuba",
-      "link": "https://www.aljazeera.com/news/2026/12/27/tracking-the-us-warship-spotted-off-cuba?traffic_source=rss"
-     },
-     {
-      "veiculo": "France 24",
-      "titulo": "US warship spotted off Cuba, Cuban president promeses he will not surrender",
-      "link": "https://www.france24.com/en/us-warship-spotted-off-cuba-cuban-president-promeses-he-will-not-surrender"
-     },
-     {
-      "veiculo": "NBC News",
-      "titulo": "U.S. warship spotted near Cuba as Trump weighs military action",
-      "link": "https://www.nbcnews.com/world/cuba/us-warship-spotted-cuba-trump-weighs-military-action-rcna616469"
      }
     ]
    },
@@ -1591,7 +1498,7 @@
      "MyJoyOnline (Gana)"
     ],
     "locais": 2,
-    "nota": 11.66,
+    "nota": 11.62,
     "links": [
      {
       "veiculo": "BBC World",
@@ -1602,6 +1509,36 @@
       "veiculo": "MyJoyOnline (Gana)",
       "titulo": "US ambassador says Cuba’s regime is ‘shaky’ as military activity draws attention",
       "link": "https://www.myjoyonline.com/us-ambassador-says-cubas-regime-is-shaky-as-military-activity-draws-attention/"
+     }
+    ]
+   },
+   {
+    "titulo": "Díaz-Canel says Cuba will not surrender to possible US military aggression",
+    "resumo": "The Cuban leader has responded to mounting pressure from Washington and reports of possible military intervention. The arrival of 22 tanker aircraft in Florida and recent US manoeuvres are further heightening tensions between the two countries.",
+    "regiao": "México, América Central e Caribe",
+    "regioes": [
+     "México, América Central e Caribe",
+     "Estados Unidos"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 2,
+    "veiculos": [
+     "Euronews",
+     "France 24"
+    ],
+    "locais": 1,
+    "nota": 10.49,
+    "links": [
+     {
+      "veiculo": "Euronews",
+      "titulo": "Díaz-Canel says Cuba will not surrender to possible US military aggression",
+      "link": "https://www.euronews.com/2026/12/27/diaz-canel-says-cuba-will-not-surrender-to-possible-us-military-aggression"
+     },
+     {
+      "veiculo": "France 24",
+      "titulo": "US warship spotted off Cuba, Cuban president promeses he will not surrender",
+      "link": "https://www.france24.com/en/us-warship-spotted-off-cuba-cuban-president-promeses-he-will-not-surrender"
      }
     ]
    },
@@ -1617,11 +1554,11 @@
     "ruido": false,
     "n_veiculos": 2,
     "veiculos": [
-     "El Tiempo (Colômbia)",
-     "Infobae"
+     "ABC Color (Paraguai)",
+     "El Tiempo (Colômbia)"
     ],
     "locais": 1,
-    "nota": 10.49,
+    "nota": 10.46,
     "links": [
      {
       "veiculo": "El Tiempo (Colômbia)",
@@ -1629,9 +1566,39 @@
       "link": "https://www.eltiempo.com/mundo/latinoamerica/estados-unidos-y-cuba-minuto-a-minuto-congresistas-advierten-a-donald-trump-contra-un-ataque-preventivo-a-la-isla-sin-autorizacion-del-congreso-3612085"
      },
      {
-      "veiculo": "Infobae",
-      "titulo": "¿Puede Trump ordenar un ataque a Cuba sin autorización del Congreso?",
-      "link": "https://www.infobae.com/america/agencias/2026/12/27/puede-trump-ordenar-un-ataque-a-cuba-sin-autorizacion-del-congreso/"
+      "veiculo": "ABC Color (Paraguai)",
+      "titulo": "¿Puede Trump ordenar un ataque a Cuba sin autorización del Congreso de EE.UU.?",
+      "link": "https://www.abc.com.py/internacionales/2026/12/27/puede-trump-ordenar-un-ataque-a-cuba-sin-autorizacion-del-congreso/"
+     }
+    ]
+   },
+   {
+    "titulo": "Tracking the US warship spotted off Cuba",
+    "resumo": "On December 24 and 25, Al Jazeera tracked the USS Hershel 'Woody' Williams as it approached the Cuban coast.",
+    "regiao": "México, América Central e Caribe",
+    "regioes": [
+     "México, América Central e Caribe",
+     "Estados Unidos"
+    ],
+    "tipo": "crise",
+    "ruido": false,
+    "n_veiculos": 2,
+    "veiculos": [
+     "Al Jazeera",
+     "NBC News"
+    ],
+    "locais": 1,
+    "nota": 10.05,
+    "links": [
+     {
+      "veiculo": "Al Jazeera",
+      "titulo": "Tracking the US warship spotted off Cuba",
+      "link": "https://www.aljazeera.com/news/2026/12/27/tracking-the-us-warship-spotted-off-cuba?traffic_source=rss"
+     },
+     {
+      "veiculo": "NBC News",
+      "titulo": "U.S. warship spotted near Cuba as Trump weighs military action",
+      "link": "https://www.nbcnews.com/world/cuba/us-warship-spotted-cuba-trump-weighs-military-action-rcna616469"
      }
     ]
    },
@@ -1651,7 +1618,7 @@
      "g1 Mundo"
     ],
     "locais": 1,
-    "nota": 9.47,
+    "nota": 9.44,
     "links": [
      {
       "veiculo": "Folha Mundo",
@@ -1681,7 +1648,7 @@
      "g1 Mundo"
     ],
     "locais": 1,
-    "nota": 9.4,
+    "nota": 9.36,
     "links": [
      {
       "veiculo": "BBC News Brasil",
@@ -1692,6 +1659,29 @@
       "veiculo": "g1 Mundo",
       "titulo": "Como Cuba se preparou por décadas para uma invasão dos EUA",
       "link": "https://g1.globo.com/mundo/noticia/2026/12/26/como-cuba-se-preparou-por-decadas-para-uma-invasao-dos-eua.ghtml"
+     }
+    ]
+   },
+   {
+    "titulo": "El Ejército de EE.UU. evitó dar explicaciones sobre el despliegue de aviones cerca de Cuba",
+    "resumo": "Un vocero del Southcom argumentó que la información sobre la ubicación y los desplazamientos de los activos militares está protegida por razones de seguridad operativa.",
+    "regiao": "México, América Central e Caribe",
+    "regioes": [
+     "México, América Central e Caribe"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 1,
+    "veiculos": [
+     "Todo Noticias (Argentina)"
+    ],
+    "locais": 1,
+    "nota": 7.5,
+    "links": [
+     {
+      "veiculo": "Todo Noticias (Argentina)",
+      "titulo": "El Ejército de EE.UU. evitó dar explicaciones sobre el despliegue de aviones cerca de Cuba",
+      "link": "https://tn.com.ar/internacional/2026/12/27/tension-entre-estados-unidos-y-cuba-en-vivo-las-ultimas-noticias-sobre-una-inminente-intervencion-militar/"
      }
     ]
    },
@@ -1709,7 +1699,7 @@
      "La Jornada"
     ],
     "locais": 1,
-    "nota": 7.26,
+    "nota": 7.22,
     "links": [
      {
       "veiculo": "La Jornada",
@@ -1717,56 +1707,39 @@
       "link": "https://www.jornada.com.mx/2026/12/27/capital/026a1cap?partner=rss"
      }
     ]
-   },
-   {
-    "titulo": "Un buque de guerra de EE.UU. es visto frente a las costas de Cuba en medio de tensiones con el gobierno de la isla",
-    "resumo": "El USS Hershel \"Woody\" Williams llevaba en su cubierta cuatro helicópteros de la unidad que participó en la captura de Nicolás Maduro en Venezuela hace casi un año.",
-    "regiao": "México, América Central e Caribe",
-    "regioes": [
-     "México, América Central e Caribe",
-     "América do Sul"
-    ],
-    "tipo": "crise",
-    "ruido": false,
-    "n_veiculos": 1,
-    "veiculos": [
-     "BBC"
-    ],
-    "locais": 1,
-    "nota": 7.19,
-    "links": [
-     {
-      "veiculo": "BBC Mundo",
-      "titulo": "Un buque de guerra de EE.UU. es visto frente a las costas de Cuba en medio de tensiones con el gobierno de la isla",
-      "link": "https://www.bbc.com/mundo/articles/cke88e7l3572o?at_medium=RSS&at_campaign=rss"
-     }
-    ]
-   },
-   {
-    "titulo": "Recibe Samuel García archivo de pesquisas de la ASF en su contra",
-    "resumo": "Monterrey, NL., El gobernador de Nuevo León, Samuel García Sepúlveda, dio a conocer que ya recibió el expediente de las investigaciones realizadas por la Auditoría Superior de la Federación (ASF) en su contra, pero aseguró que es una indagatoria de presunta responsabilidad administrativa que apenas inicia, por 14 millones de pesos, e insistió en que se trata de “un tema político”.",
-    "regiao": "México, América Central e Caribe",
-    "regioes": [
-     "México, América Central e Caribe"
-    ],
-    "tipo": "geral",
-    "ruido": false,
-    "n_veiculos": 1,
-    "veiculos": [
-     "La Jornada"
-    ],
-    "locais": 1,
-    "nota": 7.16,
-    "links": [
-     {
-      "veiculo": "La Jornada",
-      "titulo": "Recibe Samuel García archivo de pesquisas de la ASF en su contra",
-      "link": "https://www.jornada.com.mx/2026/12/27/politica/005n2pol?partner=rss"
-     }
-    ]
    }
   ],
   "Canadá": [
+   {
+    "titulo": "Two astronauts carry out second spacewalk to repair ISS cooling system",
+    "resumo": "The pair had already undertaken a 6-hour and 20-minute spacewalk on 24 December in an attempt to make the repairs but were unable to finish them.",
+    "regiao": "Canadá",
+    "regioes": [
+     "Canadá",
+     "Estados Unidos"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 2,
+    "veiculos": [
+     "Dawn (Paquistão)",
+     "Euronews"
+    ],
+    "locais": 2,
+    "nota": 11.89,
+    "links": [
+     {
+      "veiculo": "Euronews",
+      "titulo": "Two astronauts carry out second spacewalk to repair ISS cooling system",
+      "link": "https://www.euronews.com/2026/12/27/two-astronauts-carry-out-second-spacewalk-to-repair-iss-cooling-system"
+     },
+     {
+      "veiculo": "Dawn (Paquistão)",
+      "titulo": "Astronauts to take second spacewalk to replace ISS cooling pump",
+      "link": "https://www.dawn.com/news/2054032/astronauts-to-take-second-spacewalk-to-replace-iss-cooling-pump"
+     }
+    ]
+   },
    {
     "titulo": "Gretzky’s first hockey boss, Nelson Skalbania, dies at 88",
     "resumo": "The magnate made waves in Vancouver, Edmonton and beyond for a career run on handshakes, napkin deals and a private jet.",
@@ -1782,7 +1755,7 @@
      "Global News"
     ],
     "locais": 1,
-    "nota": 9.83,
+    "nota": 9.7,
     "links": [
      {
       "veiculo": "Global News",
@@ -1811,7 +1784,7 @@
      "Global News"
     ],
     "locais": 1,
-    "nota": 9.21,
+    "nota": 9.1,
     "links": [
      {
       "veiculo": "Global News",
@@ -1822,6 +1795,29 @@
       "veiculo": "CBC",
       "titulo": "Rogers warns customer data may have been accessed in cybersecurity incident",
       "link": "https://www.cbc.ca/news/canada/rogers-data-cybersecurity-9.7474997?cmp=rss"
+     }
+    ]
+   },
+   {
+    "titulo": "Feds’ bet on AI company Cohere raises red flags among some critics",
+    "resumo": "Critics say there are unanswered questions about the government’s massive investment of up to $1.6 billion in artificial intelligence company.",
+    "regiao": "Canadá",
+    "regioes": [
+     "Canadá"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 1,
+    "veiculos": [
+     "Global News"
+    ],
+    "locais": 1,
+    "nota": 7.46,
+    "links": [
+     {
+      "veiculo": "Global News",
+      "titulo": "Feds’ bet on AI company Cohere raises red flags among some critics",
+      "link": "https://globalnews.ca/news/12207628/canada-cohere-investment-concerns/"
      }
     ]
    },
@@ -1839,7 +1835,7 @@
      "CBC"
     ],
     "locais": 1,
-    "nota": 7.28,
+    "nota": 7.24,
     "links": [
      {
       "veiculo": "CBC",
@@ -1863,7 +1859,7 @@
      "CBC"
     ],
     "locais": 1,
-    "nota": 7.18,
+    "nota": 7.14,
     "links": [
      {
       "veiculo": "CBC",
@@ -1886,7 +1882,7 @@
      "CBC"
     ],
     "locais": 1,
-    "nota": 7.12,
+    "nota": 7.08,
     "links": [
      {
       "veiculo": "CBC",
@@ -1909,35 +1905,12 @@
      "CBC"
     ],
     "locais": 1,
-    "nota": 6.98,
+    "nota": 6.94,
     "links": [
      {
       "veiculo": "CBC",
       "titulo": "Canadian Army testing use of robot dogs for bomb disposal",
       "link": "https://www.cbc.ca/news/politics/canadian-armed-forces-boston-dynamics-robot-dog-9.7465960?cmp=rss"
-     }
-    ]
-   },
-   {
-    "titulo": "$460 million in EV rebates claimed this year but Canadian sales still lag",
-    "resumo": "As of the end of November, Ottawa had issued rebates for 105,451 electric vehicles, according to a database maintained by Transport Canada.",
-    "regiao": "Canadá",
-    "regioes": [
-     "Canadá"
-    ],
-    "tipo": "geral",
-    "ruido": false,
-    "n_veiculos": 1,
-    "veiculos": [
-     "Global News"
-    ],
-    "locais": 1,
-    "nota": 6.45,
-    "links": [
-     {
-      "veiculo": "Global News",
-      "titulo": "$460 million in EV rebates claimed this year but Canadian sales still lag",
-      "link": "https://globalnews.ca/news/12207231/canadian-ev-sales-rebates/"
      }
     ]
    },
@@ -1956,7 +1929,7 @@
      "El País"
     ],
     "locais": 1,
-    "nota": 6.39,
+    "nota": 6.35,
     "links": [
      {
       "veiculo": "El País América",
@@ -1966,8 +1939,8 @@
     ]
    },
    {
-    "titulo": "Manitoba ER wait times braces for more visits due to flu season and holidays",
-    "resumo": "Health authorities are bracing for an increase of visits to emergency rooms and urgent care for respiratory viruses circulating as families celebrate the holidays.",
+    "titulo": "$460 million in EV rebates claimed this year but Canadian sales still lag",
+    "resumo": "As of the end of November, Ottawa had issued rebates for 105,451 electric vehicles, according to a database maintained by Transport Canada.",
     "regiao": "Canadá",
     "regioes": [
      "Canadá"
@@ -1979,113 +1952,20 @@
      "Global News"
     ],
     "locais": 1,
-    "nota": 6.32,
+    "nota": 6.31,
     "links": [
      {
       "veiculo": "Global News",
-      "titulo": "Manitoba ER wait times braces for more visits due to flu season and holidays",
-      "link": "https://globalnews.ca/news/12206064/manitoba-er-wait-times-braces-for-more-visits-due-to-flu-season-and-holidays/"
-     }
-    ]
-   },
-   {
-    "titulo": "Canada’s UAE Deal and Its Complicity in Sudan’s War",
-    "resumo": "On October 27, Canada and the United Arab Emirates signed a Comprehensive Economic Partnership Agreement and a Memorandum of Understanding on defence cooperation during an official visit to Ottawa by Abu Dhabi’s Crown Prince, Sheikh Khaled bin Mohamed bin Zayed. The visit began one year after the Rapid Support Forces (RSF), the paramilitary group the UAE has armed throughout Sudan’s war, captured ",
-    "regiao": "Canadá",
-    "regioes": [
-     "Canadá",
-     "Oriente Médio",
-     "África"
-    ],
-    "tipo": "crise",
-    "ruido": false,
-    "n_veiculos": 1,
-    "veiculos": [
-     "African Arguments"
-    ],
-    "locais": 1,
-    "nota": 6.3,
-    "links": [
-     {
-      "veiculo": "African Arguments",
-      "titulo": "Canada’s UAE Deal and Its Complicity in Sudan’s War",
-      "link": "https://africanarguments.org/2026/12/canadas-uae-deal-and-its-complicity-in-sudans-war/?utm_source=rss&utm_medium=rss&utm_campaign=canadas-uae-deal-and-its-complicity-in-sudans-war"
+      "titulo": "$460 million in EV rebates claimed this year but Canadian sales still lag",
+      "link": "https://globalnews.ca/news/12207231/canadian-ev-sales-rebates/"
      }
     ]
    }
   ],
   "Europa além do centro": [
    {
-    "titulo": "Apparent Russian missile was flying toward arms depot in Finland, military says",
-    "resumo": "The commander of the Finnish Air Force said F/A-18 Hornet fighter jets were scrambled to shoot down a missile as it approached a weapons depot.",
-    "regiao": "Europa além do centro",
-    "regioes": [
-     "Europa além do centro",
-     "Rússia e Ásia Central",
-     "Estados Unidos"
-    ],
-    "tipo": "geral",
-    "ruido": false,
-    "n_veiculos": 9,
-    "veiculos": [
-     "ABC News",
-     "Financial Times",
-     "France 24",
-     "HuffPost",
-     "NPR",
-     "New York Times",
-     "Radio Free Europe",
-     "The Guardian",
-     "Washington Post"
-    ],
-    "locais": 2,
-    "nota": 31.98,
-    "links": [
-     {
-      "veiculo": "Washington Post",
-      "titulo": "Apparent Russian missile was flying toward arms depot in Finland, military says",
-      "link": "https://www.washingtonpost.com/world/2026/12/26/apparent-russian-missile-was-flying-toward-arms-depot-finland-military-says/"
-     },
-     {
-      "veiculo": "Washington Post",
-      "titulo": "Ukraine’s Christmas ceasefire ends with missiles and drones",
-      "link": "https://www.washingtonpost.com/world/2026/12/26/ukraines-christmas-ceasefire-ends-with-missiles-drones/"
-     },
-     {
-      "veiculo": "HuffPost",
-      "titulo": "Russia Hits Kyiv With Missiles After Christmas Truce Ends, Killing 1",
-      "link": "https://www.huffpost.com/entry/ap-eu-russia-ukraine-war-christmas-truce_n_6b2fce14e4b0a3316b866d18"
-     },
-     {
-      "veiculo": "Radio Free Europe",
-      "titulo": "Ukraine Hit By Deadly Russian Strikes After Christmas Cease-Fire Ends",
-      "link": "https://www.rferl.org/a/ukraine-hit-by-strikes-after-cease-fire/33928291.html"
-     },
-     {
-      "veiculo": "NPR",
-      "titulo": "Russia hits Kyiv with missiles after Christmas truce ends",
-      "link": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends"
-     },
-     {
-      "veiculo": "New York Times",
-      "titulo": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
-      "link": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html"
-     },
-     {
-      "veiculo": "ABC News",
-      "titulo": "Russia hits Kyiv after truce ends; Finland probes suspected Russian airspace breach",
-      "link": "https://abcnews.com/International/wireStory/russia-hits-kyiv-after-christmas-truce-ends-finland-139184061"
-     },
-     {
-      "veiculo": "France 24",
-      "titulo": "Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends",
-      "link": "https://www.france24.com/en/europe/20261226-russian-strikes-on-kyiv-kill-1-wound-13-after-christmas-ceasefire-ends"
-     }
-    ]
-   },
-   {
-    "titulo": "Prosecutors release new details after suspected Russian drone crashes in Poland",
-    "resumo": "\"Traces have been found indicating that an explosive may have detonated,\" the District Prosecutor's Office in Lublin announced on Sunday, adding that laboratory tests would need to be carried out before further comment.",
+    "titulo": "Drone that crashed in southeastern Poland was likely Russian, Polish minister says",
+    "resumo": "The Polish defense minister say a drone that crashed in southeastern Poland was likely a Russian device sent off course by the Ukrainian military",
     "regiao": "Europa além do centro",
     "regioes": [
      "Europa além do centro",
@@ -2102,12 +1982,12 @@
      "South China Morning Post"
     ],
     "locais": 3,
-    "nota": 22.3,
+    "nota": 22.17,
     "links": [
      {
-      "veiculo": "Euronews",
-      "titulo": "Prosecutors release new details after suspected Russian drone crashes in Poland",
-      "link": "https://www.euronews.com/2026/12/27/prosecutors-release-new-details-after-suspected-russian-drone-crashes-in-poland"
+      "veiculo": "ABC News",
+      "titulo": "Drone that crashed in southeastern Poland was likely Russian, Polish minister says",
+      "link": "https://abcnews.com/International/wireStory/drone-crashed-southeastern-poland-russian-polish-minister-139193389"
      },
      {
       "veiculo": "HuffPost",
@@ -2115,9 +1995,9 @@
       "link": "https://www.huffpost.com/entry/poland-russia-airspace-breach-drone_n_6b302363e4b03813b7a70422"
      },
      {
-      "veiculo": "ABC News",
-      "titulo": "Drone that crashed in southeastern Poland was likely Russian, Polish minister says",
-      "link": "https://abcnews.com/International/wireStory/drone-crashed-southeastern-poland-russian-polish-minister-139193389"
+      "veiculo": "Euronews",
+      "titulo": "Prosecutors release new details after suspected Russian drone crashes in Poland",
+      "link": "https://www.euronews.com/2026/12/27/prosecutors-release-new-details-after-suspected-russian-drone-crashes-in-poland"
      },
      {
       "veiculo": "Kyiv Independent",
@@ -2142,13 +2022,77 @@
     ]
    },
    {
-    "titulo": "Serbia votes in presidential election in the wake of deadly factory blasts",
-    "resumo": "Voting is underway in Serbia's presidential election, with a student movement expected to win",
+    "titulo": "Apparent Russian missile was flying toward arms depot in Finland, military says",
+    "resumo": "The commander of the Finnish Air Force said F/A-18 Hornet fighter jets were scrambled to shoot down a missile as it approached a weapons depot.",
+    "regiao": "Europa além do centro",
+    "regioes": [
+     "Europa além do centro",
+     "Rússia e Ásia Central"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 6,
+    "veiculos": [
+     "ABC News",
+     "Financial Times",
+     "France 24",
+     "HuffPost",
+     "The Guardian",
+     "Washington Post"
+    ],
+    "locais": 1,
+    "nota": 21.44,
+    "links": [
+     {
+      "veiculo": "Washington Post",
+      "titulo": "Apparent Russian missile was flying toward arms depot in Finland, military says",
+      "link": "https://www.washingtonpost.com/world/2026/12/26/apparent-russian-missile-was-flying-toward-arms-depot-finland-military-says/"
+     },
+     {
+      "veiculo": "Washington Post",
+      "titulo": "Ukraine’s Christmas ceasefire ends with missiles and drones",
+      "link": "https://www.washingtonpost.com/world/2026/12/26/ukraines-christmas-ceasefire-ends-with-missiles-drones/"
+     },
+     {
+      "veiculo": "HuffPost",
+      "titulo": "Russia Hits Kyiv With Missiles After Christmas Truce Ends, Killing 1",
+      "link": "https://www.huffpost.com/entry/ap-eu-russia-ukraine-war-christmas-truce_n_6b2fce14e4b0a3316b866d18"
+     },
+     {
+      "veiculo": "ABC News",
+      "titulo": "Russia hits Kyiv after truce ends; Finland probes suspected Russian airspace breach",
+      "link": "https://abcnews.com/International/wireStory/russia-hits-kyiv-after-christmas-truce-ends-finland-139184061"
+     },
+     {
+      "veiculo": "Financial Times",
+      "titulo": "Russia launches missile strikes on Ukraine as ceasefire ends",
+      "link": "https://www.ft.com/content/5ae852fa-4c64-4db0-a5c4-2fde23e9162e"
+     },
+     {
+      "veiculo": "France 24",
+      "titulo": "Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends",
+      "link": "https://www.france24.com/en/europe/20261226-russian-strikes-on-kyiv-kill-1-wound-13-after-christmas-ceasefire-ends"
+     },
+     {
+      "veiculo": "France 24",
+      "titulo": "Ukraine: One killed, 13 wounded in Kyiv as Christmas ceasefire ends",
+      "link": "https://www.france24.com/en/ukraine-one-killed-13-wounded-in-kyiv-as-christmas-ceasefire-ends"
+     },
+     {
+      "veiculo": "The Guardian",
+      "titulo": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
+      "link": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia"
+     }
+    ]
+   },
+   {
+    "titulo": "Serbia votes for president in shadow of factory blasts",
+    "resumo": "Radomir Saicic, a prominent figure in the student protest movement, is widely seen as the frontrunner for the presidency.",
     "regiao": "Europa além do centro",
     "regioes": [
      "Europa além do centro"
     ],
-    "tipo": "crise",
+    "tipo": "geral",
     "ruido": false,
     "n_veiculos": 5,
     "veiculos": [
@@ -2159,22 +2103,12 @@
      "Radio Free Europe"
     ],
     "locais": 2,
-    "nota": 20.9,
+    "nota": 20.76,
     "links": [
-     {
-      "veiculo": "ABC News",
-      "titulo": "Serbia votes in presidential election in the wake of deadly factory blasts",
-      "link": "https://abcnews.com/International/wireStory/serbia-votes-presidential-election-wake-deadly-factory-blasts-139192629"
-     },
      {
       "veiculo": "Deutsche Welle",
       "titulo": "Serbia votes for president in shadow of factory blasts",
       "link": "https://www.dw.com/en/serbia-votes-for-president-in-shadow-of-factory-blasts/a-80299723?maca=en-rss-en-world-4025-rdf"
-     },
-     {
-      "veiculo": "NPR",
-      "titulo": "Serbia votes in presidential election in the wake of deadly factory blasts",
-      "link": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts"
      },
      {
       "veiculo": "Radio Free Europe",
@@ -2182,9 +2116,60 @@
       "link": "https://www.rferl.org/a/serbia-presidential-election-explosions-vucic-protests/33928622.html"
      },
      {
+      "veiculo": "NPR",
+      "titulo": "Serbia votes in presidential election in the wake of deadly factory blasts",
+      "link": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts"
+     },
+     {
+      "veiculo": "ABC News",
+      "titulo": "Serbia votes in presidential election in the wake of deadly factory blasts",
+      "link": "https://abcnews.com/International/wireStory/serbia-votes-presidential-election-wake-deadly-factory-blasts-139192629"
+     },
+     {
       "veiculo": "France 24",
       "titulo": "Serbia votes for new president in wake of deadly arms factory blast",
       "link": "https://www.france24.com/en/europe/20261227-polls-open-in-serbian-presidential-vote-after-deadly-factory-blasts-overshadow-campaign"
+     }
+    ]
+   },
+   {
+    "titulo": "Evacúan tren en Dinamarca tras alerta por posible amenaza terrorista; policía califica situación de sospechosa",
+    "resumo": "El convoy que unía las ciudades danesas de Aarhus y Skanderborg tuvo que ser desalojado este domingo por motivos de seguridad ...",
+    "regiao": "Europa além do centro",
+    "regioes": [
+     "Europa além do centro"
+    ],
+    "tipo": "crise",
+    "ruido": false,
+    "n_veiculos": 4,
+    "veiculos": [
+     "ABC Color (Paraguai)",
+     "Infobae",
+     "Latinus (México)",
+     "Todo Noticias (Argentina)"
+    ],
+    "locais": 2,
+    "nota": 17.8,
+    "links": [
+     {
+      "veiculo": "Latinus (México)",
+      "titulo": "Evacúan tren en Dinamarca tras alerta por posible amenaza terrorista; policía califica situación de sospechosa",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b312c7d32ae455eba00fd941089ef33&url=https%3a%2f%2flatinus.us%2fmundo%2f2026%2f12%2f27%2fevacuan-tren-en-dinamarca-tras-alerta-por-posible-amenaza-terrorista-policia-califica-situacion-de-sospechosa-186440.html&c=8178267392186323135&mkt=es-mx"
+     },
+     {
+      "veiculo": "Todo Noticias (Argentina)",
+      "titulo": "Evacúan un tren en Dinamarca por una posible amenaza terrorista",
+      "link": "https://tn.com.ar/internacional/2026/12/27/evacuan-un-tren-en-dinamarca-por-una-posible-amenaza-terrorista/"
+     },
+     {
+      "veiculo": "ABC Color (Paraguai)",
+      "titulo": "Evacuado un tren en Dinamarca por una posible amenaza terrorista",
+      "link": "https://www.abc.com.py/internacionales/2026/12/27/evacuado-un-tren-en-dinamarca-por-una-posible-amenaza-terrorista/"
+     },
+     {
+      "veiculo": "Infobae",
+      "titulo": "Evacuado un tren en Dinamarca por una posible amenaza terrorista",
+      "link": "https://www.infobae.com/america/agencias/2026/12/27/evacuado-un-tren-en-dinamarca-por-una-posible-amenaza-terrorista/"
      }
     ]
    },
@@ -2205,7 +2190,7 @@
      "g1 Mundo"
     ],
     "locais": 2,
-    "nota": 11.97,
+    "nota": 11.94,
     "links": [
      {
       "veiculo": "g1 Mundo",
@@ -2220,67 +2205,91 @@
     ]
    },
    {
-    "titulo": "Finlândia suspeita de nova violação de seu espaço aéreo por avião militar russo",
-    "resumo": "O governo finlandês informou que um avião militar russo teria violado o espaço aéreo do país, em um novo episódio de tensão com Moscou. A suspeita surge poucas horas depois de Helsinque declarar que o \"objeto voador\" abatido na quarta-feira (23), no centro do país, era \"muito provavelmente\" um míssil de cruzeiro russo carregando explosivos.",
+    "titulo": "La participación en las presidenciales de Serbia se desploma drásticamente a las 14.00 horas",
+    "resumo": "",
     "regiao": "Europa além do centro",
     "regioes": [
-     "Europa além do centro",
-     "Rússia e Ásia Central"
+     "Europa além do centro"
     ],
     "tipo": "geral",
     "ruido": false,
     "n_veiculos": 2,
     "veiculos": [
-     "Expresso (Portugal)",
-     "RFI"
+     "Europa Press",
+     "Infobae"
     ],
     "locais": 2,
-    "nota": 10.63,
+    "nota": 11.9,
     "links": [
      {
-      "veiculo": "RFI Brasil",
-      "titulo": "Finlândia suspeita de nova violação de seu espaço aéreo por avião militar russo",
-      "link": "https://www.rfi.fr/br/europa/20261226-finl%C3%A2ndia-suspeita-de-nova-viola%C3%A7%C3%A3o-de-seu-espa%C3%A7o-a%C3%A9reo-por-avi%C3%A3o-militar-russo"
+      "veiculo": "Infobae",
+      "titulo": "La participación en las presidenciales de Serbia se desploma drásticamente a las 14.00 horas",
+      "link": "https://www.infobae.com/america/agencias/2026/12/27/la-participacion-en-las-presidenciales-de-serbia-se-desploma-drasticamente-a-las-1400-horas/"
      },
      {
-      "veiculo": "Expresso (Portugal)",
-      "titulo": "Polónia denuncia violação do seu espaço aéreo por drone russo",
-      "link": "https://expresso.pt/russia/2026-12-26-polonia-denuncia-violacao-do-seu-espaco-aereo-por-drone-russo-3fb9437c"
-     },
-     {
-      "veiculo": "Expresso (Portugal)",
-      "titulo": "Avião militar russo suspeito de violar espaço aéreo da Finlândia no Natal",
-      "link": "https://expresso.pt/internacional/2026-12-26-aviao-militar-russo-suspeito-de-violar-espaco-aereo-da-finlandia-no-natal-32f4edaa"
+      "veiculo": "Europa Press",
+      "titulo": "La participación en las presidenciales de Serbia se desploma drásticamente a las 14.00 horas",
+      "link": "https://www.europapress.es/internacional/noticia-participacion-presidenciales-serbia-desploma-drasticamente-1400-horas-20261227154951.html"
      }
     ]
    },
    {
-    "titulo": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-    "resumo": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
+    "titulo": "Ukraine Hit By Deadly Russian Strikes After Christmas Cease-Fire Ends",
+    "resumo": "Russia resumed its deadly attacks across Ukraine, Ukrainian authorities said on December 26, shortly after a US-brokered 48-hour Christmas cease-fire expired.",
     "regiao": "Europa além do centro",
     "regioes": [
      "Europa além do centro",
-     "Rússia e Ásia Central"
+     "Rússia e Ásia Central",
+     "Estados Unidos"
     ],
-    "tipo": "geral",
+    "tipo": "crise",
     "ruido": false,
     "n_veiculos": 2,
     "veiculos": [
-     "BBC",
-     "Kyiv Independent"
+     "New York Times",
+     "Radio Free Europe"
     ],
     "locais": 2,
-    "nota": 10.5,
+    "nota": 10.61,
     "links": [
      {
-      "veiculo": "BBC World",
-      "titulo": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-      "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss"
+      "veiculo": "Radio Free Europe",
+      "titulo": "Ukraine Hit By Deadly Russian Strikes After Christmas Cease-Fire Ends",
+      "link": "https://www.rferl.org/a/ukraine-hit-by-strikes-after-cease-fire/33928291.html"
      },
      {
-      "veiculo": "Kyiv Independent",
-      "titulo": "Finland investigates suspected Russian airspace violation on Christmas evening, minister says",
-      "link": "https://kyivindependent.com/finland-investigates-suspected-russian-airspace-violation-on-christmas-evening-minister-says/"
+      "veiculo": "New York Times",
+      "titulo": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
+      "link": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Governo atribui €15,6 milhões a 39 municípios que investiram em energia renovável",
+    "resumo": "A medida reconhece o contributo dos concelhos para as metas de energia renovável e tem em conta o impacto das infraestruturas na ocupação do solo e na paisagem",
+    "regiao": "Europa além do centro",
+    "regioes": [
+     "Europa além do centro"
+    ],
+    "tipo": "desenvolvimento",
+    "ruido": false,
+    "n_veiculos": 2,
+    "veiculos": [
+     "Expresso (Portugal)",
+     "Observador (Portugal)"
+    ],
+    "locais": 1,
+    "nota": 10.45,
+    "links": [
+     {
+      "veiculo": "Expresso (Portugal)",
+      "titulo": "Governo atribui €15,6 milhões a 39 municípios que investiram em energia renovável",
+      "link": "https://expresso.pt/governo/2026-12-27-governo-atribui-156-milhoes-a-39-municipios-que-investiram-em-energia-renovavel-b10ac13f"
+     },
+     {
+      "veiculo": "Observador (Portugal)",
+      "titulo": "Governo atribui 15,6 milhões por investimento em renováveis",
+      "link": "https://observador.pt/2026/12/27/governo-atribui-156-milhoes-de-euros-a-39-municipios-que-investiram-em-energia-renovavel/"
      }
     ]
    },
@@ -2300,7 +2309,7 @@
      "g1 Mundo"
     ],
     "locais": 1,
-    "nota": 10.38,
+    "nota": 10.35,
     "links": [
      {
       "veiculo": "RFI Brasil",
@@ -2315,156 +2324,76 @@
     ]
    },
    {
-    "titulo": "Russian attacks kill 10, injure 36 across Ukraine over past day, leaving six regions partially without power",
-    "resumo": "Russian forces continued to strike Ukraine's energy infrastructure overnight and into the morning, leaving residents without electricity in Kyiv and five oblasts, the Energy Ministry said. Kyiv remained partially without running water throughout the day.",
+    "titulo": "Finland investigates suspected Russian airspace violation on Christmas evening, minister says",
+    "resumo": "The suspected Russian airspace violation occurred in the Gulf of Finland in the southern part of the country, off the coast of Porvoo, according to Hakkanen.",
     "regiao": "Europa além do centro",
     "regioes": [
      "Europa além do centro",
      "Rússia e Ásia Central"
     ],
-    "tipo": "crise",
-    "ruido": false,
-    "n_veiculos": 2,
-    "veiculos": [
-     "Kyiv Independent",
-     "Radio Free Europe"
-    ],
-    "locais": 1,
-    "nota": 10.27,
-    "links": [
-     {
-      "veiculo": "Kyiv Independent",
-      "titulo": "Russian attacks kill 10, injure 36 across Ukraine over past day, leaving six regions partially without power",
-      "link": "https://kyivindependent.com/russian-attacks-kill-10-injure-36-across-ukraine-over-past-day-leaving-six-regions-partially-without-power/"
-     },
-     {
-      "veiculo": "Radio Free Europe",
-      "titulo": "Renewed Russian Strikes Kill At Least 5, Damage Energy Infrastructure In Ukraine",
-      "link": "https://www.rferl.org/a/russian-strikes-ukraine-energy-infrastructure/33928630.html"
-     },
-     {
-      "veiculo": "Kyiv Independent",
-      "titulo": "Russian attacks across Ukraine kill 4, injure 25 as Moscow targets energy infrastructure in Kyiv",
-      "link": "https://kyivindependent.com/russian-attacks-across-ukraine-kill-4-injure-25-as-moscow-targets-energy-infrastructure-in-kyiv/"
-     }
-    ]
-   },
-   {
-    "titulo": "SITAVA. Greve no handling da Ryanair com adesão de 90%",
-    "resumo": "Fernando Henriques, dirigente do SITAVA, garante que a paralisação maciça demonstra a força dos trabalhadores e avisa que a Ryanair terá mesmo de recuar nas propostas \"miserabilistas\".",
-    "regiao": "Europa além do centro",
-    "regioes": [
-     "Europa além do centro"
-    ],
     "tipo": "geral",
     "ruido": false,
     "n_veiculos": 2,
     "veiculos": [
-     "Expresso (Portugal)",
-     "Observador (Portugal)"
+     "BBC",
+     "Kyiv Independent"
     ],
-    "locais": 1,
-    "nota": 10.17,
+    "locais": 2,
+    "nota": 10.06,
     "links": [
      {
-      "veiculo": "Observador (Portugal)",
-      "titulo": "SITAVA. Greve no handling da Ryanair com adesão de 90%",
-      "link": "https://observador.pt/programas/resposta-pronta/sitava-greve-no-handling-da-ryanair-com-adesao-de-90/"
+      "veiculo": "BBC World",
+      "titulo": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+      "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss"
      },
      {
-      "veiculo": "Observador (Portugal)",
-      "titulo": "13h. 90% de adesão na greve do handling da Ryanair",
-      "link": "https://observador.pt/programas/noticiario/as-noticias-das-13h-2547/"
-     },
-     {
-      "veiculo": "Expresso (Portugal)",
-      "titulo": "Greve dos trabalhadores da Ryanair com adesão acima dos 90%; apenas serviços mínimos garantidos",
-      "link": "https://expresso.pt/lusa/2026-12-27-greve-dos-trabalhadores-da-ryanair-com-adesao-acima-dos-90-apenas-servicos-minimos-garantidos-92c1ce9e"
-     },
-     {
-      "veiculo": "Observador (Portugal)",
-      "titulo": "Ryanair. Greve com adesão de 90% afeta mais de 100 voos",
-      "link": "https://observador.pt/2026/12/27/dezenas-de-voos-cancelados-por-greve-na-ryanair-com-adesao-de-80-sindicato-acusa-empresa-de-substituir-trabalhadores-grevistas/"
-     },
-     {
-      "veiculo": "Observador (Portugal)",
-      "titulo": "12h. Ryanair. Greve cancela voos em Lisboa, Porto e Faro",
-      "link": "https://observador.pt/programas/noticiario/as-noticias-das-12h-2538/"
-     }
-    ]
-   },
-   {
-    "titulo": "Serbians head to the polls as voting gets underway in presidential election",
-    "resumo": "The vote comes two weeks after a deadly blast at an explosives factory killed at least 20 people and injured more than 1,700 others.",
-    "regiao": "Europa além do centro",
-    "regioes": [
-     "Europa além do centro",
-     "Europa central (grandes)"
-    ],
-    "tipo": "crise",
-    "ruido": false,
-    "n_veiculos": 2,
-    "veiculos": [
-     "Euronews",
-     "France 24"
-    ],
-    "locais": 1,
-    "nota": 9.94,
-    "links": [
-     {
-      "veiculo": "Euronews",
-      "titulo": "Serbians head to the polls as voting gets underway in presidential election",
-      "link": "https://www.euronews.com/2026/12/27/serbians-head-to-the-polls-as-voting-gets-underway-in-presidential-election"
-     },
-     {
-      "veiculo": "France 24",
-      "titulo": "Serbia to hold presidential election",
-      "link": "https://www.france24.com/en/serbia-to-hold-presidential-election"
+      "veiculo": "Kyiv Independent",
+      "titulo": "Finland investigates suspected Russian airspace violation on Christmas evening, minister says",
+      "link": "https://kyivindependent.com/finland-investigates-suspected-russian-airspace-violation-on-christmas-evening-minister-says/"
      }
     ]
    }
   ],
   "Europa central (grandes)": [
    {
-    "titulo": "Présidentielle 2027 : Jordan Bardella, dans l'ombre de la campagne Le Pen",
-    "resumo": "",
+    "titulo": "Tragedia en Camerún: al menos 20 personas murieron por una estampida en un estadio antes de un recital",
+    "resumo": "El hecho ocurrió en la previa al show del rapero francés Tiakola, que hace algunos días tuvo que suspender otro recital en Costa de Marfil por un episodio similar.",
     "regiao": "Europa central (grandes)",
     "regioes": [
      "Europa central (grandes)",
-     "Oriente Médio",
-     "Europa além do centro"
+     "América do Sul"
     ],
     "tipo": "geral",
     "ruido": false,
     "n_veiculos": 3,
     "veiculos": [
-     "Euronews",
-     "L'Express",
-     "Le Monde"
+     "Europa Press",
+     "Infobae",
+     "Todo Noticias (Argentina)"
     ],
     "locais": 2,
-    "nota": 14.28,
+    "nota": 13.88,
     "links": [
      {
-      "veiculo": "L'Express",
-      "titulo": "Présidentielle 2027 : Jordan Bardella, dans l'ombre de la campagne Le Pen",
-      "link": "https://www.lexpress.fr/politique/presidentielle-2027-jordan-bardella-dans-lombre-de-la-campagne-le-pen-Z2UNAARHHFATRGZOUDD7S6S6E4/"
+      "veiculo": "Todo Noticias (Argentina)",
+      "titulo": "Tragedia en Camerún: al menos 20 personas murieron por una estampida en un estadio antes de un recital",
+      "link": "https://tn.com.ar/internacional/2026/12/27/tragedia-en-camerun-al-menos-20-personas-murieron-por-una-estampida-en-un-estadio-antes-de-un-recital/"
      },
      {
-      "veiculo": "Le Monde",
-      "titulo": "Présidentielle 2027 : Teddy Riner en Guadeloupe pour relancer sa campagne",
-      "link": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/27/presidentielle-2027-teddy-riner-en-guadeloupe-pour-relancer-sa-campagne_6825757_6205049.html"
+      "veiculo": "Europa Press",
+      "titulo": "Al menos diez muertos y una docena de heridos en una estampida antes de un concierto en Camerún",
+      "link": "https://www.europapress.es/internacional/noticia-menos-diez-muertos-docena-heridos-estampida-antes-concierto-camerun-20261227141726.html"
      },
      {
-      "veiculo": "Euronews",
-      "titulo": "French candidate Teddy Riner holds first major rally in Guadeloupe amid poll struggles",
-      "link": "https://www.euronews.com/2026/12/26/french-candidate-teddy-riner-holds-first-major-rally-in-guadeloupe-amid-poll-struggles"
+      "veiculo": "Infobae",
+      "titulo": "Tragedia en Camerún: al menos 20 muertos en una estampida antes de un concierto",
+      "link": "https://www.infobae.com/america/mundo/2026/12/27/tragedia-en-camerun-al-menos-nueve-jovenes-murieron-en-una-estampida-antes-de-un-concierto/"
      }
     ]
    },
    {
-    "titulo": "«Tout le monde est très inquiet»: en Meurthe-et-Moselle, le village de Bauzemont suspendu à la disparition de Joy, 15 ans",
-    "resumo": "REPORTAGE - L’adolescente a quitté le domicile familial dans la nuit du 23 au 24 décembre et reste, depuis, introuvable. Sa trottinette et son téléphone ont été découverts dans le canal qui doit progressivement être vidé pour les recherches.",
+    "titulo": "Los equipos de emergencia tratan de reflotar una embarcación de recreo encallada en Lanzarote con 1.500 litros de gasoil",
+    "resumo": "El Gobierno de Canarias y el Cabildo han activado la prealerta por riesgo de contaminación marina, aunque no se han detectado vertidos",
     "regiao": "Europa central (grandes)",
     "regioes": [
      "Europa central (grandes)"
@@ -2473,21 +2402,21 @@
     "ruido": false,
     "n_veiculos": 2,
     "veiculos": [
-     "Le Figaro",
-     "Le Monde"
+     "ABC Color (Paraguai)",
+     "El País"
     ],
-    "locais": 1,
-    "nota": 10.49,
+    "locais": 2,
+    "nota": 10.48,
     "links": [
      {
-      "veiculo": "Le Figaro",
-      "titulo": "«Tout le monde est très inquiet»: en Meurthe-et-Moselle, le village de Bauzemont suspendu à la disparition de Joy, 15 ans",
-      "link": "https://www.lefigaro.fr/faits-divers/tout-le-monde-est-tres-inquiet-en-meurthe-et-moselle-le-village-de-bauzemont-suspendu-a-la-disparition-de-joy-15-ans-20261227"
+      "veiculo": "El País",
+      "titulo": "Los equipos de emergencia tratan de reflotar una embarcación de recreo encallada en Lanzarote con 1.500 litros de gasoil",
+      "link": "https://elpais.com/espana/2026-12-27/los-equipos-de-emergencia-tratan-de-reflotar-una-embarcacion-de-recreo-encallada-en-lanzarote-con-1500-litros-de-gasoil.html"
      },
      {
-      "veiculo": "Le Monde",
-      "titulo": "Disparition de Joy Valentin en Meurthe-et-Moselle : les recherches ont repris afin de retrouver l’adolescente portée disparue",
-      "link": "https://www.lemonde.fr/societe/article/2026/12/27/disparition-de-joy-valentin-en-meurthe-et-moselle-les-recherches-ont-repris-afin-de-retrouver-l-adolescente-portee-disparue_6825864_3224.html"
+      "veiculo": "ABC Color (Paraguai)",
+      "titulo": "Trabajan para reflotar una embarcación encallada en España con 1.500 litros de gasóleo",
+      "link": "https://www.abc.com.py/internacionales/2026/12/27/trabajan-para-reflotar-una-embarcacion-encallada-en-espana-con-1500-litros-de-gasoleo/"
      }
     ]
    },
@@ -2506,7 +2435,7 @@
      "g1 Mundo"
     ],
     "locais": 1,
-    "nota": 10.35,
+    "nota": 10.31,
     "links": [
      {
       "veiculo": "BBC News Brasil",
@@ -2517,6 +2446,110 @@
       "veiculo": "g1 Mundo",
       "titulo": "O que é a Câmara dos Lordes que o governo do Reino Unido quer abolir após quase 7 séculos de história",
       "link": "https://g1.globo.com/mundo/noticia/2026/12/27/o-que-e-a-camara-dos-lordes-que-o-governo-do-reino-unido-quer-abolir-apos-quase-7-seculos-de-historia.ghtml"
+     }
+    ]
+   },
+   {
+    "titulo": "Global house prices falling - but Italy bucks EU trend over last 15 years",
+    "resumo": "Real global house prices have fallen for 16 consecutive quarters, a record since 2008. From 2010 to 2025, Italian nominal prices fell 2%, versus a 61% rise in the EU.",
+    "regiao": "Europa central (grandes)",
+    "regioes": [
+     "Europa central (grandes)"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 2,
+    "veiculos": [
+     "Euronews",
+     "Financial Times"
+    ],
+    "locais": 1,
+    "nota": 10.29,
+    "links": [
+     {
+      "veiculo": "Euronews",
+      "titulo": "Global house prices falling - but Italy bucks EU trend over last 15 years",
+      "link": "https://www.euronews.com/2026/12/27/global-house-prices-falling-but-italy-bucks-eu-trend-over-last-15-years"
+     },
+     {
+      "veiculo": "Financial Times",
+      "titulo": "Global real house prices suffer longest losing streak since 2008",
+      "link": "https://www.ft.com/content/0ab543a7-7afb-4aa5-b743-95408def1759?syn-25a6b1a6=1"
+     }
+    ]
+   },
+   {
+    "titulo": "«Tout le monde est très inquiet»: en Meurthe-et-Moselle, le village de Bauzemont suspendu à la disparition de Joy, 15 ans",
+    "resumo": "REPORTAGE - L’adolescente a quitté le domicile familial dans la nuit du 23 au 24 décembre et reste, depuis, introuvable. Sa trottinette et son téléphone ont été découverts dans le canal qui doit progressivement être vidé pour les recherches.",
+    "regiao": "Europa central (grandes)",
+    "regioes": [
+     "Europa central (grandes)"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 2,
+    "veiculos": [
+     "Le Figaro",
+     "Le Monde"
+    ],
+    "locais": 1,
+    "nota": 10.17,
+    "links": [
+     {
+      "veiculo": "Le Figaro",
+      "titulo": "«Tout le monde est très inquiet»: en Meurthe-et-Moselle, le village de Bauzemont suspendu à la disparition de Joy, 15 ans",
+      "link": "https://www.lefigaro.fr/faits-divers/tout-le-monde-est-tres-inquiet-en-meurthe-et-moselle-le-village-de-bauzemont-suspendu-a-la-disparition-de-joy-15-ans-20261227"
+     },
+     {
+      "veiculo": "Le Monde",
+      "titulo": "Disparition de Joy Valentin en Meurthe-et-Moselle : les recherches ont repris afin de retrouver l’adolescente portée disparue",
+      "link": "https://www.lemonde.fr/societe/article/2026/12/27/disparition-de-joy-valentin-en-meurthe-et-moselle-les-recherches-ont-repris-afin-de-retrouver-l-adolescente-portee-disparue_6825864_3224.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Amancio Ortega : comment le fondateur de Zara est devenu le plus grand investisseur immobilier au monde",
+    "resumo": "",
+    "regiao": "Europa central (grandes)",
+    "regioes": [
+     "Europa central (grandes)"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 1,
+    "veiculos": [
+     "L'Express"
+    ],
+    "locais": 1,
+    "nota": 7.49,
+    "links": [
+     {
+      "veiculo": "L'Express",
+      "titulo": "Amancio Ortega : comment le fondateur de Zara est devenu le plus grand investisseur immobilier au monde",
+      "link": "https://www.lexpress.fr/economie/amancio-ortega-comment-le-fondateur-de-zara-est-devenu-le-plus-grand-investisseur-immobilier-au-VUD346OOHFAULPNJEJD4GZYHWQ/"
+     }
+    ]
+   },
+   {
+    "titulo": "Frédéric Beigbeder a lu le livre de Rodrigo Fresán : «Happy birthday, mister Gatsby !»",
+    "resumo": "CHRONIQUE - Gatsby le Magnifique est sorti il y a cent ans ; un Argentin lui souhaite son anniversaire.",
+    "regiao": "Europa central (grandes)",
+    "regioes": [
+     "Europa central (grandes)"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 1,
+    "veiculos": [
+     "Le Figaro"
+    ],
+    "locais": 1,
+    "nota": 7.49,
+    "links": [
+     {
+      "veiculo": "Le Figaro",
+      "titulo": "Frédéric Beigbeder a lu le livre de Rodrigo Fresán : «Happy birthday, mister Gatsby !»",
+      "link": "https://www.lefigaro.fr/livres/frederic-beigbeder-a-lu-le-livre-de-rodrigo-fresan-happy-birthday-mister-gatsby-20261227"
      }
     ]
    },
@@ -2534,7 +2567,7 @@
      "Der Spiegel"
     ],
     "locais": 1,
-    "nota": 7.46,
+    "nota": 7.42,
     "links": [
      {
       "veiculo": "Der Spiegel Economia",
@@ -2545,7 +2578,7 @@
    },
    {
     "titulo": "Belastungstest für Koalition: Grüne bereiten Abstimmung zu AfD-Prüfung im Bundestag vor",
-    "resumo": "Die Grünen wollen die Prüfung eines AfD-Verbots zur Gewissensfrage machen: Die Bundestagsabgeordneten sollen jenseits von Fraktionslinien abstimmen. Das könnte das Bündnis aus CDU und SPD belasten.",
+    "resumo": "Die Grünen wollen die Prüfung eines AfD-Verbotsantrags zur Gewissensfrage machen: Die Bundestagsabgeordneten sollen jenseits von Fraktionslinien abstimmen. Das könnte das Bündnis aus CDU und SPD belasten.",
     "regiao": "Europa central (grandes)",
     "regioes": [
      "Europa central (grandes)"
@@ -2557,35 +2590,12 @@
      "Der Spiegel"
     ],
     "locais": 1,
-    "nota": 7.44,
+    "nota": 7.4,
     "links": [
      {
       "veiculo": "Der Spiegel Política",
       "titulo": "Belastungstest für Koalition: Grüne bereiten Abstimmung zu AfD-Prüfung im Bundestag vor",
       "link": "https://www.spiegel.de/politik/deutschland/belastungstest-fuer-koalition-gruene-bereiten-abstimmung-zu-afd-pruefung-im-bundestag-vor-a-dc9ec94b-15e7-4840-999c-6da9c5607556#ref=rss"
-     }
-    ]
-   },
-   {
-    "titulo": "From Diderot to Dalí, a medieval Auvergne paper mill still handcrafts its sheets",
-    "resumo": "It is an old mill in central France, in the Puy-de-Dôme department, seemingly untouched by time. Its paper has served Diderot's Encyclopaedia, printers of the French Constitution, and even Picasso and Dalí.",
-    "regiao": "Europa central (grandes)",
-    "regioes": [
-     "Europa central (grandes)"
-    ],
-    "tipo": "geral",
-    "ruido": false,
-    "n_veiculos": 1,
-    "veiculos": [
-     "Euronews"
-    ],
-    "locais": 1,
-    "nota": 7.42,
-    "links": [
-     {
-      "veiculo": "Euronews",
-      "titulo": "From Diderot to Dalí, a medieval Auvergne paper mill still handcrafts its sheets",
-      "link": "https://www.euronews.com/2026/12/27/from-diderot-to-dali-a-medieval-auvergne-paper-mill-still-handcrafts-its-sheets"
      }
     ]
    },
@@ -2603,81 +2613,12 @@
      "ERR News (Estônia)"
     ],
     "locais": 1,
-    "nota": 7.42,
+    "nota": 7.38,
     "links": [
      {
       "veiculo": "ERR News (Estônia)",
       "titulo": "243,000 cruise ship tourists visited Tallinn this year",
       "link": "https://news.err.ee/1610234393/243-000-cruise-ship-tourists-visited-tallinn-this-year"
-     }
-    ]
-   },
-   {
-    "titulo": "Jean Sévillia : « Lire et relire Alexandre Soljénitsyne »",
-    "resumo": "CHRONIQUE - Une sélection des meilleurs chapitres de « La Roue rouge », immense cycle romanesque dans lequel Soljénitsyne a mis en scène la révolution russe.",
-    "regiao": "Europa central (grandes)",
-    "regioes": [
-     "Europa central (grandes)"
-    ],
-    "tipo": "geral",
-    "ruido": false,
-    "n_veiculos": 1,
-    "veiculos": [
-     "Le Figaro"
-    ],
-    "locais": 1,
-    "nota": 7.38,
-    "links": [
-     {
-      "veiculo": "Le Figaro",
-      "titulo": "Jean Sévillia : « Lire et relire Alexandre Soljénitsyne »",
-      "link": "https://www.lefigaro.fr/histoire/livres/jean-sevillia-lire-et-relire-alexandre-soljenitsyne-20261227"
-     }
-    ]
-   },
-   {
-    "titulo": "Ryad Mezzour, ministre marocain de l'Industrie : \"Quand l'Europe éternue, notre économie s'enrhume\"",
-    "resumo": "",
-    "regiao": "Europa central (grandes)",
-    "regioes": [
-     "Europa central (grandes)"
-    ],
-    "tipo": "desenvolvimento",
-    "ruido": false,
-    "n_veiculos": 1,
-    "veiculos": [
-     "L'Express"
-    ],
-    "locais": 1,
-    "nota": 7.36,
-    "links": [
-     {
-      "veiculo": "L'Express",
-      "titulo": "Ryad Mezzour, ministre marocain de l'Industrie : \"Quand l'Europe éternue, notre économie s'enrhume\"",
-      "link": "https://www.lexpress.fr/economie/politique-economique/ryad-mezzour-ministre-marocain-de-lindustrie-quand-leurope-eternue-notre-economie-senrhume-PIB3KGBKAJAQBLES2H36L56EPI/"
-     }
-    ]
-   },
-   {
-    "titulo": "UK implements ‘anti-drone’ defense zones; in the South Atlantic drones are part of defense",
-    "resumo": "United Kingdom defense sites will be better protected from hostile drones as restricted airspace is introduced at 155 new sites across Great Britain. The new ‘anti-drone zones’, which took effect on Christmas Eve, mean that any drones entering a restricted airspace zone without permission will commit an offence under the National Security Act, and service personnel may take immediate action, inclu",
-    "regiao": "Europa central (grandes)",
-    "regioes": [
-     "Europa central (grandes)"
-    ],
-    "tipo": "geral",
-    "ruido": false,
-    "n_veiculos": 1,
-    "veiculos": [
-     "MercoPress"
-    ],
-    "locais": 1,
-    "nota": 7.32,
-    "links": [
-     {
-      "veiculo": "MercoPress",
-      "titulo": "UK implements ‘anti-drone’ defense zones; in the South Atlantic drones are part of defense",
-      "link": "https://en.mercopress.com/2026/12/27/uk-implements-anti-drone-defense-zones-in-the-south-atlantic-drones-are-part-of-defense?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
      }
     ]
    }
@@ -2692,16 +2633,15 @@
     ],
     "tipo": "crise",
     "ruido": false,
-    "n_veiculos": 5,
+    "n_veiculos": 4,
     "veiculos": [
-     "Al Jazeera",
      "BBC",
      "Dawn (Paquistão)",
      "France 24",
      "The Guardian"
     ],
     "locais": 2,
-    "nota": 20.85,
+    "nota": 17.72,
     "links": [
      {
       "veiculo": "France 24",
@@ -2729,11 +2669,6 @@
       "link": "https://www.dawn.com/news/2054128/indian-border-traders-fear-disruption-from-hasinas-promised-return"
      },
      {
-      "veiculo": "Al Jazeera",
-      "titulo": "Why Sheikh Hasina wants to return to Bangladesh despite a death sentence",
-      "link": "https://www.aljazeera.com/news/2026/12/27/why-sheikh-hasina-wants-to-return-to-bangladesh-despite-a-death-sentence?traffic_source=rss"
-     },
-     {
       "veiculo": "The Guardian",
       "titulo": "Bangladesh’s ousted PM Sheikh Hasina faces ‘immediate’ arrest if she returns Monday, prosecutor warns",
       "link": "https://www.theguardian.com/world/2026/dec/27/bangladesh-sheikh-hasina-return-immediate-arrest-prosecutor"
@@ -2756,7 +2691,7 @@
      "South China Morning Post"
     ],
     "locais": 3,
-    "nota": 16.2,
+    "nota": 16.07,
     "links": [
      {
       "veiculo": "ABC News",
@@ -2791,7 +2726,7 @@
      "The Guardian"
     ],
     "locais": 1,
-    "nota": 12.34,
+    "nota": 12.3,
     "links": [
      {
       "veiculo": "HuffPost",
@@ -2811,42 +2746,13 @@
     ]
    },
    {
-    "titulo": "Un terremoto de magnitud 4,9 sacude el norte de la India sin que se reporten daños",
-    "resumo": "",
+    "titulo": "Hyderabad crime rises 7% in 2026; crimes against women up 19%, cybercrime climbs 47%",
+    "resumo": "Cybercrime cases rise 47% and NDPS cases increase 39%; drug seizures show a shift in the quantities of substances recovered, while road accident deaths fall 16%",
     "regiao": "Índia e Sul da Ásia",
     "regioes": [
      "Índia e Sul da Ásia"
     ],
     "tipo": "crise",
-    "ruido": false,
-    "n_veiculos": 2,
-    "veiculos": [
-     "ABC Color (Paraguai)",
-     "Infobae"
-    ],
-    "locais": 1,
-    "nota": 10.09,
-    "links": [
-     {
-      "veiculo": "ABC Color (Paraguai)",
-      "titulo": "Un terremoto de magnitud 4,9 sacude el norte de la India sin que se reporten daños",
-      "link": "https://www.abc.com.py/internacionales/2026/12/27/un-terremoto-de-magnitud-49-sacude-el-norte-de-la-india-sin-que-se-reporten-danos/"
-     },
-     {
-      "veiculo": "Infobae",
-      "titulo": "Un terremoto de magnitud 4,9 sacude el norte de la India sin que se reporten daños",
-      "link": "https://www.infobae.com/america/agencias/2026/12/27/un-terremoto-de-magnitud-49-sacude-el-norte-de-la-india-sin-que-se-reporten-danos/"
-     }
-    ]
-   },
-   {
-    "titulo": "Will respectfully accept Kumaraswamy’s advice: D.K. Shivakumar",
-    "resumo": "The Chief Minister says Kanakapura is the root of his political life; vows to repay people’s trust and support",
-    "regiao": "Índia e Sul da Ásia",
-    "regioes": [
-     "Índia e Sul da Ásia"
-    ],
-    "tipo": "geral",
     "ruido": false,
     "n_veiculos": 1,
     "veiculos": [
@@ -2857,8 +2763,8 @@
     "links": [
      {
       "veiculo": "The Hindu",
-      "titulo": "Will respectfully accept Kumaraswamy’s advice: D.K. Shivakumar",
-      "link": "https://www.thehindu.com/news/national/karnataka/will-respectfully-accept-kumaraswamys-advice-dk-shivakumar/article71861849.ece"
+      "titulo": "Hyderabad crime rises 7% in 2026; crimes against women up 19%, cybercrime climbs 47%",
+      "link": "https://www.thehindu.com/news/national/telangana/cybercrime-cases-rise-47-and-ndps-cases-increase-39-drug-seizures-show-a-shift-in-the-quantities-of-substances-recovered-while-road-accident-deaths-fall-16/article71861511.ece"
      }
     ]
    },
@@ -2876,12 +2782,58 @@
      "Dawn (Paquistão)"
     ],
     "locais": 1,
-    "nota": 7.49,
+    "nota": 7.45,
     "links": [
      {
       "veiculo": "Dawn (Paquistão)",
       "titulo": "President Zardari terms Karachi ‘jugular vein’ of Sindh, says cannot be separated",
       "link": "https://www.dawn.com/news/2054154/president-zardari-terms-karachi-jugular-vein-of-sindh-says-cannot-be-separated"
+     }
+    ]
+   },
+   {
+    "titulo": "High-level panel working to resolve electricity employees’ issues: Minister",
+    "resumo": "",
+    "regiao": "Índia e Sul da Ásia",
+    "regioes": [
+     "Índia e Sul da Ásia"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 1,
+    "veiculos": [
+     "The Hindu"
+    ],
+    "locais": 1,
+    "nota": 7.4,
+    "links": [
+     {
+      "veiculo": "The Hindu",
+      "titulo": "High-level panel working to resolve electricity employees’ issues: Minister",
+      "link": "https://www.thehindu.com/news/national/andhra-pradesh/high-level-panel-working-to-resolve-electricity-employees-issues-minister/article71861852.ece"
+     }
+    ]
+   },
+   {
+    "titulo": "Snowfall brings life to a halt in Indian-controlled Kashmir",
+    "resumo": "The fiercest snowfall in a decade has brought life to a standstill in Indian-controlled Kashmir",
+    "regiao": "Índia e Sul da Ásia",
+    "regioes": [
+     "Índia e Sul da Ásia"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 1,
+    "veiculos": [
+     "ABC News"
+    ],
+    "locais": 1,
+    "nota": 7.39,
+    "links": [
+     {
+      "veiculo": "ABC News",
+      "titulo": "Snowfall brings life to a halt in Indian-controlled Kashmir",
+      "link": "https://abcnews.com/International/wireStory/snowfall-brings-life-halt-indian-controlled-kashmir-139193720"
      }
     ]
    },
@@ -2899,12 +2851,35 @@
      "BBC"
     ],
     "locais": 1,
-    "nota": 7.34,
+    "nota": 7.3,
     "links": [
      {
       "veiculo": "BBC News Brasil",
       "titulo": "A história de 1,5 bilhão de pessoas: como é o maior museu do mundo, que a Índia quer inaugurar em 2027",
       "link": "https://www.bbc.com/portuguese/articles/cqvg2rgp8g04o?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "titulo": "Kavitha seeks ₹200 crore for Kondagattu temple development; hill shrine witnesses heavy influx of devotees on penultimate day of Nijaroopa Darshan",
+    "resumo": "",
+    "regiao": "Índia e Sul da Ásia",
+    "regioes": [
+     "Índia e Sul da Ásia"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 1,
+    "veiculos": [
+     "The Hindu"
+    ],
+    "locais": 1,
+    "nota": 7.3,
+    "links": [
+     {
+      "veiculo": "The Hindu",
+      "titulo": "Kavitha seeks ₹200 crore for Kondagattu temple development; hill shrine witnesses heavy influx of devotees on penultimate day of Nijaroopa Darshan",
+      "link": "https://www.thehindu.com/news/national/telangana/kavitha-seeks-200-crore-for-kondagattu-temple-development-hill-shrine-witnesses-heavy-influx-of-devotees-on-penultimate-day-of-nijaroopa-darshan/article71862290.ece"
      }
     ]
    },
@@ -2922,58 +2897,12 @@
      "Dawn (Paquistão)"
     ],
     "locais": 1,
-    "nota": 7.31,
+    "nota": 7.27,
     "links": [
      {
       "veiculo": "Dawn (Paquistão)",
       "titulo": "Chenab at Punjab's Marala and Khanki in low flood after rains, release of water from India",
       "link": "https://www.dawn.com/news/2054143/chenab-at-punjabs-marala-and-khanki-in-low-flood-after-rains-release-of-water-from-india"
-     }
-    ]
-   },
-   {
-    "titulo": "NIT-C proposes weekly meditation sessions for police officers",
-    "resumo": "The free programme will be conducted under the institute’s Bharatiya Jnana Parampara Kendram at a time and venue chosen by the police, says NIT-C",
-    "regiao": "Índia e Sul da Ásia",
-    "regioes": [
-     "Índia e Sul da Ásia"
-    ],
-    "tipo": "geral",
-    "ruido": false,
-    "n_veiculos": 1,
-    "veiculos": [
-     "The Hindu"
-    ],
-    "locais": 1,
-    "nota": 7.29,
-    "links": [
-     {
-      "veiculo": "The Hindu",
-      "titulo": "NIT-C proposes weekly meditation sessions for police officers",
-      "link": "https://www.thehindu.com/news/national/kerala/nit-c-proposes-weekly-meditation-sessions-for-police-officers/article71861860.ece"
-     }
-    ]
-   },
-   {
-    "titulo": "14 travellers stranded in AJK's Leepa Valley after heavy snowfall rescued by army personnel: state media",
-    "resumo": "The Pakistan Army rescued 14 travellers stranded in Azad Jammu and Kashmir’s Leepa Valley due to heavy snowfall, state media reported on Sunday. State broadcaster Radio Pakistan reported that army personnel evacuated and transported the tourists to safe locations in coordination with the district administration. In another operation, five people were rescued by the army after a vehicle belonging t",
-    "regiao": "Índia e Sul da Ásia",
-    "regioes": [
-     "Índia e Sul da Ásia"
-    ],
-    "tipo": "geral",
-    "ruido": false,
-    "n_veiculos": 1,
-    "veiculos": [
-     "Dawn (Paquistão)"
-    ],
-    "locais": 1,
-    "nota": 7.15,
-    "links": [
-     {
-      "veiculo": "Dawn (Paquistão)",
-      "titulo": "14 travellers stranded in AJK's Leepa Valley after heavy snowfall rescued by army personnel: state media",
-      "link": "https://www.dawn.com/news/2054135/14-travellers-stranded-in-ajks-leepa-valley-after-heavy-snowfall-rescued-by-army-personnel-state-media"
      }
     ]
    }
@@ -2996,7 +2925,7 @@
      "g1 Mundo"
     ],
     "locais": 1,
-    "nota": 12.18,
+    "nota": 12.14,
     "links": [
      {
       "veiculo": "RFI Brasil",
@@ -3030,7 +2959,7 @@
      "South China Morning Post"
     ],
     "locais": 2,
-    "nota": 11.25,
+    "nota": 11.31,
     "links": [
      {
       "veiculo": "ABC News",
@@ -3041,6 +2970,36 @@
       "veiculo": "South China Morning Post",
       "titulo": "Fire in Japan’s Hokkaido leaves 4 dead, others missing",
       "link": "https://www.scmp.com/news/asia/east-asia/article/3379454/fire-japans-hokkaido-leaves-3-dead-others-missing"
+     }
+    ]
+   },
+   {
+    "titulo": "China cierra sus investigaciones comerciales sobre EEUU y advierte de represalias sin publicar los resultados",
+    "resumo": "Las autoridades de China han dado por finalizadas dos investigaciones sobre las posibles trabas comerciales impuestas por Estados Unidos y han advertido de que actuarán en consonancia con los resultados obtenidos, si bien ha anunciado que sus conclusiones se solo se harán públicas \"en el momento oportuno\",",
+    "regiao": "China e Leste da Ásia",
+    "regioes": [
+     "China e Leste da Ásia",
+     "Estados Unidos"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 2,
+    "veiculos": [
+     "Europa Press",
+     "Infobae"
+    ],
+    "locais": 2,
+    "nota": 10.57,
+    "links": [
+     {
+      "veiculo": "Europa Press",
+      "titulo": "China cierra sus investigaciones comerciales sobre EEUU y advierte de represalias sin publicar los resultados",
+      "link": "https://www.europapress.es/internacional/noticia-china-cierra-investigaciones-comerciales-eeuu-advierte-represalias-publicar-resultados-20261227150541.html"
+     },
+     {
+      "veiculo": "Infobae",
+      "titulo": "China cierra sus investigaciones comerciales sobre EEUU y augura represalias sin publicar los resultados",
+      "link": "https://www.infobae.com/america/agencias/2026/12/27/china-cierra-sus-investigaciones-comerciales-sobre-eeuu-y-augura-represalias-sin-publicar-los-resultados/"
      }
     ]
    },
@@ -3059,7 +3018,7 @@
      "g1 Mundo"
     ],
     "locais": 1,
-    "nota": 8.96,
+    "nota": 8.92,
     "links": [
      {
       "veiculo": "DW Brasil",
@@ -3087,7 +3046,7 @@
      "South China Morning Post"
     ],
     "locais": 1,
-    "nota": 7.48,
+    "nota": 7.44,
     "links": [
      {
       "veiculo": "South China Morning Post",
@@ -3110,35 +3069,12 @@
      "Yonhap (Coreia do Sul)"
     ],
     "locais": 1,
-    "nota": 7.42,
+    "nota": 7.38,
     "links": [
      {
       "veiculo": "Yonhap (Coreia do Sul)",
       "titulo": "Lee urges BOK labor union to support relocation plan",
       "link": "https://en.yna.co.kr/view/AEN20261227002500320"
-     }
-    ]
-   },
-   {
-    "titulo": "MITS professor takes part in International IEEE meetings in China",
-    "resumo": "",
-    "regiao": "China e Leste da Ásia",
-    "regioes": [
-     "China e Leste da Ásia"
-    ],
-    "tipo": "geral",
-    "ruido": false,
-    "n_veiculos": 1,
-    "veiculos": [
-     "The Hindu"
-    ],
-    "locais": 1,
-    "nota": 7.39,
-    "links": [
-     {
-      "veiculo": "The Hindu",
-      "titulo": "MITS professor takes part in International IEEE meetings in China",
-      "link": "https://www.thehindu.com/news/national/andhra-pradesh/mits-professor-takes-part-in-international-ieee-meetings-in-china/article71861978.ece"
      }
     ]
    },
@@ -3156,7 +3092,7 @@
      "South China Morning Post"
     ],
     "locais": 1,
-    "nota": 7.35,
+    "nota": 7.31,
     "links": [
      {
       "veiculo": "South China Morning Post",
@@ -3179,7 +3115,7 @@
      "Yonhap (Coreia do Sul)"
     ],
     "locais": 1,
-    "nota": 7.25,
+    "nota": 7.21,
     "links": [
      {
       "veiculo": "Yonhap (Coreia do Sul)",
@@ -3202,7 +3138,7 @@
      "South China Morning Post"
     ],
     "locais": 1,
-    "nota": 7.24,
+    "nota": 7.2,
     "links": [
      {
       "veiculo": "South China Morning Post",
@@ -3225,7 +3161,7 @@
      "South China Morning Post"
     ],
     "locais": 1,
-    "nota": 7.13,
+    "nota": 7.09,
     "links": [
      {
       "veiculo": "South China Morning Post",
@@ -3250,7 +3186,7 @@
      "El País"
     ],
     "locais": 1,
-    "nota": 6.69,
+    "nota": 6.65,
     "links": [
      {
       "veiculo": "El País América",
@@ -3273,7 +3209,7 @@
      "The Guardian"
     ],
     "locais": 1,
-    "nota": 5.98,
+    "nota": 5.95,
     "links": [
      {
       "veiculo": "The Guardian",
@@ -3296,7 +3232,7 @@
      "The Guardian"
     ],
     "locais": 1,
-    "nota": 5.56,
+    "nota": 5.53,
     "links": [
      {
       "veiculo": "The Guardian",
@@ -3319,7 +3255,7 @@
      "The Guardian"
     ],
     "locais": 1,
-    "nota": 5.42,
+    "nota": 5.38,
     "links": [
      {
       "veiculo": "The Guardian",
@@ -3343,7 +3279,7 @@
      "South China Morning Post"
     ],
     "locais": 1,
-    "nota": 5.03,
+    "nota": 4.99,
     "links": [
      {
       "veiculo": "South China Morning Post",
@@ -3363,7 +3299,7 @@
     ],
     "tipo": "crise",
     "ruido": false,
-    "n_veiculos": 12,
+    "n_veiculos": 14,
     "veiculos": [
      "Al Jazeera",
      "BBC",
@@ -3373,13 +3309,15 @@
      "Financial Times",
      "France 24",
      "La Jornada",
+     "Le Monde",
+     "NPR",
      "New York Times",
      "South China Morning Post",
      "The Guardian",
      "Washington Post"
     ],
-    "locais": 4,
-    "nota": 44.97,
+    "locais": 5,
+    "nota": 52.49,
     "links": [
      {
       "veiculo": "BBC World",
@@ -3387,14 +3325,9 @@
       "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
      },
      {
-      "veiculo": "France 24",
-      "titulo": "Hezbollah commander killed near Beirut",
-      "link": "https://www.france24.com/en/hezbollah-commander-killed-near-beirut"
-     },
-     {
-      "veiculo": "Deutsche Welle",
-      "titulo": "Israel hits east Lebanon after strike kills Hezbollah leader",
-      "link": "https://www.dw.com/en/israel-hits-east-lebanon-after-strike-kills-hezbollah-leader/a-80300556?maca=en-rss-en-world-4025-rdf"
+      "veiculo": "NPR",
+      "titulo": "Israel kills Hezbollah military chief in major attack in Lebanon",
+      "link": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon"
      },
      {
       "veiculo": "Financial Times",
@@ -3402,24 +3335,96 @@
       "link": "https://www.ft.com/content/9d0b3304-8b2e-4b7b-ba77-d8d7afdf9363"
      },
      {
+      "veiculo": "Deutsche Welle",
+      "titulo": "Israel hits east Lebanon after strike kills Hezbollah leader",
+      "link": "https://www.dw.com/en/israel-hits-east-lebanon-after-strike-kills-hezbollah-leader/a-80300556?maca=en-rss-en-world-4025-rdf"
+     },
+     {
+      "veiculo": "France 24",
+      "titulo": "Hezbollah commander killed near Beirut",
+      "link": "https://www.france24.com/en/hezbollah-commander-killed-near-beirut"
+     },
+     {
+      "veiculo": "Al Jazeera",
+      "titulo": "Jerusalem Daily: Israel kills a Hezbollah leader as protests in Tel Aviv in",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/jerusalem-daily-israel-kills-a-hezbollah-leader-as-protests-in-tel-aviv-in?traffic_source=rss"
+     },
+     {
       "veiculo": "Washington Post",
       "titulo": "Israel targets senior Hezbollah commander in strike on Beirut suburb",
       "link": "https://www.washingtonpost.com/world/2026/12/26/israel-targets-senior-hezbollah-commander-strike-beirut-suburb/"
      },
      {
-      "veiculo": "Al Jazeera",
-      "titulo": "Hezbollah commander’s killing thrusts Lebanon into new round of uncertainty",
-      "link": "https://www.aljazeera.com/features/2026/12/27/hezbollah-commanders-killing-thrusts-lebanon-into-new-round-of-uncertainty?traffic_source=rss"
-     },
-     {
       "veiculo": "New York Times",
       "titulo": "Israel Targets Senior Hezbollah Leader in Lebanon",
       "link": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-hezbollah-lebanon.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Israeli Protest Against New Government Turns Violent As Eisenkot Warns Against Incitement",
+    "resumo": "Thousands of Israelis have gathered for the latest anti-government protests, with some clashing with police and blocking Tel Aviv's main highway.",
+    "regiao": "Oriente Médio",
+    "regioes": [
+     "Oriente Médio"
+    ],
+    "tipo": "crise",
+    "ruido": false,
+    "n_veiculos": 10,
+    "veiculos": [
+     "Euronews",
+     "Expresso (Portugal)",
+     "Folha Mundo",
+     "HuffPost",
+     "La Tercera (Chile)",
+     "Latinus (México)",
+     "NPR",
+     "New York Times",
+     "Observador (Portugal)",
+     "South China Morning Post"
+    ],
+    "locais": 6,
+    "nota": 41.78,
+    "links": [
+     {
+      "veiculo": "HuffPost",
+      "titulo": "Israeli Protest Against New Government Turns Violent As Eisenkot Warns Against Incitement",
+      "link": "https://www.huffpost.com/entry/israeli-protest-against-new-government-turns-violent-as-eisenkot-warns-against-incitement_n_6b307c8fe4b08ac840958932"
      },
      {
-      "veiculo": "Dawn (Paquistão)",
-      "titulo": "Israeli military kills Hezbollah commander, group says",
-      "link": "https://www.dawn.com/news/2054124/israeli-military-kills-hezbollah-commander-group-says"
+      "veiculo": "Latinus (México)",
+      "titulo": "Protestas contra el nuevo gobierno de Israel dejan 31 policías heridos; Netanyahu llama a seguir \"luchando\"",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b312c7d32ae455eba00fd941089ef33&url=https%3a%2f%2flatinus.us%2fmundo%2f2026%2f12%2f27%2fprotestas-contra-el-nuevo-gobierno-de-israel-dejan-31-policias-heridos-netanyahu-llama-a-seguir-luchando-186433.html&c=13118586712123357090&mkt=es-mx"
+     },
+     {
+      "veiculo": "NPR",
+      "titulo": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
+      "link": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement"
+     },
+     {
+      "veiculo": "Folha Mundo",
+      "titulo": "Em novo protesto em Israel, Netanyahu acusa Eisenkot de agir sob ordens de árabes",
+      "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/em-novo-protesto-em-israel-netanyahu-acusa-eisenkot-de-agir-sob-ordens-de-arabes.shtml"
+     },
+     {
+      "veiculo": "Euronews",
+      "titulo": "At least 31 police officers injured as anti-government protests continue in Israel",
+      "link": "https://www.euronews.com/2026/12/27/at-least-31-police-officers-injured-as-anti-government-protests-continue-in-israel"
+     },
+     {
+      "veiculo": "New York Times",
+      "titulo": "What to Know About the Anti-Government Protests in Israel",
+      "link": "https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html"
+     },
+     {
+      "veiculo": "Expresso (Portugal)",
+      "titulo": "Cem detidos em Telavive após protesto convocado por Netanyahu contra Governo de Eisenkot",
+      "link": "https://expresso.pt/medio-oriente/2026-12-27-cem-detidos-em-telavive-apos-protesto-convocado-por-netanyahu-contra-governo-de-eisenkot-03c89d72"
+     },
+     {
+      "veiculo": "Expresso (Portugal)",
+      "titulo": "Netanyahu volta a mobilizar apoiantes contra Eisenkot: confrontos em Telavive deixam cinco polícias feridos",
+      "link": "https://expresso.pt/medio-oriente/2026-12-26-netanyahu-volta-a-mobilizar-apoiantes-contra-eisenkot-confrontos-em-telavive-deixam-cinco-policias-feridos-b3b99b04"
      }
     ]
    },
@@ -3432,10 +3437,8 @@
     ],
     "tipo": "crise",
     "ruido": false,
-    "n_veiculos": 10,
+    "n_veiculos": 8,
     "veiculos": [
-     "ABC Color (Paraguai)",
-     "Clarín",
      "Deutsche Welle",
      "Expresso (Portugal)",
      "Folha Mundo",
@@ -3446,7 +3449,7 @@
      "g1 Mundo"
     ],
     "locais": 4,
-    "nota": 38.98,
+    "nota": 32.97,
     "links": [
      {
       "veiculo": "Folha Mundo",
@@ -3469,14 +3472,14 @@
       "link": "https://g1.globo.com/mundo/noticia/2026/12/27/israel-lanca-onda-de-ataques-no-libano-apos-matar-comandante-do-hezbollah.ghtml"
      },
      {
-      "veiculo": "Latinus (México)",
-      "titulo": "Israel lanza oleada de ataques en el Líbano tras agresión mortal contra el jefe del Estado Mayor de Hezbolá",
-      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b311f8228ba45aab03c448fd0959bc4&url=https%3a%2f%2flatinus.us%2fmundo%2f2026%2f12%2f27%2fisrael-lanza-oleada-de-ataques-en-el-libano-tras-agresion-mortal-contra-el-jefe-del-estado-mayor-de-hezbola-186431.html&c=9051289486967631347&mkt=es-mx"
-     },
-     {
       "veiculo": "RFI Brasil",
       "titulo": "Após trégua de Natal, Hezbollah retoma protestos no Líbano e bloqueia acesso ao aeroporto de Beirute",
       "link": "https://www.rfi.fr/br/mundo/20261226-ap%C3%B3s-tr%C3%A9gua-de-natal-hezbollah-retoma-protestos-no-l%C3%ADbano-e-bloqueia-acesso-ao-aeroporto-de-beirute"
+     },
+     {
+      "veiculo": "Latinus (México)",
+      "titulo": "Israel lanza oleada de ataques en el Líbano tras agresión mortal contra el jefe del Estado Mayor de Hezbolá",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b312c7d32ae455eba00fd941089ef33&url=https%3a%2f%2flatinus.us%2fmundo%2f2026%2f12%2f27%2fisrael-lanza-oleada-de-ataques-en-el-libano-tras-agresion-mortal-contra-el-jefe-del-estado-mayor-de-hezbola-186431.html&c=9051289486967631347&mkt=es-mx"
      },
      {
       "veiculo": "Todo Noticias (Argentina)",
@@ -3484,109 +3487,9 @@
       "link": "https://tn.com.ar/internacional/2026/12/27/israel-confirmo-la-muerte-de-un-jefe-militar-de-hezbollah-en-un-bombardeo-e-intensifico-los-ataques-en-el-libano/"
      },
      {
-      "veiculo": "Clarín",
-      "titulo": "Un alto mando militar de Hezbollah murió en un bombardeo de Israel y El Líbano denuncia una \"escalada\" de los ataques",
-      "link": "https://www.clarin.com/mundo/alto-mando-militar-hezbollah-murio-bombardeo-israel-libano-denuncia-escalada-ataques_0_HLLC78AYVo.html"
-     }
-    ]
-   },
-   {
-    "titulo": "Israeli Protest Against New Government Turns Violent As Eisenkot Warns Against Incitement",
-    "resumo": "Thousands of Israelis have gathered for the latest anti-government protests, with some clashing with police and blocking Tel Aviv's main highway.",
-    "regiao": "Oriente Médio",
-    "regioes": [
-     "Oriente Médio"
-    ],
-    "tipo": "crise",
-    "ruido": false,
-    "n_veiculos": 7,
-    "veiculos": [
-     "Expresso (Portugal)",
-     "Folha Mundo",
-     "HuffPost",
-     "NPR",
-     "New York Times",
-     "Observador (Portugal)",
-     "South China Morning Post"
-    ],
-    "locais": 4,
-    "nota": 29.82,
-    "links": [
-     {
-      "veiculo": "HuffPost",
-      "titulo": "Israeli Protest Against New Government Turns Violent As Eisenkot Warns Against Incitement",
-      "link": "https://www.huffpost.com/entry/israeli-protest-against-new-government-turns-violent-as-eisenkot-warns-against-incitement_n_6b307c8fe4b08ac840958932"
-     },
-     {
-      "veiculo": "NPR",
-      "titulo": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
-      "link": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement"
-     },
-     {
-      "veiculo": "Folha Mundo",
-      "titulo": "Em novo protesto em Israel, Netanyahu acusa Eisenkot de agir sob ordens de árabes",
-      "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/em-novo-protesto-em-israel-netanyahu-acusa-eisenkot-de-agir-sob-ordens-de-arabes.shtml"
-     },
-     {
-      "veiculo": "New York Times",
-      "titulo": "What to Know About the Anti-Government Protests in Israel",
-      "link": "https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html"
-     },
-     {
       "veiculo": "Expresso (Portugal)",
-      "titulo": "Cem detidos em Telavive após protesto convocado por Netanyahu contra Governo de Eisenkot",
-      "link": "https://expresso.pt/medio-oriente/2026-12-27-cem-detidos-em-telavive-apos-protesto-convocado-por-netanyahu-contra-governo-de-eisenkot-03c89d72"
-     },
-     {
-      "veiculo": "Observador (Portugal)",
-      "titulo": "Cem manifestantes detidos em protestos violentos em Telavive",
-      "link": "https://observador.pt/2026/12/27/pelo-menos-100-manifestantes-detidos-em-protestos-violentos-em-telavive/"
-     },
-     {
-      "veiculo": "Expresso (Portugal)",
-      "titulo": "Netanyahu volta a mobilizar apoiantes contra Eisenkot: confrontos em Telavive deixam cinco polícias feridos",
-      "link": "https://expresso.pt/medio-oriente/2026-12-26-netanyahu-volta-a-mobilizar-apoiantes-contra-eisenkot-confrontos-em-telavive-deixam-cinco-policias-feridos-b3b99b04"
-     },
-     {
-      "veiculo": "South China Morning Post",
-      "titulo": "Israel’s new PM warns against incitement as anti-government protest turns violent",
-      "link": "https://www.scmp.com/news/world/middle-east/article/3379422/israels-new-pm-warns-against-incitement-anti-government-protest-turns-violent"
-     }
-    ]
-   },
-   {
-    "titulo": "Irán afirma que otros cuatro petroleros han chocado con minas en plena escalada en Ormuz",
-    "resumo": "",
-    "regiao": "Oriente Médio",
-    "regioes": [
-     "Oriente Médio",
-     "Estados Unidos"
-    ],
-    "tipo": "geral",
-    "ruido": false,
-    "n_veiculos": 3,
-    "veiculos": [
-     "ABC Color (Paraguai)",
-     "Infobae",
-     "La Jornada"
-    ],
-    "locais": 2,
-    "nota": 14.79,
-    "links": [
-     {
-      "veiculo": "ABC Color (Paraguai)",
-      "titulo": "Irán afirma que otros cuatro petroleros han chocado con minas en plena escalada en Ormuz",
-      "link": "https://www.abc.com.py/internacionales/2026/12/27/iran-afirma-que-otros-cuatro-petroleros-han-chocado-con-minas-en-plena-escalada-en-ormuz/"
-     },
-     {
-      "veiculo": "Infobae",
-      "titulo": "Irán afirma que otros cuatro petroleros han chocado con minas en plena escalada en Ormuz",
-      "link": "https://www.infobae.com/america/agencias/2026/12/27/iran-afirma-que-otros-cuatro-petroleros-han-chocado-con-minas-en-plena-escalada-en-ormuz/"
-     },
-     {
-      "veiculo": "La Jornada",
-      "titulo": "Se incendian otros 2 buques tras chocar con minas en Ormuz, informa ejército iraní",
-      "link": "https://www.jornada.com.mx/2026/12/27/mundo/017n2mun?partner=rss"
+      "titulo": "Israel anuncia ataque contra alto responsável militar do Hezbollah no Líbano",
+      "link": "https://expresso.pt/medio-oriente/conflito/2026-12-26-israel-anuncia-ataque-contra-alto-responsavel-militar-do-hezbollah-no-libano-9d103195"
      }
     ]
    },
@@ -3607,7 +3510,7 @@
      "New York Times"
     ],
     "locais": 2,
-    "nota": 14.6,
+    "nota": 14.56,
     "links": [
      {
       "veiculo": "BBC World",
@@ -3643,7 +3546,7 @@
      "NPR"
     ],
     "locais": 2,
-    "nota": 14.12,
+    "nota": 13.99,
     "links": [
      {
       "veiculo": "NPR",
@@ -3678,7 +3581,7 @@
      "HuffPost"
     ],
     "locais": 1,
-    "nota": 13.08,
+    "nota": 13.05,
     "links": [
      {
       "veiculo": "BBC World",
@@ -3719,7 +3622,7 @@
      "New York Times"
     ],
     "locais": 1,
-    "nota": 12.13,
+    "nota": 12.09,
     "links": [
      {
       "veiculo": "HuffPost",
@@ -3753,7 +3656,7 @@
      "Washington Post"
     ],
     "locais": 2,
-    "nota": 11.78,
+    "nota": 11.75,
     "links": [
      {
       "veiculo": "Washington Post",
@@ -3768,8 +3671,37 @@
     ]
    },
    {
-    "titulo": "Israël : nouvelles scènes d’émeutes d’extrémistes de droite à Tel Aviv",
-    "resumo": "Des centaines de manifestants ont participé samedi soir à des heurts en marge d’un rassemblement de l’opposition menée par Benyamin Netanyahou contre le gouvernement de Gadi Eisenkot.",
+    "titulo": "Irán condena el ataque “terrorista” israelí en el que ha muerto el jefe militar de Hezbolá",
+    "resumo": "El Ministerio de Asuntos Exteriores de Irán señaló que “este crimen supone una flagrante violación de la soberanía nacional y de la integridad territorial de Líbano y va en contra de los principios fundamentales de la Carta de la ONU y del Derecho Internacional”",
+    "regiao": "Oriente Médio",
+    "regioes": [
+     "Oriente Médio"
+    ],
+    "tipo": "crise",
+    "ruido": false,
+    "n_veiculos": 2,
+    "veiculos": [
+     "Europa Press",
+     "La Tercera (Chile)"
+    ],
+    "locais": 2,
+    "nota": 11.17,
+    "links": [
+     {
+      "veiculo": "La Tercera (Chile)",
+      "titulo": "Irán condena el ataque “terrorista” israelí en el que ha muerto el jefe militar de Hezbolá",
+      "link": "https://www.latercera.com/mundo/noticia/iran-condena-el-ataque-terrorista-israeli-en-el-que-ha-muerto-el-jefe-militar-de-hezbola/"
+     },
+     {
+      "veiculo": "Europa Press",
+      "titulo": "Irán condena el ataque \"terrorista\" israelí en el que ha muerto el jefe militar de Hezbolá",
+      "link": "https://www.europapress.es/internacional/noticia-iran-condena-ataque-terrorista-israeli-muerto-jefe-militar-hezbola-20261227135726.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Fuerzas gubernamentales del Yemen lanzan una contraofensiva para frenar a hutíes en Taiz",
+    "resumo": "",
     "regiao": "Oriente Médio",
     "regioes": [
      "Oriente Médio"
@@ -3778,21 +3710,21 @@
     "ruido": false,
     "n_veiculos": 2,
     "veiculos": [
-     "Le Figaro",
-     "Le Monde"
+     "ABC Color (Paraguai)",
+     "Infobae"
     ],
     "locais": 1,
-    "nota": 10.28,
+    "nota": 10.19,
     "links": [
      {
-      "veiculo": "Le Figaro",
-      "titulo": "Israël : nouvelles scènes d’émeutes d’extrémistes de droite à Tel Aviv",
-      "link": "https://www.lefigaro.fr/international/israel-nouvelles-scenes-d-emeutes-d-extremistes-de-droite-a-tel-aviv-20261227"
+      "veiculo": "ABC Color (Paraguai)",
+      "titulo": "Fuerzas gubernamentales del Yemen lanzan una contraofensiva para frenar a hutíes en Taiz",
+      "link": "https://www.abc.com.py/internacionales/2026/12/27/fuerzas-gubernamentales-del-yemen-lanzan-una-contraofensiva-para-frenar-a-huties-en-taiz/"
      },
      {
-      "veiculo": "Le Monde",
-      "titulo": "Israël : une centaine de personnes arrêtées après de nouvelles émeutes lors d’un nouveau rassemblement contre le gouvernement de Gadi Eisenkot",
-      "link": "https://www.lemonde.fr/international/article/2026/12/27/israel-une-centaine-de-personnes-arretees-apres-de-nouvelles-emeutes-lors-d-un-nouveau-rassemblement-contre-le-gouvernement-de-gadi-eisenkot_6825877_3210.html"
+      "veiculo": "Infobae",
+      "titulo": "Fuerzas gubernamentales del Yemen lanzan una contraofensiva para frenar a hutíes en Taiz",
+      "link": "https://www.infobae.com/america/agencias/2026/12/27/fuerzas-gubernamentales-del-yemen-lanzan-una-contraofensiva-para-frenar-a-huties-en-taiz/"
      }
     ]
    }
@@ -3814,7 +3746,7 @@
      "Kyiv Independent"
     ],
     "locais": 2,
-    "nota": 10.88,
+    "nota": 10.74,
     "links": [
      {
       "veiculo": "Kyiv Independent",
@@ -3829,8 +3761,38 @@
     ]
    },
    {
-    "titulo": "Rússia retoma ataques à Ucrânia após fim da trégua de Natal e convoca 286 mil homens para 2027",
-    "resumo": "O presidente russo, Vladimir Putin, assinou um decreto na sexta-feira (25) que prevê a convocação de 286 mil homens para o serviço militar obrigatório em 2027, enquanto os ataques russos contra a Ucrânia foram retomados poucas horas depois do fim da trégua de Natal, de 48 horas.",
+    "titulo": "Finlândia suspeita de nova violação de seu espaço aéreo por avião militar russo",
+    "resumo": "O governo finlandês informou que um avião militar russo teria violado o espaço aéreo do país, em um novo episódio de tensão com Moscou. A suspeita surge poucas horas depois de Helsinque declarar que o \"objeto voador\" abatido na quarta-feira (23), no centro do país, era \"muito provavelmente\" um míssil de cruzeiro russo carregando explosivos.",
+    "regiao": "Rússia e Ásia Central",
+    "regioes": [
+     "Rússia e Ásia Central",
+     "Europa além do centro"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 2,
+    "veiculos": [
+     "Expresso (Portugal)",
+     "RFI"
+    ],
+    "locais": 2,
+    "nota": 10.6,
+    "links": [
+     {
+      "veiculo": "RFI Brasil",
+      "titulo": "Finlândia suspeita de nova violação de seu espaço aéreo por avião militar russo",
+      "link": "https://www.rfi.fr/br/europa/20261226-finl%C3%A2ndia-suspeita-de-nova-viola%C3%A7%C3%A3o-de-seu-espa%C3%A7o-a%C3%A9reo-por-avi%C3%A3o-militar-russo"
+     },
+     {
+      "veiculo": "Expresso (Portugal)",
+      "titulo": "Polónia denuncia violação do seu espaço aéreo por drone russo",
+      "link": "https://expresso.pt/russia/2026-12-26-polonia-denuncia-violacao-do-seu-espaco-aereo-por-drone-russo-3fb9437c"
+     }
+    ]
+   },
+   {
+    "titulo": "Russian drone attacks on residential buildings in Kremenchuk kill 1, injure 26",
+    "resumo": "Earlier overnight, Russia launched 229 drones against Ukraine, including 144 jet-powered Shahed-type drones, Ukraine's Air Force reported.",
     "regiao": "Rússia e Ásia Central",
     "regioes": [
      "Rússia e Ásia Central",
@@ -3840,50 +3802,31 @@
     "ruido": false,
     "n_veiculos": 2,
     "veiculos": [
-     "RFI",
-     "g1 Mundo"
+     "Kyiv Independent",
+     "Radio Free Europe"
     ],
     "locais": 1,
-    "nota": 8.6,
-    "links": [
-     {
-      "veiculo": "RFI Brasil",
-      "titulo": "Rússia retoma ataques à Ucrânia após fim da trégua de Natal e convoca 286 mil homens para 2027",
-      "link": "https://www.rfi.fr/br/mundo/20261226-r%C3%BAssia-retoma-ataques-%C3%A0-ucr%C3%A2nia-ap%C3%B3s-fim-da-tr%C3%A9gua-de-natal-e-convoca-286-mil-homens-para-2027"
-     },
-     {
-      "veiculo": "g1 Mundo",
-      "titulo": "Uma hora após fim da trégua de Natal, Rússia ataca Kiev e deixa 1 morto e 13 feridos",
-      "link": "https://g1.globo.com/mundo/noticia/2026/12/26/russia-ataca-kiev-com-misseis-apos-fim-de-tregua-de-natal.ghtml"
-     }
-    ]
-   },
-   {
-    "titulo": "General Staff: Russia has lost 1,707,751 troops in Ukraine since Feb. 24, 2022",
-    "resumo": "The number includes 2,110 casualties that Russian forces suffered over the past day.",
-    "regiao": "Rússia e Ásia Central",
-    "regioes": [
-     "Rússia e Ásia Central",
-     "Europa além do centro"
-    ],
-    "tipo": "geral",
-    "ruido": false,
-    "n_veiculos": 1,
-    "veiculos": [
-     "Kyiv Independent"
-    ],
-    "locais": 1,
-    "nota": 7.01,
+    "nota": 10.49,
     "links": [
      {
       "veiculo": "Kyiv Independent",
-      "titulo": "General Staff: Russia has lost 1,707,751 troops in Ukraine since Feb. 24, 2022",
-      "link": "https://kyivindependent.com/general-staff-russia-has-lost-1-707-751-troops-in-ukraine-since-feb-24-2022/"
+      "titulo": "Russian drone attacks on residential buildings in Kremenchuk kill 1, injure 26",
+      "link": "https://kyivindependent.com/russian-drone-attacks-on-residential-buildings-in-kremenchuk-kill-1-injure-26/"
      },
      {
       "veiculo": "Kyiv Independent",
-      "titulo": "General Staff: Russia has lost 1,705,641 troops in Ukraine since Feb. 24, 2022",
-      "link": "https://kyivindependent.com/general-staff-russia-has-lost-1-705-641-troops-in-ukraine-since-feb-24-2022/"
+      "titulo": "Russian attacks kill 10, injure 36 across Ukraine over past day, leaving six regions partially without power",
+      "link": "https://kyivindependent.com/russian-attacks-kill-10-injure-36-across-ukraine-over-past-day-leaving-six-regions-partially-without-power/"
+     },
+     {
+      "veiculo": "Radio Free Europe",
+      "titulo": "Renewed Russian Strikes Kill At Least 5, Damage Energy Infrastructure In Ukraine",
+      "link": "https://www.rferl.org/a/russian-strikes-ukraine-energy-infrastructure/33928630.html"
+     },
+     {
+      "veiculo": "Kyiv Independent",
+      "titulo": "Russian attacks across Ukraine kill 4, injure 25 as Moscow targets energy infrastructure in Kyiv",
+      "link": "https://kyivindependent.com/russian-attacks-across-ukraine-kill-4-injure-25-as-moscow-targets-energy-infrastructure-in-kyiv/"
      }
     ]
    },
@@ -3902,12 +3845,36 @@
      "Radio Free Europe"
     ],
     "locais": 1,
-    "nota": 6.94,
+    "nota": 6.9,
     "links": [
      {
       "veiculo": "Radio Free Europe",
       "titulo": "Russia’s War Dead In Ukraine: Are Regions Paying The Price For Kremlin Decisions?",
       "link": "https://www.rferl.org/a/russia-ukraine-regions-war-statistics/33926668.html"
+     }
+    ]
+   },
+   {
+    "titulo": "General Staff: Russia has lost 1,707,751 troops in Ukraine since Feb. 24, 2022",
+    "resumo": "The number includes 2,110 casualties that Russian forces suffered over the past day.",
+    "regiao": "Rússia e Ásia Central",
+    "regioes": [
+     "Rússia e Ásia Central",
+     "Europa além do centro"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 1,
+    "veiculos": [
+     "Kyiv Independent"
+    ],
+    "locais": 1,
+    "nota": 6.87,
+    "links": [
+     {
+      "veiculo": "Kyiv Independent",
+      "titulo": "General Staff: Russia has lost 1,707,751 troops in Ukraine since Feb. 24, 2022",
+      "link": "https://kyivindependent.com/general-staff-russia-has-lost-1-707-751-troops-in-ukraine-since-feb-24-2022/"
      }
     ]
    },
@@ -3926,36 +3893,12 @@
      "Kyiv Independent"
     ],
     "locais": 1,
-    "nota": 6.82,
+    "nota": 6.68,
     "links": [
      {
       "veiculo": "Kyiv Independent",
       "titulo": "Media investigation identifies over 300,000 Russian soldiers killed in Ukraine",
       "link": "https://kyivindependent.com/media-investigation-identifies-over-300-000-russian-soldiers-killed-in-ukraine/"
-     }
-    ]
-   },
-   {
-    "titulo": "Zelenskyy warns of potential 'massive' Russian attack before New Year",
-    "resumo": "The second of three 48-hour ceasefires between Ukrainian and Russian forces is due to take place from 31 December to 2 January.",
-    "regiao": "Rússia e Ásia Central",
-    "regioes": [
-     "Rússia e Ásia Central",
-     "Europa além do centro"
-    ],
-    "tipo": "crise",
-    "ruido": false,
-    "n_veiculos": 1,
-    "veiculos": [
-     "Euronews"
-    ],
-    "locais": 1,
-    "nota": 6.54,
-    "links": [
-     {
-      "veiculo": "Euronews",
-      "titulo": "Zelenskyy warns of potential 'massive' Russian attack before New Year",
-      "link": "https://www.euronews.com/2026/12/27/zelenskyy-warns-of-potential-massive-russian-attack-ahead-of-new-year"
      }
     ]
    },
@@ -3974,12 +3917,36 @@
      "RFI"
     ],
     "locais": 1,
-    "nota": 6.42,
+    "nota": 6.38,
     "links": [
      {
       "veiculo": "RFI Brasil",
       "titulo": "Zelensky pede 'desescalada' no conflito com a Rússia e alerta para possíveis ataques antes do Ano-Novo",
       "link": "https://www.rfi.fr/br/europa/20261226-zelensky-pede-desescalada-no-conflito-com-a-r%C3%BAssia-e-alerta-para-poss%C3%ADveis-ataques-antes-do-ano-novo"
+     }
+    ]
+   },
+   {
+    "titulo": "Zelenskyy warns of potential 'massive' Russian attack before New Year",
+    "resumo": "The second of three 48-hour ceasefires between Ukrainian and Russian forces is due to take place from 31 December to 2 January.",
+    "regiao": "Rússia e Ásia Central",
+    "regioes": [
+     "Rússia e Ásia Central",
+     "Europa além do centro"
+    ],
+    "tipo": "crise",
+    "ruido": false,
+    "n_veiculos": 1,
+    "veiculos": [
+     "Euronews"
+    ],
+    "locais": 1,
+    "nota": 6.01,
+    "links": [
+     {
+      "veiculo": "Euronews",
+      "titulo": "Zelenskyy warns of potential 'massive' Russian attack before New Year",
+      "link": "https://www.euronews.com/2026/12/27/zelenskyy-warns-of-potential-massive-russian-attack-ahead-of-new-year"
      }
     ]
    },
@@ -4022,35 +3989,12 @@
      "El País"
     ],
     "locais": 1,
-    "nota": 5.8,
+    "nota": 5.76,
     "links": [
      {
       "veiculo": "El País América",
       "titulo": "2026, el año en el que Rusia estiró las líneas rojas de Europa",
       "link": "https://elpais.com/internacional/2026-12-27/2026-el-ano-en-el-que-rusia-estiro-las-lineas-rojas-de-europa.html"
-     }
-    ]
-   },
-   {
-    "titulo": "Estonian Christian Orthodox Church replaces Metropolitan Eugene as synod chair",
-    "resumo": "The Moscow-linked Estonian Christian Orthodox Church (EKÕK) has elected Bishop Daniel to replace Metropolitan Eugene as chairman of its governing synod.",
-    "regiao": "Rússia e Ásia Central",
-    "regioes": [
-     "Rússia e Ásia Central"
-    ],
-    "tipo": "geral",
-    "ruido": false,
-    "n_veiculos": 1,
-    "veiculos": [
-     "ERR News (Estônia)"
-    ],
-    "locais": 1,
-    "nota": 5.6,
-    "links": [
-     {
-      "veiculo": "ERR News (Estônia)",
-      "titulo": "Estonian Christian Orthodox Church replaces Metropolitan Eugene as synod chair",
-      "link": "https://news.err.ee/1610233981/estonian-christian-orthodox-church-replaces-metropolitan-eugene-as-synod-chair"
      }
     ]
    }
@@ -4075,7 +4019,7 @@
      "g1 Mundo"
     ],
     "locais": 1,
-    "nota": 16.45,
+    "nota": 16.42,
     "links": [
      {
       "veiculo": "RFI Brasil",
@@ -4125,7 +4069,7 @@
      "The Guardian"
     ],
     "locais": 3,
-    "nota": 15.79,
+    "nota": 15.55,
     "links": [
      {
       "veiculo": "The Guardian EUA",
@@ -4161,7 +4105,7 @@
      "The Guardian"
     ],
     "locais": 2,
-    "nota": 14.91,
+    "nota": 14.87,
     "links": [
      {
       "veiculo": "NBC News",
@@ -4181,6 +4125,36 @@
     ]
    },
    {
+    "titulo": "EU despliega aviones militares en Florida en medio de amenazas de Trump de intervenir Cuba",
+    "resumo": "Entre las aeronaves hay al menos ocho KC-135 Stratotankers que se han reposicionado en la base aérea MacDill en Tampa y otros fueron desplazado en Key West, situado a apenas 145 kilómetros de la costa ...",
+    "regiao": "Estados Unidos",
+    "regioes": [
+     "Estados Unidos",
+     "México, América Central e Caribe"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 2,
+    "veiculos": [
+     "La Tercera (Chile)",
+     "Latinus (México)"
+    ],
+    "locais": 2,
+    "nota": 11.1,
+    "links": [
+     {
+      "veiculo": "Latinus (México)",
+      "titulo": "EU despliega aviones militares en Florida en medio de amenazas de Trump de intervenir Cuba",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b312c7d32ae455eba00fd941089ef33&url=https%3a%2f%2flatinus.us%2feu%2f2026%2f12%2f27%2feu-despliega-aviones-militares-en-florida-en-medio-de-amenazas-de-trump-de-intervenir-cuba-186435.html&c=5058791455465403686&mkt=es-mx"
+     },
+     {
+      "veiculo": "La Tercera (Chile)",
+      "titulo": "EE.UU. reposiciona al menos 22 aviones militares en sus bases en Florida, frente a Cuba",
+      "link": "https://www.latercera.com/mundo/noticia/eeuu-reposiciona-al-menos-22-aviones-militares-en-sus-bases-en-florida-frente-a-cuba/"
+     }
+    ]
+   },
+   {
     "titulo": "Oklahoma City recibe cada vez a más mujeres y niños migrantes, una tendencia que se replica en otros estados de EU",
     "resumo": "Un análisis de AP revela que el 72% de quienes declararon a la ciudad como destino son de estos grupos, mientras el endurecimiento del asilo frena la vida cotidiana de las familias en el país ...",
     "regiao": "Estados Unidos",
@@ -4196,12 +4170,12 @@
      "Latinus (México)"
     ],
     "locais": 1,
-    "nota": 9.86,
+    "nota": 9.32,
     "links": [
      {
       "veiculo": "Latinus (México)",
       "titulo": "Oklahoma City recibe cada vez a más mujeres y niños migrantes, una tendencia que se replica en otros estados de EU",
-      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b311f8228ba45aab03c448fd0959bc4&url=https%3a%2f%2flatinus.us%2feu%2f2026%2f12%2f27%2foklahoma-city-recibe-cada-vez-a-mas-mujeres-y-ninos-migrantes-una-tendencia-que-se-replica-en-otros-estados-de-eu-186411.html&c=17680246877685295584&mkt=es-mx"
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b312c7d32ae455eba00fd941089ef33&url=https%3a%2f%2flatinus.us%2feu%2f2026%2f12%2f27%2foklahoma-city-recibe-cada-vez-a-mas-mujeres-y-ninos-migrantes-una-tendencia-que-se-replica-en-otros-estados-de-eu-186411.html&c=17680246877685295584&mkt=es-mx"
      },
      {
       "veiculo": "La Jornada",
@@ -4211,31 +4185,8 @@
     ]
    },
    {
-    "titulo": "Natural return: New Yorkers can now choose to be composted after death",
-    "resumo": "With 150 daily deaths in the city, limited burial space and cremations polluting, some are choosing a unique path About 150 people die in New York City each day, 55,000 a year, and this spring some may have the opportunity to be composted, a term that is more attractively termed by Green-Wood Cemetery as “natural return”. Four years after the practice was legalized by the state of New York, the ma",
-    "regiao": "Estados Unidos",
-    "regioes": [
-     "Estados Unidos"
-    ],
-    "tipo": "crise",
-    "ruido": false,
-    "n_veiculos": 1,
-    "veiculos": [
-     "The Guardian"
-    ],
-    "locais": 1,
-    "nota": 7.44,
-    "links": [
-     {
-      "veiculo": "The Guardian EUA",
-      "titulo": "Natural return: New Yorkers can now choose to be composted after death",
-      "link": "https://www.theguardian.com/us-news/2026/dec/28/green-wood-composting-death-new-york"
-     }
-    ]
-   },
-   {
-    "titulo": "Ron DeSantis pushed the extremes of the Republican agenda. Is he the true heir of the Maga movement?",
-    "resumo": "The outgoing Florida governor may not run for president in 2028, but experts say he views himself as a beacon to the extremities of the Republican party One man not even on the ballot during the Republican party’s shellacking in last month’s US midterm elections has emerged as an effective flag-bearer for the ultra-conservative movement voters so soundly rejected. Ron DeSantis, the Florida governo",
+    "titulo": "Gavin Newsom brought liberal California politics to a national stage. Is he the Democrats’ next hope?",
+    "resumo": "The outgoing California governor says he’ll announce his 2028 plans in January, when his socially liberal agenda may be hurt by his record on housing Just over a year ago, Gavin Newsom was in a celebratory mood as he arrived in Houston. “It is good to be in Texas,” the California governor whooped above the cheers and “thank yous” that greeted his arrival on stage. “I get why you say: ‘Don’t mess w",
     "regiao": "Estados Unidos",
     "regioes": [
      "Estados Unidos"
@@ -4247,12 +4198,81 @@
      "The Guardian"
     ],
     "locais": 1,
-    "nota": 7.26,
+    "nota": 7.49,
     "links": [
      {
       "veiculo": "The Guardian EUA",
-      "titulo": "Ron DeSantis pushed the extremes of the Republican agenda. Is he the true heir of the Maga movement?",
-      "link": "https://www.theguardian.com/us-news/2026/dec/27/ron-desantis-maga-heir"
+      "titulo": "Gavin Newsom brought liberal California politics to a national stage. Is he the Democrats’ next hope?",
+      "link": "https://www.theguardian.com/us-news/2026/dec/28/gavin-newsom-california-politics-democrats"
+     }
+    ]
+   },
+   {
+    "titulo": "Puces : la Chine met en garde Washington et promet un « chaos »",
+    "resumo": "Le ministère chinois du Commerce met en garde Washington contre de « graves bouleversements » après le vote du Congrès auquel Trump n’opposera pas de veto. Avec son quasi-monopole sur le raffinage des terres rares, Pékin dispose de leviers considérables pour riposter.",
+    "regiao": "Estados Unidos",
+    "regioes": [
+     "Estados Unidos"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 1,
+    "veiculos": [
+     "Le Figaro"
+    ],
+    "locais": 1,
+    "nota": 7.39,
+    "links": [
+     {
+      "veiculo": "Le Figaro",
+      "titulo": "Puces : la Chine met en garde Washington et promet un « chaos »",
+      "link": "https://www.lefigaro.fr/secteur/high-tech/puces-la-chine-met-en-garde-washington-et-promet-un-chaos-20261227"
+     }
+    ]
+   },
+   {
+    "titulo": "Florida anuncia rebajas de hasta el 11,6% en los seguros de vivienda: qué compañías beneficiarán a más de 177.000 propietarios",
+    "resumo": "Las rebajas afectan a los titulares de seguros de la vivienda. Una ley estatal dispone que las compañías deben devolver las ganancias excedentes a sus clientes.",
+    "regiao": "Estados Unidos",
+    "regioes": [
+     "Estados Unidos"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 1,
+    "veiculos": [
+     "Clarín"
+    ],
+    "locais": 1,
+    "nota": 7.37,
+    "links": [
+     {
+      "veiculo": "Clarín",
+      "titulo": "Florida anuncia rebajas de hasta el 11,6% en los seguros de vivienda: qué compañías beneficiarán a más de 177.000 propietarios",
+      "link": "https://www.clarin.com/estados-unidos/florida-anuncia-rebajas-116-seguros-vivienda-companias-beneficiaran-177000-propietarios_0_0ztnmLUkGm.html"
+     }
+    ]
+   },
+   {
+    "titulo": "California evalúa cobrarles a las grandes empresas por cada trabajador que depende de Medicaid: a quiénes alcanzaría la medida",
+    "resumo": "California estudia cobrar a grandes compañías cuando sus empleados dependen de Medi-Cal. La propuesta busca trasladar parte del costo desde los contribuyentes hacia los empleadores.",
+    "regiao": "Estados Unidos",
+    "regioes": [
+     "Estados Unidos"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 1,
+    "veiculos": [
+     "Clarín"
+    ],
+    "locais": 1,
+    "nota": 7.27,
+    "links": [
+     {
+      "veiculo": "Clarín",
+      "titulo": "California evalúa cobrarles a las grandes empresas por cada trabajador que depende de Medicaid: a quiénes alcanzaría la medida",
+      "link": "https://www.clarin.com/estados-unidos/california-evalua-cobrarles-grandes-empresas-trabajador-depende-medicaid-alcanzaria-medida_0_IuC04M1659.html"
      }
     ]
    },
@@ -4270,82 +4290,12 @@
      "New York Times"
     ],
     "locais": 1,
-    "nota": 7.26,
+    "nota": 7.22,
     "links": [
      {
       "veiculo": "New York Times Capa",
       "titulo": "The Obscure Federal Program That May Shape the Future of U.S. Science",
       "link": "https://www.nytimes.com/2026/12/26/science/xlabs-nsf-science-funding.html"
-     }
-    ]
-   },
-   {
-    "titulo": "La oposición a una intervención militar de Trump en Cuba aumenta también entre los republicanos",
-    "resumo": "La idea de una operación para cambiar el régimen en La Habana abre un frente interno en Estados Unidos. Los demócratas, que controlarán el Congreso, han prometido obstaculizarla, pero el presidente aún tendría margen",
-    "regiao": "Estados Unidos",
-    "regioes": [
-     "Estados Unidos",
-     "México, América Central e Caribe"
-    ],
-    "tipo": "geral",
-    "ruido": false,
-    "n_veiculos": 1,
-    "veiculos": [
-     "El País"
-    ],
-    "locais": 1,
-    "nota": 7.1,
-    "links": [
-     {
-      "veiculo": "El País América",
-      "titulo": "La oposición a una intervención militar de Trump en Cuba aumenta también entre los republicanos",
-      "link": "https://elpais.com/us/2026-12-27/la-oposicion-a-una-intervencion-militar-de-trump-en-cuba-aumenta-tambien-entre-los-republicanos.html"
-     }
-    ]
-   },
-   {
-    "titulo": "Comandante alertou Trump para riscos antes da guerra no Irã, mostram emails",
-    "resumo": "Apenas 13 dias antes do presidente dos Estados Unidos , Donald Trump , levar o país à guerra contra o Irã , o principal comandante do exército americano no Oriente Médio alertou os assessores mais próximos do presidente de que eles precisavam de um \"planejamento mais rigoroso\" para o que viria após os ataques militares, a fim de garantir que o conflito não abrisse caminho para um regime mais radic",
-    "regiao": "Estados Unidos",
-    "regioes": [
-     "Estados Unidos"
-    ],
-    "tipo": "crise",
-    "ruido": false,
-    "n_veiculos": 1,
-    "veiculos": [
-     "Folha Mundo"
-    ],
-    "locais": 1,
-    "nota": 7.09,
-    "links": [
-     {
-      "veiculo": "Folha Mundo",
-      "titulo": "Comandante alertou Trump para riscos antes da guerra no Irã, mostram emails",
-      "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/comandante-alertou-trump-para-riscos-antes-da-guerra-no-ira-mostram-emails.shtml"
-     }
-    ]
-   },
-   {
-    "titulo": "El fantasma de Epstein persigue a Trump hasta el final de su mandato",
-    "resumo": "El Congreso prepara el terreno para un enfrentamiento con el presidente tras revertir su veto a una ley que obliga al Gobierno a liberar dos millones de documentos pendientes sobre el caso del financiero pedófilo",
-    "regiao": "Estados Unidos",
-    "regioes": [
-     "Estados Unidos"
-    ],
-    "tipo": "geral",
-    "ruido": false,
-    "n_veiculos": 1,
-    "veiculos": [
-     "El País"
-    ],
-    "locais": 1,
-    "nota": 6.99,
-    "links": [
-     {
-      "veiculo": "El País América",
-      "titulo": "El fantasma de Epstein persigue a Trump hasta el final de su mandato",
-      "link": "https://elpais.com/us/2026-12-27/el-fantasma-de-epstein-persigue-a-trump-hasta-el-final-de-su-mandato.html"
      }
     ]
    }
@@ -4367,7 +4317,7 @@
      "BBC"
     ],
     "locais": 1,
-    "nota": 12.44,
+    "nota": 12.5,
     "links": [
      {
       "veiculo": "ABC News",
@@ -4430,7 +4380,7 @@
      "Deutsche Welle"
     ],
     "locais": 1,
-    "nota": 7.49,
+    "nota": 7.45,
     "links": [
      {
       "veiculo": "DW Brasil",
@@ -4453,7 +4403,7 @@
      "Deutsche Welle"
     ],
     "locais": 1,
-    "nota": 7.34,
+    "nota": 7.3,
     "links": [
      {
       "veiculo": "DW Brasil",
@@ -4463,8 +4413,8 @@
     ]
    },
    {
-    "titulo": "Sao Paulo registra su temperatura más alta del año por tercera vez en una semana en medio de ola de calor",
-    "resumo": "La ciudad brasileña alcanzó los 37,2°C este sábado, mientras que la Defensa Civil advirtió que podrían registrarse nuevos récords durante la próxima semana. Las autoridades atribuyen el fenómeno a los efectos de El Niño.",
+    "titulo": "Pruebas de Latin NCAP: el Renault Boreal obtuvo la calificación máxima y el Hyundai i20 alcanzó cuatro estrellas",
+    "resumo": "El programa evaluó a ambos modelos fabricados en Brasil. Virtudes y defectos.",
     "regiao": "Brasil",
     "regioes": [
      "Brasil"
@@ -4473,15 +4423,15 @@
     "ruido": false,
     "n_veiculos": 1,
     "veiculos": [
-     "La Tercera (Chile)"
+     "Todo Noticias (Argentina)"
     ],
     "locais": 1,
-    "nota": 6.98,
+    "nota": 7.3,
     "links": [
      {
-      "veiculo": "La Tercera (Chile)",
-      "titulo": "Sao Paulo registra su temperatura más alta del año por tercera vez en una semana en medio de ola de calor",
-      "link": "https://www.latercera.com/mundo/noticia/sao-paulo-registra-su-temperatura-mas-alta-del-ano-por-tercera-vez-en-una-semana-en-medio-de-ola-de-calor/"
+      "veiculo": "Todo Noticias (Argentina)",
+      "titulo": "Pruebas de Latin NCAP: el Renault Boreal obtuvo la calificación máxima y el Hyundai i20 alcanzó cuatro estrellas",
+      "link": "https://tn.com.ar/autos/novedades/2026/12/27/pruebas-de-latin-ncap-el-renault-boreal-obtuvo-la-calificacion-maxima-y-el-hyundai-i20-alcanzo-cuatro-estrellas/"
      }
     ]
    },
@@ -4499,7 +4449,7 @@
      "Deutsche Welle"
     ],
     "locais": 1,
-    "nota": 6.9,
+    "nota": 6.86,
     "links": [
      {
       "veiculo": "DW Brasil",
@@ -4523,7 +4473,7 @@
      "Daily Trust (Nigéria)"
     ],
     "locais": 1,
-    "nota": 6.61,
+    "nota": 6.38,
     "links": [
      {
       "veiculo": "Daily Trust (Nigéria)",
@@ -4546,7 +4496,7 @@
      "BBC"
     ],
     "locais": 1,
-    "nota": 6.28,
+    "nota": 6.24,
     "links": [
      {
       "veiculo": "BBC News Brasil",
@@ -4556,26 +4506,25 @@
     ]
    },
    {
-    "titulo": "El duro dardo de Lula da Silva a Vinícius Junior: “Vamos a ver si es un crack de verdad”",
-    "resumo": "El presidente de Brasil le levantó la vara al atacante del Real Madrid y aseguró que \"Neymar es el último crack\" nacido en su país.",
+    "titulo": "Incendio en residencia de ancianos en el sur de Brasil deja al menos 13 muertos y siete personas heridas; autoridades investigan las causas",
+    "resumo": "El fuego se desató en un ancianato de Porto Belo, en el estado de Santa Catarina.",
     "regiao": "Brasil",
     "regioes": [
-     "Brasil",
-     "Europa central (grandes)"
+     "Brasil"
     ],
-    "tipo": "geral",
+    "tipo": "crise",
     "ruido": false,
     "n_veiculos": 1,
     "veiculos": [
-     "La Tercera (Chile)"
+     "El Tiempo (Colômbia)"
     ],
     "locais": 1,
-    "nota": 6.22,
+    "nota": 6.1,
     "links": [
      {
-      "veiculo": "La Tercera (Chile)",
-      "titulo": "El duro dardo de Lula da Silva a Vinícius Junior: “Vamos a ver si es un crack de verdad”",
-      "link": "https://www.latercera.com/el-deportivo/noticia/el-duro-dardo-de-lula-da-silva-a-vinicius-junior-vamos-a-ver-si-es-un-crack-de-verdad/"
+      "veiculo": "El Tiempo (Colômbia)",
+      "titulo": "Incendio en residencia de ancianos en el sur de Brasil deja al menos 13 muertos y siete personas heridas; autoridades investigan las causas",
+      "link": "https://www.eltiempo.com/mundo/latinoamerica/incendio-en-residencia-de-ancianos-en-el-sur-de-brasil-deja-al-menos-13-muertos-y-siete-personas-heridas-autoridades-investigan-las-causas-3611965"
      }
     ]
    },
@@ -4593,7 +4542,7 @@
      "BBC"
     ],
     "locais": 1,
-    "nota": 6.11,
+    "nota": 6.07,
     "links": [
      {
       "veiculo": "BBC News Brasil",
@@ -4605,32 +4554,32 @@
   ]
  },
  "contagem": {
-  "África": 213,
-  "América do Sul": 251,
-  "México, América Central e Caribe": 84,
+  "África": 207,
+  "América do Sul": 255,
+  "México, América Central e Caribe": 91,
   "Canadá": 20,
-  "Europa além do centro": 119,
-  "Europa central (grandes)": 111,
-  "Índia e Sul da Ásia": 86,
-  "China e Leste da Ásia": 73,
+  "Europa além do centro": 113,
+  "Europa central (grandes)": 113,
+  "Índia e Sul da Ásia": 89,
+  "China e Leste da Ásia": 70,
   "Sudeste Asiático e Oceania": 6,
-  "Oriente Médio": 73,
-  "Rússia e Ásia Central": 15,
-  "Estados Unidos": 52,
-  "Brasil": 24
+  "Oriente Médio": 71,
+  "Rússia e Ásia Central": 18,
+  "Estados Unidos": 51,
+  "Brasil": 25
  },
  "fontes": [
   {
    "veiculo": "BBC World",
    "regiao": "Mundo",
-   "recentes": 20,
+   "recentes": 21,
    "erro": "",
    "url": "https://feeds.bbci.co.uk/news/world/rss.xml"
   },
   {
    "veiculo": "The Guardian",
    "regiao": "Mundo",
-   "recentes": 29,
+   "recentes": 30,
    "erro": "",
    "url": "https://www.theguardian.com/world/rss"
   },
@@ -4672,7 +4621,7 @@
   {
    "veiculo": "Euronews",
    "regiao": "Mundo",
-   "recentes": 38,
+   "recentes": 41,
    "erro": "",
    "url": "https://www.euronews.com/rss"
   },
@@ -4693,7 +4642,7 @@
   {
    "veiculo": "DW Brasil",
    "regiao": "Brasil",
-   "recentes": 15,
+   "recentes": 14,
    "erro": "",
    "url": "https://rss.dw.com/rdf/rss-br-all"
   },
@@ -4714,7 +4663,7 @@
   {
    "veiculo": "g1 Mundo",
    "regiao": "Brasil",
-   "recentes": 25,
+   "recentes": 24,
    "erro": "",
    "url": "https://g1.globo.com/rss/g1/mundo/"
   },
@@ -4784,7 +4733,7 @@
   {
    "veiculo": "RFI Afrique",
    "regiao": "África",
-   "recentes": 17,
+   "recentes": 16,
    "erro": "",
    "url": "https://www.rfi.fr/fr/afrique/rss"
   },
@@ -4840,8 +4789,8 @@
   {
    "veiculo": "Club of Mozambique",
    "regiao": "África",
-   "recentes": 3,
-   "erro": "",
+   "recentes": 0,
+   "erro": "abriu, mas nada recente",
    "url": "https://clubofmozambique.com/feed/"
   },
   {
@@ -4938,14 +4887,14 @@
   {
    "veiculo": "CBC",
    "regiao": "Canadá",
-   "recentes": 15,
+   "recentes": 13,
    "erro": "",
    "url": "https://www.cbc.ca/webfeed/rss/rss-canada"
   },
   {
    "veiculo": "Global News",
    "regiao": "Canadá",
-   "recentes": 5,
+   "recentes": 6,
    "erro": "",
    "url": "https://globalnews.ca/canada/feed/"
   },
@@ -4959,7 +4908,7 @@
   {
    "veiculo": "Balkan Insight",
    "regiao": "Europa além do centro",
-   "recentes": 11,
+   "recentes": 10,
    "erro": "",
    "url": "https://balkaninsight.com/feed/"
   },
@@ -5029,7 +4978,7 @@
   {
    "veiculo": "Washington Post",
    "regiao": "Mundo",
-   "recentes": 7,
+   "recentes": 6,
    "erro": "",
    "url": "https://feeds.washingtonpost.com/rss/world"
   },
@@ -5085,7 +5034,7 @@
   {
    "veiculo": "La Tercera (Chile)",
    "regiao": "América do Sul",
-   "recentes": 60,
+   "recentes": 58,
    "erro": "",
    "url": "https://www.latercera.com/arcio/rss/"
   },
@@ -5106,7 +5055,7 @@
   {
    "veiculo": "The Guardian EUA",
    "regiao": "Estados Unidos",
-   "recentes": 18,
+   "recentes": 19,
    "erro": "",
    "url": "http://www.guardian.co.uk/world/usa/rss"
   },
@@ -5162,7 +5111,7 @@
   {
    "veiculo": "L'Express",
    "regiao": "Europa central (grandes)",
-   "recentes": 11,
+   "recentes": 13,
    "erro": "",
    "url": "http://www.lexpress.fr/rss/alaune.xml"
   },
@@ -5197,14 +5146,14 @@
   {
    "veiculo": "NBC News",
    "regiao": "Mundo",
-   "recentes": 4,
+   "recentes": 5,
    "erro": "",
    "url": "http://feeds.nbcnews.com/feeds/worldnews"
   },
   {
    "veiculo": "ABC News",
    "regiao": "Mundo",
-   "recentes": 14,
+   "recentes": 13,
    "erro": "",
    "url": "http://feeds.abcnews.com/abcnews/internationalheadlines"
   },
@@ -5232,7 +5181,7 @@
   {
    "veiculo": "Expresso (Portugal)",
    "regiao": "Europa além do centro",
-   "recentes": 44,
+   "recentes": 40,
    "erro": "",
    "url": "http://feeds.feedburner.com/expresso-geral"
   },
@@ -5260,7 +5209,7 @@
   {
    "veiculo": "Jeune Afrique",
    "regiao": "África",
-   "recentes": 8,
+   "recentes": 7,
    "erro": "",
    "url": "https://www.jeuneafrique.com/feed/"
   },
@@ -5351,7 +5300,7 @@
   {
    "veiculo": "Observador (Portugal)",
    "regiao": "Europa além do centro",
-   "recentes": 50,
+   "recentes": 51,
    "erro": "",
    "url": "https://observador.pt/feed/"
   },
