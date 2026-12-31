@@ -1,0 +1,5283 @@
+{
+ "gerado": "2026-12-30T22:00-03:00",
+ "noticias_lidas": 1920,
+ "historias": 1577,
+ "rodizio_do_dia": "Canadá",
+ "vagas": {
+  "nao_ignorar": [
+   {
+    "titulo": "Russia and Ukraine exchange prisoners ahead of New Year ceasefires",
+    "resumo": "Russia and Ukraine have each exchanged 350 prisoners of war ahead of a planned New Year ceasefire, according to the Russian defence ministry.",
+    "regiao": "Europa além do centro",
+    "regioes": [
+     "Europa além do centro",
+     "Rússia e Ásia Central",
+     "Estados Unidos"
+    ],
+    "tipo": "crise",
+    "ruido": false,
+    "n_veiculos": 8,
+    "veiculos": [
+     "ABC News",
+     "Africanews",
+     "Euronews",
+     "France 24",
+     "Kyiv Independent",
+     "Radio Free Europe",
+     "Sky News",
+     "South China Morning Post"
+    ],
+    "locais": 4,
+    "nota": 32.85,
+    "links": [
+     {
+      "veiculo": "Sky News",
+      "titulo": "Russia and Ukraine exchange prisoners ahead of New Year ceasefires",
+      "link": "https://news.sky.com/story/russia-and-ukraine-exchange-prisoners-ahead-of-new-year-ceasefires-13628635"
+     },
+     {
+      "veiculo": "Radio Free Europe",
+      "titulo": "Hundreds Of Ukrainian Servicemen Released In Latest Prisoner Swap With Russia",
+      "link": "https://www.rferl.org/a/ukraine-prisoners-of-war-exchange-russia/33930982.html"
+     },
+     {
+      "veiculo": "Kyiv Independent",
+      "titulo": "Ukraine, Russia swap 350 POWs each in first stage of New Year's exchange",
+      "link": "https://kyivindependent.com/ukraine-russia-swap-350-pows-each-in-first-stage-of-new-years-exchange/"
+     },
+     {
+      "veiculo": "Radio Free Europe",
+      "titulo": "Russian Missiles Hit Kyiv Ahead Of Planned Cease-Fire",
+      "link": "https://www.rferl.org/a/russian-missiles-hit-kyiv-ahead-of-planned-cease-fire/33930826.html"
+     },
+     {
+      "veiculo": "Radio Free Europe",
+      "titulo": "Ukraine, Russia Exchange Prisoners As New Year's Cease-Fire Begins",
+      "link": "https://www.rferl.org/a/russia-attacks-ukraine-ahead-of-ceasefire-and-pow-exchange/33930537.html"
+     },
+     {
+      "veiculo": "France 24",
+      "titulo": "Largest Russia-Ukraine POW swap since start of war enters final stage",
+      "link": "https://www.france24.com/en/video/20261230-largest-russia-ukraine-pow-swap-since-start-of-war-enters-final-stage"
+     },
+     {
+      "veiculo": "Africanews",
+      "titulo": "Russia and Ukraine to swap hundreds more prisoners of war",
+      "link": "http://www.africanews.com/2026/12/30/russia-and-ukraine-to-swap-hundreds-more-prisoners-of-war/"
+     },
+     {
+      "veiculo": "Kyiv Independent",
+      "titulo": "Casualties, blackouts reported as Russia targets Kyiv with missiles, drones hours before New Year's ceasefire begins",
+      "link": "https://kyivindependent.com/russia-attacks-kyiv-with-ballistic-missiles-strikes-building/"
+     }
+    ]
+   },
+   {
+    "titulo": "Díaz-Canel asserts that Cuba will not ‘bow down, surrender, or kneel’ to the United States",
+    "resumo": "The Cuban president says that giving in to pressure from Washington following the attack on the shipyard would be a ‘humiliation’ for the nation and the Revolution",
+    "regiao": "México, América Central e Caribe",
+    "regioes": [
+     "México, América Central e Caribe",
+     "Estados Unidos",
+     "Europa central (grandes)"
+    ],
+    "tipo": "crise",
+    "ruido": false,
+    "n_veiculos": 7,
+    "veiculos": [
+     "BBC",
+     "Buenos Aires Times",
+     "El País",
+     "Euronews",
+     "Financial Times",
+     "MercoPress",
+     "MyJoyOnline (Gana)"
+    ],
+    "locais": 3,
+    "nota": 28.37,
+    "links": [
+     {
+      "veiculo": "El País em inglês",
+      "titulo": "Díaz-Canel asserts that Cuba will not ‘bow down, surrender, or kneel’ to the United States",
+      "link": "https://english.elpais.com/international/2026-12-30/diaz-canel-asserts-that-cuba-will-not-bow-down-surrender-or-kneel-to-the-united-states.html"
+     },
+     {
+      "veiculo": "BBC World",
+      "titulo": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+      "link": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "veiculo": "MercoPress",
+      "titulo": "Díaz-Canel rules out Cuba 'surrendering' to US after Havana strike",
+      "link": "https://en.mercopress.com/2026/12/30/diaz-canel-rules-out-cuba-surrendering-to-us-after-havana-strike?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+     },
+     {
+      "veiculo": "Buenos Aires Times",
+      "titulo": "Cuba vows never to 'kneel' before United States in wake of airstrike",
+      "link": "https://www.batimes.com.ar/news/world/cuba-vows-never-to-kneel-before-united-states-in-wake-of-airstrike.phtml"
+     },
+     {
+      "veiculo": "Financial Times",
+      "titulo": "Cuba’s president says he will not ‘kneel before the empire’ after US strikes",
+      "link": "https://www.ft.com/content/aa5e67e8-2f99-41c6-a0a2-dbecb10d1413?syn-25a6b1a6=1"
+     },
+     {
+      "veiculo": "Euronews",
+      "titulo": "Cuba will not 'kneel before the empire', Díaz-Canel says after US strike",
+      "link": "https://www.euronews.com/2026/12/30/diaz-canel-vows-cuba-will-never-surrender-despite-us-pressure-and-military-intervention"
+     },
+     {
+      "veiculo": "MyJoyOnline (Gana)",
+      "titulo": "Cuba ‘will not kneel before the empire’, President Díaz-Canel says",
+      "link": "https://www.myjoyonline.com/cuba-will-not-kneel-before-the-empire-president-diaz-canel-says/"
+     }
+    ]
+   },
+   {
+    "titulo": "Rússia e Ucrânia trocam prisioneiros em meio a ataques",
+    "resumo": "Enquanto 700 militares são libertados, bombardeios deixam mortos e provocam apagões. Nova trégua de 48 horas está prevista para o Ano-Novo.",
+    "regiao": "Europa além do centro",
+    "regioes": [
+     "Europa além do centro",
+     "Rússia e Ásia Central",
+     "Estados Unidos"
+    ],
+    "tipo": "crise",
+    "ruido": false,
+    "n_veiculos": 6,
+    "veiculos": [
+     "ABC Color (Paraguai)",
+     "Deutsche Welle",
+     "Europa Press",
+     "Folha Mundo",
+     "La Tercera (Chile)",
+     "Observador (Portugal)"
+    ],
+    "locais": 4,
+    "nota": 26.86,
+    "links": [
+     {
+      "veiculo": "DW Brasil",
+      "titulo": "Rússia e Ucrânia trocam prisioneiros em meio a ataques",
+      "link": "https://www.dw.com/pt-br/rússia-e-ucrânia-trocam-prisioneiros-em-meio-a-ataques/a-80322967?maca=bra-rss-br-all-1030-rdf"
+     },
+     {
+      "veiculo": "Folha Mundo",
+      "titulo": "Rússia e Ucrânia se acusam de bombardeios mortais antes de trégua de Ano Novo",
+      "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/russia-e-ucrania-se-acusam-de-bombardeios-mortais-antes-de-tregua-de-ano-novo.shtml"
+     },
+     {
+      "veiculo": "Europa Press",
+      "titulo": "Comienza la tregua de Año Nuevo en Ucrania, segundo alto el fuego de estas Navidades",
+      "link": "https://www.europapress.es/internacional/noticia-comienza-tregua-ano-nuevo-ucrania-segundo-alto-fuego-navidades-20261230222507.html"
+     },
+     {
+      "veiculo": "Observador (Portugal)",
+      "titulo": "Trégua de Ano Novo entre Rússia e Ucrânia em vigor",
+      "link": "https://observador.pt/2026/12/30/entra-em-vigor-2-a-tregua-do-periodo-natalicio-na-ucrania/"
+     },
+     {
+      "veiculo": "La Tercera (Chile)",
+      "titulo": "Comienza alto el fuego de Año Nuevo entre Rusia y Ucrania tras una jornada de mortales ataques",
+      "link": "https://www.latercera.com/mundo/noticia/comienza-alto-el-fuego-de-ano-nuevo-entre-rusia-y-ucrania-tras-una-jornada-de-mortales-ataques/"
+     },
+     {
+      "veiculo": "Observador (Portugal)",
+      "titulo": "22h. Em vigor cessar fogo de Ano Novo entre Rússia e Ucrânia",
+      "link": "https://observador.pt/programas/noticiario/as-noticias-das-22h-1924/"
+     },
+     {
+      "veiculo": "ABC Color (Paraguai)",
+      "titulo": "Entra en vigor la tregua por Año Nuevo entre Rusia y Ucrania",
+      "link": "https://www.abc.com.py/internacionales/2026/12/30/entra-en-vigor-la-tregua-por-ano-nuevo-entre-rusia-y-ucrania/"
+     }
+    ]
+   }
+  ],
+  "africa": [
+   {
+    "titulo": "SOCIAL MEDIA: Snap to pay up to $500m, overhaul Snapchat in US teen safety harm settlement",
+    "resumo": "Snap Inc will pay up to $500-million in a teen safety settlement as its platform, Snapchat, faces tougher limits, parental controls and scrutiny over online social media harm.",
+    "regiao": "África",
+    "regioes": [
+     "África"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 4,
+    "veiculos": [
+     "Al Jazeera",
+     "BBC",
+     "Daily Maverick (África do Sul)",
+     "MyJoyOnline (Gana)"
+    ],
+    "locais": 2,
+    "nota": 17.88,
+    "links": [
+     {
+      "veiculo": "Daily Maverick (África do Sul)",
+      "titulo": "SOCIAL MEDIA: Snap to pay up to $500m, overhaul Snapchat in US teen safety harm settlement",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-30-snap-to-pay-up-to-500m-overhaul-snapchat-in-us-teen-safety-harm-settlement/"
+     },
+     {
+      "veiculo": "BBC World",
+      "titulo": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+      "link": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "veiculo": "MyJoyOnline (Gana)",
+      "titulo": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+      "link": "https://www.myjoyonline.com/snapchat-owner-agrees-to-pay-up-to-500m-in-us-child-safety-settlement/"
+     },
+     {
+      "veiculo": "Al Jazeera",
+      "titulo": "Snap agrees to pay up to $500m over teen safety and usage limits",
+      "link": "https://www.aljazeera.com/economy/2026/12/30/snap-agrees-to-pay-up-to-500m-over-teen-safety-and-usage-limits?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "titulo": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+    "resumo": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
+    "regiao": "África",
+    "regioes": [
+     "África"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 4,
+    "veiculos": [
+     "BBC",
+     "Euronews",
+     "MyJoyOnline (Gana)",
+     "The Guardian"
+    ],
+    "locais": 2,
+    "nota": 16.99,
+    "links": [
+     {
+      "veiculo": "BBC World",
+      "titulo": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+      "link": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "veiculo": "Euronews",
+      "titulo": "Meta's AI chief apologises for offensive remarks at private event",
+      "link": "https://www.euronews.com/2026/12/30/metas-ai-chief-apologises-for-offensive-remarks-at-private-event"
+     },
+     {
+      "veiculo": "MyJoyOnline (Gana)",
+      "titulo": "Meta AI boss apologises for using slur and calling humans ‘stupid’ in leaked audio",
+      "link": "https://www.myjoyonline.com/meta-ai-boss-apologises-for-using-slur-and-calling-humans-stupid-in-leaked-audio/"
+     },
+     {
+      "veiculo": "The Guardian",
+      "titulo": "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur",
+      "link": "https://www.theguardian.com/technology/2026/dec/30/meta-chief-apologizes-ai-comments"
+     }
+    ]
+   },
+   {
+    "titulo": "Africa: All of Africa Today - December 30, 2026",
+    "resumo": "[allAfrica]",
+    "regiao": "África",
+    "regioes": [
+     "África",
+     "México, América Central e Caribe",
+     "Estados Unidos"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 4,
+    "veiculos": [
+     "Africanews",
+     "AllAfrica",
+     "BBC",
+     "Daily Maverick (África do Sul)"
+    ],
+    "locais": 1,
+    "nota": 16.26,
+    "links": [
+     {
+      "veiculo": "Africanews",
+      "titulo": "Mozambique condemns jihadist attacks following reports of deadly massacre",
+      "link": "http://www.africanews.com/2026/12/30/mozambique-condemns-jihadist-attacks-following-reports-of-deadly-massacre/"
+     },
+     {
+      "veiculo": "AllAfrica",
+      "titulo": "Africa: All of Africa Today - December 30, 2026",
+      "link": "https://allafrica.com/stories/202612300102.html"
+     },
+     {
+      "veiculo": "AllAfrica",
+      "titulo": "South Africa: South Africa Struggles to Solve Its Murder Cases - South African News Briefs - December 30, 2026",
+      "link": "https://allafrica.com/stories/202612300101.html"
+     },
+     {
+      "veiculo": "Daily Maverick (África do Sul)",
+      "titulo": "HANDS OFF: ‘Let Cuba live’: South Africans demand action after US strikes",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-30-let-cuba-live-south-africans-demand-action-after-us-strikes/"
+     },
+     {
+      "veiculo": "Africanews",
+      "titulo": "Pix of the Day: 30 December, 2026 - Hooded vultures poisoned and beheaded in The Gambia",
+      "link": "http://www.africanews.com/2026/12/30/pix-of-the-day-30-december-2026-hooded-vultures-poisoned-and-beheaded-in-the-gambia/"
+     },
+     {
+      "veiculo": "BBC Africa",
+      "titulo": "How a South African teenager ended up playing with England's 1966 winners",
+      "link": "https://www.bbc.co.uk/sport/football/articles/crz66p11d6j8o?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "veiculo": "AllAfrica Mulheres",
+      "titulo": "Africa: All of Africa Today - December 29, 2026",
+      "link": "https://allafrica.com/stories/202612290136.html"
+     },
+     {
+      "veiculo": "AllAfrica Mulheres",
+      "titulo": "South Africa: Govt to Report on GBVF Response - South African News Briefs - December 28, 2026",
+      "link": "https://allafrica.com/stories/202612280117.html"
+     }
+    ]
+   }
+  ],
+  "america_do_sul": [
+   {
+    "titulo": "Avioneta de la Fuerza Aérea de Ecuador se estrelló cerca del aeropuerto de Cuenca tras un presunto aterrizaje fallido y provocó grave incendio",
+    "resumo": "Bomberos atendieron el incendio y el aeropuerto permanece cerrado mientras avanzan las investigaciones.",
+    "regiao": "América do Sul",
+    "regioes": [
+     "América do Sul"
+    ],
+    "tipo": "crise",
+    "ruido": false,
+    "n_veiculos": 5,
+    "veiculos": [
+     "Clarín",
+     "El Tiempo (Colômbia)",
+     "Europa Press",
+     "Infobae",
+     "Todo Noticias (Argentina)"
+    ],
+    "locais": 2,
+    "nota": 20.88,
+    "links": [
+     {
+      "veiculo": "El Tiempo (Colômbia)",
+      "titulo": "Avioneta de la Fuerza Aérea de Ecuador se estrelló cerca del aeropuerto de Cuenca tras un presunto aterrizaje fallido y provocó grave incendio",
+      "link": "https://www.eltiempo.com/mundo/latinoamerica/avioneta-de-la-fuerza-aerea-de-ecuador-se-estrello-cerca-del-aeropuerto-de-cuenca-tras-un-presunto-aterrizaje-fallido-3612852"
+     },
+     {
+      "veiculo": "Europa Press",
+      "titulo": "Varios muertos y heridos tras estrellarse una avioneta militar en Cuenca, Ecuador",
+      "link": "https://www.europapress.es/internacional/noticia-varios-muertos-heridos-estrellarse-avioneta-militar-cuenca-ecuador-20261231002620.html"
+     },
+     {
+      "veiculo": "Todo Noticias (Argentina)",
+      "titulo": "Una avioneta militar se despistó cuando aterrizaba y chocó contra varias casas en Ecuador: hay al menos dos muertos",
+      "link": "https://tn.com.ar/internacional/2026/12/30/una-avioneta-militar-se-salio-de-la-pista-de-aterrizaje-y-choco-contra-varias-casas-en-ecuador-hay-dos-muertos/"
+     },
+     {
+      "veiculo": "Clarín",
+      "titulo": "Dramático accidente aéreo en Ecuador: el video del momento en que una avioneta de la Fuerza Aérea se estrella en el aeropuerto de Cuenca",
+      "link": "https://www.clarin.com/mundo/dramatico-accidente-aereo-ecuador-video-momento-avioneta-fuerza-aerea-estrella-aeropuerto-cuenca_0_dHnrAh7gFz.html"
+     },
+     {
+      "veiculo": "Infobae",
+      "titulo": "La hermana del acusado de poner una bomba en la Base de la Fuerza Aérea MacDill pidió al juez salir de prisión",
+      "link": "https://www.infobae.com/estados-unidos/2026/12/31/la-hermana-del-acusado-de-poner-una-bomba-en-la-base-de-la-fuerza-aerea-macdill-pidio-al-juez-salir-de-prision/"
+     },
+     {
+      "veiculo": "Infobae",
+      "titulo": "Una avioneta de la Fuerza Aérea de Ecuador se estrelló durante el aterrizaje en el aeropuerto de Cuenca",
+      "link": "https://www.infobae.com/america/america-latina/2026/12/31/accidente-aereo-en-ecuador-una-avioneta-militar-se-estrello-cerca-del-aeropuerto-de-cuenca/"
+     }
+    ]
+   },
+   {
+    "titulo": "Milei administration raises Argentina investment threshold for citizenship to US$500,000",
+    "resumo": "Citizenship by investment initiative aims to establish a “simple, transparent and easily auditable scheme” that guarantees the National State an “immediate and definitive” inflow of funds, says Milei government. Leer más",
+    "regiao": "América do Sul",
+    "regioes": [
+     "América do Sul"
+    ],
+    "tipo": "desenvolvimento",
+    "ruido": false,
+    "n_veiculos": 2,
+    "veiculos": [
+     "Buenos Aires Herald",
+     "Buenos Aires Times"
+    ],
+    "locais": 1,
+    "nota": 10.01,
+    "links": [
+     {
+      "veiculo": "Buenos Aires Times",
+      "titulo": "Milei administration raises Argentina investment threshold for citizenship to US$500,000",
+      "link": "https://www.batimes.com.ar/news/economy/milei-administration-raises-argentina-investment-threshold-for-citizenship-to-us500000.phtml"
+     },
+     {
+      "veiculo": "Buenos Aires Herald",
+      "titulo": "Argentina offers citizenship for a US$500,000 investment",
+      "link": "https://buenosairesherald.com/economics/argentina-offers-citizenship-for-a-us500000-investment"
+     }
+    ]
+   },
+   {
+    "titulo": "Javier Milei y sus medidas, EN VIVO: “Apoyo fervientemente las decisiones de Trump respecto a Cuba”, dijo el Presidente",
+    "resumo": "El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios",
+    "regiao": "América do Sul",
+    "regioes": [
+     "América do Sul",
+     "Estados Unidos",
+     "México, América Central e Caribe"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 3,
+    "veiculos": [
+     "Clarín",
+     "La Nación (Argentina)",
+     "Todo Noticias (Argentina)"
+    ],
+    "locais": 1,
+    "nota": 13.5,
+    "links": [
+     {
+      "veiculo": "La Nación (Argentina)",
+      "titulo": "Javier Milei y sus medidas, EN VIVO: “Apoyo fervientemente las decisiones de Trump respecto a Cuba”, dijo el Presidente",
+      "link": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-apoyo-fervientemente-las-decisiones-de-trump-respecto-a-cuba-dijo-nid30122026/"
+     },
+     {
+      "veiculo": "Clarín Política",
+      "titulo": "\"Sos un mentiroso\": la fuerte respuesta de Javier Milei al senador Gerardo Zamora , que difundió como actual un viejo video del Presidente bailando",
+      "link": "https://www.clarin.com/politica/sos-mentiroso-fuerte-respuesta-javier-milei-senador-gerardo-zamora_0_T39b5RrHhy.html"
+     },
+     {
+      "veiculo": "La Nación (Argentina)",
+      "titulo": "Fuerte cruce entre Javier Milei y Gerardo Zamora por un viejo video del presidente bailando en Estados Unidos",
+      "link": "https://www.lanacion.com.ar/politica/fuerte-cruce-entre-javier-milei-y-gerardo-zamora-por-un-viejo-video-del-presidente-bailando-en-nid30122026/"
+     },
+     {
+      "veiculo": "Todo Noticias (Argentina)",
+      "titulo": "La respuesta de Javier Milei a un exgobernador que difundió una fake news sobre su viaje a EE.UU.: “Miserable operación política”",
+      "link": "https://tn.com.ar/politica/2026/12/30/la-respuesta-de-javier-milei-a-un-exgobernador-que-difundio-una-fake-news-sobre-su-viaje-a-eeuu-miserable-operacion-politica/"
+     }
+    ]
+   }
+  ],
+  "rodizio": [
+   {
+    "titulo": "Canadian LNG exports to non-U.S. countries increased 75%, says StatCan",
+    "resumo": "Canadian natural gas exports increased nearly three per cent in October, according to the latest data, with shipments of LNG to countries other than the U.S. surging.",
+    "regiao": "Canadá",
+    "regioes": [
+     "Canadá",
+     "Estados Unidos"
+    ],
+    "tipo": "desenvolvimento",
+    "ruido": false,
+    "n_veiculos": 1,
+    "veiculos": [
+     "Global News"
+    ],
+    "locais": 1,
+    "nota": 6.22,
+    "links": [
+     {
+      "veiculo": "Global News",
+      "titulo": "Canadian LNG exports to non-U.S. countries increased 75%, says StatCan",
+      "link": "https://globalnews.ca/news/12209885/canada-lng-exports-october/"
+     }
+    ]
+   },
+   {
+    "titulo": "Health Canada recalls Farm Boy product, Oreo snacks, hot chocolate mix",
+    "resumo": "Terra Marshmallow Bliss Hot Chocolate, Farm Boy's Vegan Tikka Masala and the treat-size Dairy Milk Oreo bar have all been recalled since Christmas Eve.",
+    "regiao": "Canadá",
+    "regioes": [
+     "Canadá"
+    ],
+    "tipo": "desenvolvimento",
+    "ruido": false,
+    "n_veiculos": 1,
+    "veiculos": [
+     "Global News"
+    ],
+    "locais": 1,
+    "nota": 7.2,
+    "links": [
+     {
+      "veiculo": "Global News",
+      "titulo": "Health Canada recalls Farm Boy product, Oreo snacks, hot chocolate mix",
+      "link": "https://globalnews.ca/news/12210243/health-canada-food-recalls-hot-chocolate-farm-boy-oreos/"
+     }
+    ]
+   },
+   {
+    "titulo": "Liberal MP Bardish Chagger tabled constituent petition to axe Ukraine aid",
+    "resumo": "The petition calls for an end to the $26 billion Canada has provided to Ukraine since 2022, 'despite serious risks of corruption in Ukraine.'",
+    "regiao": "Canadá",
+    "regioes": [
+     "Canadá",
+     "Europa além do centro"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 2,
+    "veiculos": [
+     "CBC",
+     "Global News"
+    ],
+    "locais": 1,
+    "nota": 10.36,
+    "links": [
+     {
+      "veiculo": "Global News",
+      "titulo": "Liberal MP Bardish Chagger tabled constituent petition to axe Ukraine aid",
+      "link": "https://globalnews.ca/news/12210410/liberal-mp-tabled-constituent-petition-to-end-ukraine-aid/"
+     },
+     {
+      "veiculo": "CBC",
+      "titulo": "Petition calling for end to Canadian aid to 'corrupt' Ukraine tabled by Ontario Liberal MP",
+      "link": "https://www.cbc.ca/news/canada/kitchener-waterloo/ontario-liberal-mp-bardish-chagger-constituent-petition-end-ukraine-aid-9.7477392?cmp=rss"
+     }
+    ]
+   }
+  ]
+ },
+ "por_regiao": {
+  "África": [
+   {
+    "titulo": "SOCIAL MEDIA: Snap to pay up to $500m, overhaul Snapchat in US teen safety harm settlement",
+    "resumo": "Snap Inc will pay up to $500-million in a teen safety settlement as its platform, Snapchat, faces tougher limits, parental controls and scrutiny over online social media harm.",
+    "regiao": "África",
+    "regioes": [
+     "África"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 4,
+    "veiculos": [
+     "Al Jazeera",
+     "BBC",
+     "Daily Maverick (África do Sul)",
+     "MyJoyOnline (Gana)"
+    ],
+    "locais": 2,
+    "nota": 17.88,
+    "links": [
+     {
+      "veiculo": "Daily Maverick (África do Sul)",
+      "titulo": "SOCIAL MEDIA: Snap to pay up to $500m, overhaul Snapchat in US teen safety harm settlement",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-30-snap-to-pay-up-to-500m-overhaul-snapchat-in-us-teen-safety-harm-settlement/"
+     },
+     {
+      "veiculo": "BBC World",
+      "titulo": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+      "link": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "veiculo": "MyJoyOnline (Gana)",
+      "titulo": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+      "link": "https://www.myjoyonline.com/snapchat-owner-agrees-to-pay-up-to-500m-in-us-child-safety-settlement/"
+     },
+     {
+      "veiculo": "Al Jazeera",
+      "titulo": "Snap agrees to pay up to $500m over teen safety and usage limits",
+      "link": "https://www.aljazeera.com/economy/2026/12/30/snap-agrees-to-pay-up-to-500m-over-teen-safety-and-usage-limits?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "titulo": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+    "resumo": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
+    "regiao": "África",
+    "regioes": [
+     "África"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 4,
+    "veiculos": [
+     "BBC",
+     "Euronews",
+     "MyJoyOnline (Gana)",
+     "The Guardian"
+    ],
+    "locais": 2,
+    "nota": 16.99,
+    "links": [
+     {
+      "veiculo": "BBC World",
+      "titulo": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+      "link": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "veiculo": "Euronews",
+      "titulo": "Meta's AI chief apologises for offensive remarks at private event",
+      "link": "https://www.euronews.com/2026/12/30/metas-ai-chief-apologises-for-offensive-remarks-at-private-event"
+     },
+     {
+      "veiculo": "MyJoyOnline (Gana)",
+      "titulo": "Meta AI boss apologises for using slur and calling humans ‘stupid’ in leaked audio",
+      "link": "https://www.myjoyonline.com/meta-ai-boss-apologises-for-using-slur-and-calling-humans-stupid-in-leaked-audio/"
+     },
+     {
+      "veiculo": "The Guardian",
+      "titulo": "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur",
+      "link": "https://www.theguardian.com/technology/2026/dec/30/meta-chief-apologizes-ai-comments"
+     }
+    ]
+   },
+   {
+    "titulo": "Africa: All of Africa Today - December 30, 2026",
+    "resumo": "[allAfrica]",
+    "regiao": "África",
+    "regioes": [
+     "África",
+     "México, América Central e Caribe",
+     "Estados Unidos"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 4,
+    "veiculos": [
+     "Africanews",
+     "AllAfrica",
+     "BBC",
+     "Daily Maverick (África do Sul)"
+    ],
+    "locais": 1,
+    "nota": 16.26,
+    "links": [
+     {
+      "veiculo": "Africanews",
+      "titulo": "Mozambique condemns jihadist attacks following reports of deadly massacre",
+      "link": "http://www.africanews.com/2026/12/30/mozambique-condemns-jihadist-attacks-following-reports-of-deadly-massacre/"
+     },
+     {
+      "veiculo": "AllAfrica",
+      "titulo": "Africa: All of Africa Today - December 30, 2026",
+      "link": "https://allafrica.com/stories/202612300102.html"
+     },
+     {
+      "veiculo": "AllAfrica",
+      "titulo": "South Africa: South Africa Struggles to Solve Its Murder Cases - South African News Briefs - December 30, 2026",
+      "link": "https://allafrica.com/stories/202612300101.html"
+     },
+     {
+      "veiculo": "Daily Maverick (África do Sul)",
+      "titulo": "HANDS OFF: ‘Let Cuba live’: South Africans demand action after US strikes",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-30-let-cuba-live-south-africans-demand-action-after-us-strikes/"
+     },
+     {
+      "veiculo": "Africanews",
+      "titulo": "Pix of the Day: 30 December, 2026 - Hooded vultures poisoned and beheaded in The Gambia",
+      "link": "http://www.africanews.com/2026/12/30/pix-of-the-day-30-december-2026-hooded-vultures-poisoned-and-beheaded-in-the-gambia/"
+     },
+     {
+      "veiculo": "BBC Africa",
+      "titulo": "How a South African teenager ended up playing with England's 1966 winners",
+      "link": "https://www.bbc.co.uk/sport/football/articles/crz66p11d6j8o?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "veiculo": "AllAfrica Mulheres",
+      "titulo": "Africa: All of Africa Today - December 29, 2026",
+      "link": "https://allafrica.com/stories/202612290136.html"
+     },
+     {
+      "veiculo": "AllAfrica Mulheres",
+      "titulo": "South Africa: Govt to Report on GBVF Response - South African News Briefs - December 28, 2026",
+      "link": "https://allafrica.com/stories/202612280117.html"
+     }
+    ]
+   },
+   {
+    "titulo": "South Africans rally in solidarity with Cuba, condemn US strikes and demand accountability",
+    "resumo": "Protests are erupting in South Africa following the US attack on a military shipyard in Cuba. Dozens of demonstrators gathered outside the American Embassy in the capital, condemning Washington's actions and showing solidarity with the Cuban people.",
+    "regiao": "África",
+    "regioes": [
+     "África",
+     "México, América Central e Caribe",
+     "Estados Unidos"
+    ],
+    "tipo": "crise",
+    "ruido": false,
+    "n_veiculos": 2,
+    "veiculos": [
+     "Africanews",
+     "France 24"
+    ],
+    "locais": 2,
+    "nota": 11.87,
+    "links": [
+     {
+      "veiculo": "France 24",
+      "titulo": "South Africans voice solidarity after US strikes on Cuba",
+      "link": "https://www.france24.com/en/tv-shows/eye-on-africa/20261230-south-africans-voice-solidarity-after-us-strikes-on-cuba"
+     },
+     {
+      "veiculo": "Africanews",
+      "titulo": "South Africans rally in solidarity with Cuba, condemn US strikes and demand accountability",
+      "link": "http://www.africanews.com/2026/12/30/south-africans-rally-in-solidarity-with-cuba-condemn-us-strikes-and-demand-accountability/"
+     }
+    ]
+   },
+   {
+    "titulo": "Bishop says more than 30 Christians beheaded in Mozambique",
+    "resumo": "The latest attacks have drawn condemnation from countries around the world.",
+    "regiao": "África",
+    "regioes": [
+     "África"
+    ],
+    "tipo": "crise",
+    "ruido": false,
+    "n_veiculos": 2,
+    "veiculos": [
+     "BBC",
+     "MyJoyOnline (Gana)"
+    ],
+    "locais": 2,
+    "nota": 11.19,
+    "links": [
+     {
+      "veiculo": "BBC World",
+      "titulo": "Bishop says more than 30 Christians beheaded in Mozambique",
+      "link": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "veiculo": "MyJoyOnline (Gana)",
+      "titulo": "Bishop says more than 30 Christians beheaded in Mozambique",
+      "link": "https://www.myjoyonline.com/bishop-says-more-than-30-christians-beheaded-in-mozambique/"
+     }
+    ]
+   },
+   {
+    "titulo": "Somali pirates hijack fishing vessel amid resurgence in piracy off Horn of Africa",
+    "resumo": "The hijacking near Puntland comes amid signs of renewed piracy off the Horn of Africa, with maritime authorities warning ships to remain vigilant.",
+    "regiao": "África",
+    "regioes": [
+     "África",
+     "Índia e Sul da Ásia"
+    ],
+    "tipo": "crise",
+    "ruido": false,
+    "n_veiculos": 2,
+    "veiculos": [
+     "ABC News",
+     "Euronews"
+    ],
+    "locais": 1,
+    "nota": 10.02,
+    "links": [
+     {
+      "veiculo": "Euronews",
+      "titulo": "Somali pirates hijack fishing vessel amid resurgence in piracy off Horn of Africa",
+      "link": "https://www.euronews.com/2026/12/30/somali-pirates-hijack-fishing-vessel-amid-resurgence-in-piracy-off-horn-of-africa"
+     },
+     {
+      "veiculo": "ABC News",
+      "titulo": "Somali pirates hijack a fishing vessel as piracy resurges",
+      "link": "https://abcnews.com/International/wireStory/somali-pirates-hijack-fishing-vessel-piracy-resurges-139267281"
+     }
+    ]
+   },
+   {
+    "titulo": "Tinubu, Obi, and Atiku pitch rival visions for Nigerian tech",
+    "resumo": "Ahead of Nigeria’s January 16, 2027 presidential election, Tinubu, Obi, and Atiku offer three distinct blueprints for a tech sector contributing 9.84% to the country's GDP—yet all three face the same unresolved hurdles.",
+    "regiao": "África",
+    "regioes": [
+     "África"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 2,
+    "veiculos": [
+     "Premium Times (Nigéria)",
+     "TechCabal"
+    ],
+    "locais": 1,
+    "nota": 9.96,
+    "links": [
+     {
+      "veiculo": "TechCabal",
+      "titulo": "Tinubu, Obi, and Atiku pitch rival visions for Nigerian tech",
+      "link": "https://techcabal.com/2026/12/30/tinubu-obi-atiku-election-tech-policies/"
+     },
+     {
+      "veiculo": "Premium Times (Nigéria)",
+      "titulo": "APC accuses Atiku of threatening Nigeria’s unity, warns against intimidating judiciary",
+      "link": "https://www.premiumtimesng.com/news/top-news/935855-apc-accuses-atiku-of-threatening-nigerias-unity-warns-against-intimidating-judiciary.html"
+     }
+    ]
+   },
+   {
+    "titulo": "From praise-singers to hypemen: how Nigeria turned flattery into a business",
+    "resumo": "Nigeria’s hypemen are heirs to the praise-singers. The difference? Now anyone with cash can buy the praise.",
+    "regiao": "África",
+    "regioes": [
+     "África"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 2,
+    "veiculos": [
+     "AllAfrica",
+     "The Conversation Africa"
+    ],
+    "locais": 1,
+    "nota": 9.94,
+    "links": [
+     {
+      "veiculo": "The Conversation Africa",
+      "titulo": "From praise-singers to hypemen: how Nigeria turned flattery into a business",
+      "link": "https://theconversation.com/from-praise-singers-to-hypemen-how-nigeria-turned-flattery-into-a-business-297799"
+     },
+     {
+      "veiculo": "AllAfrica",
+      "titulo": "Nigeria: From Praise-Singers to Hypemen - How Nigeria Turned Flattery Into a Business",
+      "link": "https://allafrica.com/stories/202612300205.html"
+     }
+    ]
+   },
+   {
+    "titulo": "République du Congo: la libération des opposants Mokoko et Salissa saluée par leurs proches et la société civile",
+    "resumo": "Les proches de Jean-Marie Michel Mokoko et d’André Okombi Salissa et la société civile à Brazzaville, en République du Congo, affichent leur émotion, leur soulagement et leur espoir, après la libération des deux hommes mardi 29 décembre 2026. Candidats à la présidentielle de 2016, cet ancien chef d'état-major et cet ex-ministre André étaient détenus une décennie environ pour « atteinte à la sûreté",
+    "regiao": "África",
+    "regioes": [
+     "África"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 2,
+    "veiculos": [
+     "Jeune Afrique",
+     "RFI"
+    ],
+    "locais": 1,
+    "nota": 9.94,
+    "links": [
+     {
+      "veiculo": "RFI Afrique",
+      "titulo": "République du Congo: la libération des opposants Mokoko et Salissa saluée par leurs proches et la société civile",
+      "link": "https://www.rfi.fr/fr/afrique/20261230-r%C3%A9publique-du-congo-la-lib%C3%A9ration-des-opposants-mokoko-et-salissa-salu%C3%A9e-par-leurs-proches-et-la-soci%C3%A9t%C3%A9-civile"
+     },
+     {
+      "veiculo": "Jeune Afrique",
+      "titulo": "République du Congo : Denis Sassou Nguesso gracie Jean-Marie Michel Mokoko et André Okombi Salissa",
+      "link": "https://www.jeuneafrique.com/1874542/politique/republique-du-congo-denis-sassou-nguesso-gracie-jean-marie-michel-mokoko-et-andre-okombi-salissa/"
+     },
+     {
+      "veiculo": "RFI Afrique",
+      "titulo": "Congo: les opposants Jean-Marie Michel Mokoko et André Okombi Salissa libérés de prison",
+      "link": "https://www.rfi.fr/fr/afrique/20261229-congo-brazzaville-les-opposants-jean-marie-michel-mokoko-et-andr%C3%A9-okombi-salissa-lib%C3%A9r%C3%A9s-de-prison"
+     }
+    ]
+   },
+   {
+    "titulo": "PTA Raises Alarm Over Planned Eviction Of Kaduna School, says 400 Pupils At Risk",
+    "resumo": "The Parent-Teacher Association (PTA) of HMS School has appealed to the Governing Council of Kaduna Polytechnic to suspend its planned eviction of the school, warning that the decision could disrupt the education of more than 400 pupils and threaten 80 jobs. The association said the school had reportedly been given five weeks to vacate the […]",
+    "regiao": "África",
+    "regioes": [
+     "África"
+    ],
+    "tipo": "desenvolvimento",
+    "ruido": false,
+    "n_veiculos": 2,
+    "veiculos": [
+     "AllAfrica",
+     "Daily Trust (Nigéria)"
+    ],
+    "locais": 1,
+    "nota": 9.23,
+    "links": [
+     {
+      "veiculo": "Daily Trust (Nigéria)",
+      "titulo": "PTA Raises Alarm Over Planned Eviction Of Kaduna School, says 400 Pupils At Risk",
+      "link": "https://dailytrust.com/pta-raises-alarm-over-planned-eviction-of-kaduna-school-says-400-pupils-at-risk/"
+     },
+     {
+      "veiculo": "AllAfrica Educação",
+      "titulo": "Nigeria: ASUU Raises Alarm Over Alleged Plot to Divert BUK Land to Private Interests",
+      "link": "https://allafrica.com/stories/202612290088.html"
+     }
+    ]
+   }
+  ],
+  "América do Sul": [
+   {
+    "titulo": "Avioneta de la Fuerza Aérea de Ecuador se estrelló cerca del aeropuerto de Cuenca tras un presunto aterrizaje fallido y provocó grave incendio",
+    "resumo": "Bomberos atendieron el incendio y el aeropuerto permanece cerrado mientras avanzan las investigaciones.",
+    "regiao": "América do Sul",
+    "regioes": [
+     "América do Sul"
+    ],
+    "tipo": "crise",
+    "ruido": false,
+    "n_veiculos": 5,
+    "veiculos": [
+     "Clarín",
+     "El Tiempo (Colômbia)",
+     "Europa Press",
+     "Infobae",
+     "Todo Noticias (Argentina)"
+    ],
+    "locais": 2,
+    "nota": 20.88,
+    "links": [
+     {
+      "veiculo": "El Tiempo (Colômbia)",
+      "titulo": "Avioneta de la Fuerza Aérea de Ecuador se estrelló cerca del aeropuerto de Cuenca tras un presunto aterrizaje fallido y provocó grave incendio",
+      "link": "https://www.eltiempo.com/mundo/latinoamerica/avioneta-de-la-fuerza-aerea-de-ecuador-se-estrello-cerca-del-aeropuerto-de-cuenca-tras-un-presunto-aterrizaje-fallido-3612852"
+     },
+     {
+      "veiculo": "Europa Press",
+      "titulo": "Varios muertos y heridos tras estrellarse una avioneta militar en Cuenca, Ecuador",
+      "link": "https://www.europapress.es/internacional/noticia-varios-muertos-heridos-estrellarse-avioneta-militar-cuenca-ecuador-20261231002620.html"
+     },
+     {
+      "veiculo": "Todo Noticias (Argentina)",
+      "titulo": "Una avioneta militar se despistó cuando aterrizaba y chocó contra varias casas en Ecuador: hay al menos dos muertos",
+      "link": "https://tn.com.ar/internacional/2026/12/30/una-avioneta-militar-se-salio-de-la-pista-de-aterrizaje-y-choco-contra-varias-casas-en-ecuador-hay-dos-muertos/"
+     },
+     {
+      "veiculo": "Clarín",
+      "titulo": "Dramático accidente aéreo en Ecuador: el video del momento en que una avioneta de la Fuerza Aérea se estrella en el aeropuerto de Cuenca",
+      "link": "https://www.clarin.com/mundo/dramatico-accidente-aereo-ecuador-video-momento-avioneta-fuerza-aerea-estrella-aeropuerto-cuenca_0_dHnrAh7gFz.html"
+     },
+     {
+      "veiculo": "Infobae",
+      "titulo": "La hermana del acusado de poner una bomba en la Base de la Fuerza Aérea MacDill pidió al juez salir de prisión",
+      "link": "https://www.infobae.com/estados-unidos/2026/12/31/la-hermana-del-acusado-de-poner-una-bomba-en-la-base-de-la-fuerza-aerea-macdill-pidio-al-juez-salir-de-prision/"
+     },
+     {
+      "veiculo": "Infobae",
+      "titulo": "Una avioneta de la Fuerza Aérea de Ecuador se estrelló durante el aterrizaje en el aeropuerto de Cuenca",
+      "link": "https://www.infobae.com/america/america-latina/2026/12/31/accidente-aereo-en-ecuador-una-avioneta-militar-se-estrello-cerca-del-aeropuerto-de-cuenca/"
+     }
+    ]
+   },
+   {
+    "titulo": "Javier Milei y sus medidas, EN VIVO: “Apoyo fervientemente las decisiones de Trump respecto a Cuba”, dijo el Presidente",
+    "resumo": "El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios",
+    "regiao": "América do Sul",
+    "regioes": [
+     "América do Sul",
+     "Estados Unidos",
+     "México, América Central e Caribe"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 3,
+    "veiculos": [
+     "Clarín",
+     "La Nación (Argentina)",
+     "Todo Noticias (Argentina)"
+    ],
+    "locais": 1,
+    "nota": 13.5,
+    "links": [
+     {
+      "veiculo": "La Nación (Argentina)",
+      "titulo": "Javier Milei y sus medidas, EN VIVO: “Apoyo fervientemente las decisiones de Trump respecto a Cuba”, dijo el Presidente",
+      "link": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-apoyo-fervientemente-las-decisiones-de-trump-respecto-a-cuba-dijo-nid30122026/"
+     },
+     {
+      "veiculo": "Clarín Política",
+      "titulo": "\"Sos un mentiroso\": la fuerte respuesta de Javier Milei al senador Gerardo Zamora , que difundió como actual un viejo video del Presidente bailando",
+      "link": "https://www.clarin.com/politica/sos-mentiroso-fuerte-respuesta-javier-milei-senador-gerardo-zamora_0_T39b5RrHhy.html"
+     },
+     {
+      "veiculo": "La Nación (Argentina)",
+      "titulo": "Fuerte cruce entre Javier Milei y Gerardo Zamora por un viejo video del presidente bailando en Estados Unidos",
+      "link": "https://www.lanacion.com.ar/politica/fuerte-cruce-entre-javier-milei-y-gerardo-zamora-por-un-viejo-video-del-presidente-bailando-en-nid30122026/"
+     },
+     {
+      "veiculo": "Todo Noticias (Argentina)",
+      "titulo": "La respuesta de Javier Milei a un exgobernador que difundió una fake news sobre su viaje a EE.UU.: “Miserable operación política”",
+      "link": "https://tn.com.ar/politica/2026/12/30/la-respuesta-de-javier-milei-a-un-exgobernador-que-difundio-una-fake-news-sobre-su-viaje-a-eeuu-miserable-operacion-politica/"
+     }
+    ]
+   },
+   {
+    "titulo": "Expresidente panameño Ricardo Martinelli es condenado a 10 años de cárcel por caso Odebrecht",
+    "resumo": "La justicia panameña declaró culpables a 11 personas en el caso de corrupción relacionado con la constructora brasileña.",
+    "regiao": "América do Sul",
+    "regioes": [
+     "América do Sul",
+     "México, América Central e Caribe"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 3,
+    "veiculos": [
+     "ABC Color (Paraguai)",
+     "El Tiempo (Colômbia)",
+     "Infobae"
+    ],
+    "locais": 1,
+    "nota": 13.48,
+    "links": [
+     {
+      "veiculo": "El Tiempo (Colômbia)",
+      "titulo": "Expresidente panameño Ricardo Martinelli es condenado a 10 años de cárcel por caso Odebrecht",
+      "link": "https://www.eltiempo.com/mundo/latinoamerica/expresidente-panameno-ricardo-martinelli-es-condenado-a-10-anos-de-carcel-por-caso-odebrecht-3612878"
+     },
+     {
+      "veiculo": "ABC Color (Paraguai)",
+      "titulo": "El expresidente Martinelli es declarado culpable por el caso Odebrecht en Panamá",
+      "link": "https://www.abc.com.py/internacionales/2026/12/30/el-expresidente-martinelli-es-declarado-culpable-por-el-caso-odebrecht-en-panama/"
+     },
+     {
+      "veiculo": "Infobae",
+      "titulo": "Expresidente panameño Ricardo Martinelli y exministros de Estado son condenados por caso Odebrecht",
+      "link": "https://www.infobae.com/panama/2026/12/31/expresidente-panameno-ricardo-martinelli-y-exministros-de-estado-son-condenados-por-caso-odebrecht/"
+     }
+    ]
+   },
+   {
+    "titulo": "El jefe de IA de Meta califica de “retrasados” a los humanos y vaticina que la tecnología terminará por suplantarlos",
+    "resumo": "Alexandr Wang aseguró ante un grupo de empresarios de Silicon Valley que la inteligencia artificial será mejor que las personas para crear negocios y generar dinero",
+    "regiao": "América do Sul",
+    "regioes": [
+     "América do Sul"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 2,
+    "veiculos": [
+     "El País",
+     "Todo Noticias (Argentina)"
+    ],
+    "locais": 2,
+    "nota": 11.1,
+    "links": [
+     {
+      "veiculo": "El País",
+      "titulo": "El jefe de IA de Meta califica de “retrasados” a los humanos y vaticina que la tecnología terminará por suplantarlos",
+      "link": "https://elpais.com/us/2026-12-30/el-jefe-de-ia-de-meta-califica-de-retrasados-a-los-humanos-y-vaticina-que-la-tecnologia-terminara-por-suplantarlos.html"
+     },
+     {
+      "veiculo": "Todo Noticias (Argentina)",
+      "titulo": "El director de IA de Meta pidió disculpas tras calificar de “retrasados” a los seres humanos en una charla privada",
+      "link": "https://tn.com.ar/tecno/novedades/2026/12/30/el-director-de-ia-de-meta-pidio-disculpas-tras-calificar-de-retrasados-a-los-seres-humanos-en-una-charla-privada/"
+     }
+    ]
+   },
+   {
+    "titulo": "EE.UU. pide acelerar el remplazo de algunos sistemas de cifrado ante los avances de la IA",
+    "resumo": "",
+    "regiao": "América do Sul",
+    "regioes": [
+     "América do Sul"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 2,
+    "veiculos": [
+     "ABC Color (Paraguai)",
+     "Infobae"
+    ],
+    "locais": 1,
+    "nota": 10.49,
+    "links": [
+     {
+      "veiculo": "ABC Color (Paraguai)",
+      "titulo": "EE.UU. pide acelerar el remplazo de algunos sistemas de cifrado ante los avances de la IA",
+      "link": "https://www.abc.com.py/ciencia/2026/12/30/eeuu-pide-acelerar-el-remplazo-de-algunos-sistemas-de-cifrado-ante-los-avances-de-la-ia/"
+     },
+     {
+      "veiculo": "Infobae",
+      "titulo": "EE.UU. pide acelerar el remplazo de algunos sistemas de cifrado ante los avances de la IA",
+      "link": "https://www.infobae.com/america/agencias/2026/12/31/eeuu-pide-acelerar-el-remplazo-de-algunos-sistemas-de-cifrado-ante-los-avances-de-la-ia/"
+     }
+    ]
+   },
+   {
+    "titulo": "Los argentinos compraron más de US$ 4.000 millones en un mes, la cifra más alta desde octubre de 2025",
+    "resumo": "Son datos de noviembre del Banco Central del mercado único y libre de cambios. Fueron en total unas 1,8 millones de personas. El mes anterior habían sido US$ 3.500 millones.",
+    "regiao": "América do Sul",
+    "regioes": [
+     "América do Sul"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 2,
+    "veiculos": [
+     "Clarín",
+     "Todo Noticias (Argentina)"
+    ],
+    "locais": 1,
+    "nota": 10.36,
+    "links": [
+     {
+      "veiculo": "Clarín Economía",
+      "titulo": "Los argentinos compraron más de US$ 4.000 millones en un mes, la cifra más alta desde octubre de 2025",
+      "link": "https://www.clarin.com/economia/argentinos-compraron-us-4000-millones-mes-cifra-alta-octubre-2025_0_vHkTnczeuI.html"
+     },
+     {
+      "veiculo": "Todo Noticias (Argentina)",
+      "titulo": "Los argentinos compraron más de US$4000 millones en noviembre, la cifra más alta desde las elecciones de 2025",
+      "link": "https://tn.com.ar/economia/2026/12/30/los-argentinos-compraron-mas-de-us4000-millones-en-noviembre-la-cifra-mas-elevada-desde-las-elecciones-de-2025/"
+     }
+    ]
+   },
+   {
+    "titulo": "La morosidad de las familias bajó en noviembre, pero casi el 17% de los créditos sigue en atraso",
+    "resumo": "La irregularidad de la cartera bajó al 7% y la de los préstamos personales retrocedió al 11,1%. La deuda que los bancos dieron por incobrable ya supera los $6,4 billones.",
+    "regiao": "América do Sul",
+    "regioes": [
+     "América do Sul"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 2,
+    "veiculos": [
+     "Clarín",
+     "La Nación (Argentina)"
+    ],
+    "locais": 1,
+    "nota": 10.28,
+    "links": [
+     {
+      "veiculo": "Clarín Economía",
+      "titulo": "La morosidad de las familias bajó en noviembre, pero casi el 17% de los créditos sigue en atraso",
+      "link": "https://www.clarin.com/economia/morosidad-familias-noviembre-17-creditos-sigue-atraso_0_4rWwtBE2YJ.html"
+     },
+     {
+      "veiculo": "La Nación (Argentina)",
+      "titulo": "Bajó la morosidad bancaria de las familias: cuánto incidió la depuración de los balances",
+      "link": "https://www.lanacion.com.ar/economia/bajo-la-morosidad-bancaria-de-las-familias-cuanto-incidio-la-depuracion-de-los-balances-nid30122026/"
+     }
+    ]
+   },
+   {
+    "titulo": "Decomisan en Perú cargamento de cocaína mezclada con pasta de ají con destino a España",
+    "resumo": "",
+    "regiao": "América do Sul",
+    "regioes": [
+     "América do Sul",
+     "Europa central (grandes)"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 2,
+    "veiculos": [
+     "ABC Color (Paraguai)",
+     "Infobae"
+    ],
+    "locais": 1,
+    "nota": 10.18,
+    "links": [
+     {
+      "veiculo": "ABC Color (Paraguai)",
+      "titulo": "Decomisan en Perú cargamento de cocaína mezclada con pasta de ají con destino a España",
+      "link": "https://www.abc.com.py/internacionales/2026/12/30/decomisan-en-peru-cargamento-de-cocaina-mezclada-con-pasta-de-aji-con-destino-a-espana/"
+     },
+     {
+      "veiculo": "Infobae",
+      "titulo": "Decomisan en Perú cargamento de cocaína mezclada con pasta de ají con destino a España",
+      "link": "https://www.infobae.com/america/agencias/2026/12/31/decomisan-en-peru-cargamento-de-cocaina-mezclada-con-pasta-de-aji-con-destino-a-espana/"
+     }
+    ]
+   },
+   {
+    "titulo": "Court freezes Adorni's assets and bars him and wife from leaving country",
+    "resumo": "Economic-crimes judge Javier López Biscayart orders freeze on assets of former Cabinet chief Manuel Adorni and his wife, Bettina Angeletti, as part of an investigation into alleged tax evasion. Leer más",
+    "regiao": "América do Sul",
+    "regioes": [
+     "América do Sul"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 2,
+    "veiculos": [
+     "Buenos Aires Herald",
+     "Buenos Aires Times"
+    ],
+    "locais": 1,
+    "nota": 10.1,
+    "links": [
+     {
+      "veiculo": "Buenos Aires Times",
+      "titulo": "Court freezes Adorni's assets and bars him and wife from leaving country",
+      "link": "https://www.batimes.com.ar/news/argentina/court-freezes-adornis-assets-and-bars-him-and-wife-from-leaving-country.phtml"
+     },
+     {
+      "veiculo": "Buenos Aires Herald",
+      "titulo": "Adorni’s assets frozen, barred from leaving country in tax evasion probe",
+      "link": "https://buenosairesherald.com/politics/adornis-assets-frozen-barred-from-leaving-country-in-tax-evasion-probe"
+     }
+    ]
+   },
+   {
+    "titulo": "La italiana ENI y un megaproyecto de GNL en Vaca Muerta",
+    "resumo": "Una iniciativa en colaboración con YPF (Argentina) y XRG (Fondo de Inversión de los Emiratos Árabes Unidos) prevé inversiones de 50.000 millones de dólares. La entrada La italiana ENI y un megaproyecto de GNL en Vaca Muerta aparece primero en NODAL .",
+    "regiao": "América do Sul",
+    "regioes": [
+     "América do Sul",
+     "Europa central (grandes)"
+    ],
+    "tipo": "crise",
+    "ruido": false,
+    "n_veiculos": 2,
+    "veiculos": [
+     "La Nación (Argentina)",
+     "NODAL"
+    ],
+    "locais": 1,
+    "nota": 10.04,
+    "links": [
+     {
+      "veiculo": "NODAL",
+      "titulo": "La italiana ENI y un megaproyecto de GNL en Vaca Muerta",
+      "link": "https://www.nodal.am/2026/12/la-italiana-eni-y-un-megaproyecto-de-gnl-en-vaca-muerta/"
+     },
+     {
+      "veiculo": "La Nación (Argentina)",
+      "titulo": "TGS consiguió un préstamo de US$1100 millones para su megaproyecto en Vaca Muerta",
+      "link": "https://www.lanacion.com.ar/economia/tgs-consiguio-un-prestamo-de-us1100-millones-para-su-megaproyecto-en-vaca-muerta-nid30122026/"
+     }
+    ]
+   }
+  ],
+  "México, América Central e Caribe": [
+   {
+    "titulo": "Díaz-Canel asserts that Cuba will not ‘bow down, surrender, or kneel’ to the United States",
+    "resumo": "The Cuban president says that giving in to pressure from Washington following the attack on the shipyard would be a ‘humiliation’ for the nation and the Revolution",
+    "regiao": "México, América Central e Caribe",
+    "regioes": [
+     "México, América Central e Caribe",
+     "Estados Unidos",
+     "Europa central (grandes)"
+    ],
+    "tipo": "crise",
+    "ruido": false,
+    "n_veiculos": 7,
+    "veiculos": [
+     "BBC",
+     "Buenos Aires Times",
+     "El País",
+     "Euronews",
+     "Financial Times",
+     "MercoPress",
+     "MyJoyOnline (Gana)"
+    ],
+    "locais": 3,
+    "nota": 28.37,
+    "links": [
+     {
+      "veiculo": "El País em inglês",
+      "titulo": "Díaz-Canel asserts that Cuba will not ‘bow down, surrender, or kneel’ to the United States",
+      "link": "https://english.elpais.com/international/2026-12-30/diaz-canel-asserts-that-cuba-will-not-bow-down-surrender-or-kneel-to-the-united-states.html"
+     },
+     {
+      "veiculo": "BBC World",
+      "titulo": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+      "link": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "veiculo": "MercoPress",
+      "titulo": "Díaz-Canel rules out Cuba 'surrendering' to US after Havana strike",
+      "link": "https://en.mercopress.com/2026/12/30/diaz-canel-rules-out-cuba-surrendering-to-us-after-havana-strike?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+     },
+     {
+      "veiculo": "Buenos Aires Times",
+      "titulo": "Cuba vows never to 'kneel' before United States in wake of airstrike",
+      "link": "https://www.batimes.com.ar/news/world/cuba-vows-never-to-kneel-before-united-states-in-wake-of-airstrike.phtml"
+     },
+     {
+      "veiculo": "Financial Times",
+      "titulo": "Cuba’s president says he will not ‘kneel before the empire’ after US strikes",
+      "link": "https://www.ft.com/content/aa5e67e8-2f99-41c6-a0a2-dbecb10d1413?syn-25a6b1a6=1"
+     },
+     {
+      "veiculo": "Euronews",
+      "titulo": "Cuba will not 'kneel before the empire', Díaz-Canel says after US strike",
+      "link": "https://www.euronews.com/2026/12/30/diaz-canel-vows-cuba-will-never-surrender-despite-us-pressure-and-military-intervention"
+     },
+     {
+      "veiculo": "MyJoyOnline (Gana)",
+      "titulo": "Cuba ‘will not kneel before the empire’, President Díaz-Canel says",
+      "link": "https://www.myjoyonline.com/cuba-will-not-kneel-before-the-empire-president-diaz-canel-says/"
+     }
+    ]
+   },
+   {
+    "titulo": "Papa Leão 14 pede diálogo a Estados Unidos e Cuba",
+    "resumo": "Líder da Igreja Católica diz que é preciso \"superar qualquer espiral de violência e fomentar um caminho de diálogo e paz\".",
+    "regiao": "México, América Central e Caribe",
+    "regioes": [
+     "México, América Central e Caribe",
+     "Europa central (grandes)",
+     "Estados Unidos"
+    ],
+    "tipo": "crise",
+    "ruido": false,
+    "n_veiculos": 4,
+    "veiculos": [
+     "Deutsche Welle",
+     "Expresso (Portugal)",
+     "Folha Mundo",
+     "g1 Mundo"
+    ],
+    "locais": 2,
+    "nota": 17.31,
+    "links": [
+     {
+      "veiculo": "DW Brasil",
+      "titulo": "Papa Leão 14 pede diálogo a Estados Unidos e Cuba",
+      "link": "https://www.dw.com/pt-br/papa-leão-14-pede-diálogo-a-estados-unidos-e-cuba/live-80303215?maca=bra-rss-br-all-1030-rdf"
+     },
+     {
+      "veiculo": "Expresso (Portugal)",
+      "titulo": "Leão XIV quer diálogo para a paz em Cuba",
+      "link": "https://expresso.pt/semanario/primeiro/em-destaque/2026-12-30-leao-xiv-quer-dialogo-para-a-paz-em-cuba-2ce4e539"
+     },
+     {
+      "veiculo": "Folha Mundo",
+      "titulo": "Papa Leão 14 pede diálogo 'sincero e construtivo' entre EUA e Cuba após ataque",
+      "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/papa-leao-14-pede-dialogo-sincero-e-construtivo-entre-eua-e-cuba-apos-ataque.shtml"
+     },
+     {
+      "veiculo": "g1 Mundo",
+      "titulo": "Papa Leão XIV pede diálogo entre EUA e Cuba: 'É mais urgente do que nunca'",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/30/papa-leao-xiv-eua-cuba.ghtml"
+     }
+    ]
+   },
+   {
+    "titulo": "Como Marco Rubio, filho de imigrantes cubanos, influi na política 'linha dura' de Trump para a América Latina",
+    "resumo": "Filho de imigrantes cubanos, Marco Rubio já foi um dos principais críticos de Trump. Agora, como secretário de Estado, ele tem a missão de negociar com Cuba.",
+    "regiao": "México, América Central e Caribe",
+    "regioes": [
+     "México, América Central e Caribe",
+     "Estados Unidos",
+     "América do Sul"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 3,
+    "veiculos": [
+     "BBC",
+     "La Jornada",
+     "g1 Mundo"
+    ],
+    "locais": 3,
+    "nota": 15.93,
+    "links": [
+     {
+      "veiculo": "BBC News Brasil",
+      "titulo": "Como Marco Rubio, filho de imigrantes cubanos, influi na política 'linha dura' de Trump para a América Latina",
+      "link": "https://www.bbc.com/portuguese/articles/c8933krld9rgo?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "veiculo": "BBC Mundo",
+      "titulo": "Cómo Marco Rubio, hijo de migrantes cubanos, influye en la dura política de Trump hacia América Latina",
+      "link": "https://www.bbc.com/mundo/articles/cwlyyr1grdg5o?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "veiculo": "g1 Mundo",
+      "titulo": "Como Marco Rubio, filho de imigrantes cubanos, influi na dura política de Trump na América Latina",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/30/como-marco-rubio-filho-de-imigrantes-cubanos-influi-na-dura-politica-de-trump-na-america-latina.ghtml"
+     },
+     {
+      "veiculo": "La Jornada",
+      "titulo": "Queremos que Cuba sea como Argentina o El Salvador: Marco Rubio",
+      "link": "https://www.jornada.com.mx/2026/12/30/politica/004n3pol?partner=rss"
+     }
+    ]
+   },
+   {
+    "titulo": "Consejo de Seguridad: secretario de la ONU prioriza el derecho internacional, mientras Mike Waltz defiende el ataque de EE.UU. en Cuba - Diario La Hora",
+    "resumo": "Consejo de Seguridad: secretario de la ONU prioriza el derecho internacional, mientras Mike Waltz defiende el ataque de EE.UU. en Cuba Diario La Hora",
+    "regiao": "México, América Central e Caribe",
+    "regioes": [
+     "México, América Central e Caribe",
+     "Estados Unidos"
+    ],
+    "tipo": "crise",
+    "ruido": false,
+    "n_veiculos": 3,
+    "veiculos": [
+     "BBC",
+     "La Hora (Equador)",
+     "La Tercera (Chile)"
+    ],
+    "locais": 1,
+    "nota": 13.35,
+    "links": [
+     {
+      "veiculo": "La Hora (Equador)",
+      "titulo": "Consejo de Seguridad: secretario de la ONU prioriza el derecho internacional, mientras Mike Waltz defiende el ataque de EE.UU. en Cuba - Diario La Hora",
+      "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPX2ZFalFYUHlsUTBSSDlnMnVIbHlwOGVaOU1xYjBaWUx1blB4UGZjOWhJOHpLNnNqOFgwRWFnd2JDZmlJLURrbmhNaDFKOHRIQWVlX1FiTWdYMm83SVRyb0tUX0I3MWN1bGlfMHVlM2R4ekk1T2pLTWNVNWFqVDRmUjc5M0lKVFl1SVRlOTAwcUloWEZBMEFhNDlLRE8yeVJmQVZTd2NRQTJCeGtVcTAxcmlLeGt1bkpNcnZHQ3V5cGh2WTh2RmUtVTNHVWstVHUxcFdaTU9zVkNLeTFCUGVtQ25UM09iQjNIRFdVamNuVnVGd2tnU3d0dlBYbVZzaFB3bWdRQVpTSVVmNkxTNjdKdw?oc=5"
+     },
+     {
+      "veiculo": "BBC Mundo",
+      "titulo": "Por qué los expertos concluyen que el ataque de EE.UU. a Cuba es ilegal bajo el derecho internacional",
+      "link": "https://www.bbc.com/mundo/articles/cmkgg1y2vxgeo?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "veiculo": "La Tercera (Chile)",
+      "titulo": "Cuba y el derecho internacional",
+      "link": "https://www.latercera.com/cartas-al-director/noticia/cuba-y-el-derecho-internacional/"
+     }
+    ]
+   },
+   {
+    "titulo": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
+    "resumo": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
+    "regiao": "México, América Central e Caribe",
+    "regioes": [
+     "México, América Central e Caribe",
+     "Estados Unidos"
+    ],
+    "tipo": "crise",
+    "ruido": false,
+    "n_veiculos": 2,
+    "veiculos": [
+     "BBC",
+     "Folha Mundo"
+    ],
+    "locais": 2,
+    "nota": 11.54,
+    "links": [
+     {
+      "veiculo": "BBC World",
+      "titulo": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
+      "link": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "veiculo": "Folha Mundo",
+      "titulo": "Ação dos EUA em Cuba dá protagonismo a Rubio, mas ameaça seus planos presidenciais para 2028",
+      "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/acao-dos-eua-em-cuba-da-protagonismo-a-rubio-mas-ameaca-seus-planos-presidenciais-para-2028.shtml"
+     }
+    ]
+   },
+   {
+    "titulo": "African states condemn US strikes on Cuba",
+    "resumo": "African governments have called for de-escalation following the US strikes on Havana. From supporting liberation movements to providing healthcare, Cuba's longstanding ties with Africa continue to shape the continent.",
+    "regiao": "México, América Central e Caribe",
+    "regioes": [
+     "México, América Central e Caribe",
+     "África",
+     "Estados Unidos"
+    ],
+    "tipo": "crise",
+    "ruido": false,
+    "n_veiculos": 2,
+    "veiculos": [
+     "Africanews",
+     "Deutsche Welle"
+    ],
+    "locais": 2,
+    "nota": 11.32,
+    "links": [
+     {
+      "veiculo": "Deutsche Welle",
+      "titulo": "African states condemn US strikes on Cuba",
+      "link": "https://www.dw.com/en/african-states-condemn-us-strikes-on-cuba/a-80319339?maca=en-rss-en-world-4025-rdf"
+     },
+     {
+      "veiculo": "Africanews",
+      "titulo": "Cuba strikes spark UN showdown as Russia, China and Iran condemn Washington",
+      "link": "http://www.africanews.com/2026/12/29/cuba-strikes-spark-un-showdown-as-russia-china-and-iran-condemn-washington/"
+     }
+    ]
+   },
+   {
+    "titulo": "¿Es posible un acuerdo comercial México – EEUU en mediano plazo?",
+    "resumo": "¿Por qué es tan complejo en la actualidad un acuerdo comercial entre México y Estados Unidos que diera certeza a las empresas de ambas partes y que permitiera un mayor grado de integración, también vía inversión extranjera directa (IED)? La entrada ¿Es posible un acuerdo comercial México – EEUU en mediano plazo? aparece primero en NODAL .",
+    "regiao": "México, América Central e Caribe",
+    "regioes": [
+     "México, América Central e Caribe",
+     "Estados Unidos"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 2,
+    "veiculos": [
+     "La Jornada",
+     "NODAL"
+    ],
+    "locais": 2,
+    "nota": 11.2,
+    "links": [
+     {
+      "veiculo": "NODAL",
+      "titulo": "¿Es posible un acuerdo comercial México – EEUU en mediano plazo?",
+      "link": "https://www.nodal.am/2026/12/es-posible-un-acuerdo-comercial-mexico-eeuu-en-mediano-plazo/"
+     },
+     {
+      "veiculo": "La Jornada",
+      "titulo": "Enrique Dussel Peters*: ¿Es posible un acuerdo comercial entre México y Estados Unidos en el mediano plazo?",
+      "link": "https://www.jornada.com.mx/2026/12/30/economia/021a1eco?partner=rss"
+     }
+    ]
+   },
+   {
+    "titulo": "The D.S.A. Extols the Cuban Government, and Some Democrats Wince",
+    "resumo": "The Democratic Socialists of America said Cuba’s government was an “example” for the world. A Democratic congressman said the group was “absurdly naïve.”",
+    "regiao": "México, América Central e Caribe",
+    "regioes": [
+     "México, América Central e Caribe"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 2,
+    "veiculos": [
+     "New York Times",
+     "The Guardian"
+    ],
+    "locais": 2,
+    "nota": 11.11,
+    "links": [
+     {
+      "veiculo": "New York Times Capa",
+      "titulo": "The D.S.A. Extols the Cuban Government, and Some Democrats Wince",
+      "link": "https://www.nytimes.com/2026/12/30/us/politics/dsa-cuban-government-statement.html"
+     },
+     {
+      "veiculo": "The Guardian EUA",
+      "titulo": "DSA praise of Cuba’s ‘alternative to US capitalism’ draws criticism from some Democrats",
+      "link": "https://www.theguardian.com/us-news/2026/dec/30/dsa-statement-cuba-democrats-criticism"
+     }
+    ]
+   },
+   {
+    "titulo": "O conglomerado secreto que domina a economia de Cuba",
+    "resumo": "Integrada às Forças Armadas, holding Gaesa gerencia cerca de 40% do PIB e constrói luxuosos hotéis, em contraste com extrema escassez e apagões. Mas para onde vão os lucros da empresa?",
+    "regiao": "México, América Central e Caribe",
+    "regioes": [
+     "México, América Central e Caribe",
+     "Estados Unidos"
+    ],
+    "tipo": "desenvolvimento",
+    "ruido": false,
+    "n_veiculos": 2,
+    "veiculos": [
+     "BBC",
+     "g1 Mundo"
+    ],
+    "locais": 1,
+    "nota": 9.43,
+    "links": [
+     {
+      "veiculo": "BBC News Brasil",
+      "titulo": "O conglomerado secreto que domina a economia de Cuba",
+      "link": "https://www.bbc.com/portuguese/articles/cmn889x61ldqo?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "veiculo": "g1 Mundo",
+      "titulo": "O conglomerado secreto que domina a economia de Cuba",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/30/o-conglomerado-secreto-que-domina-a-economia-de-cuba.ghtml"
+     }
+    ]
+   },
+   {
+    "titulo": "Milei e Bukele apoiam Trump no ataque a Cuba",
+    "resumo": "Presidentes de Argentina e El Salvador sentam ao lado de Trump em reunião do Escudo das Américas. Também colombiano Espriella declara apoio às ações contra Cuba.",
+    "regiao": "México, América Central e Caribe",
+    "regioes": [
+     "México, América Central e Caribe",
+     "América do Sul",
+     "Estados Unidos"
+    ],
+    "tipo": "crise",
+    "ruido": false,
+    "n_veiculos": 2,
+    "veiculos": [
+     "Deutsche Welle",
+     "g1 Mundo"
+    ],
+    "locais": 1,
+    "nota": 9.2,
+    "links": [
+     {
+      "veiculo": "DW Brasil",
+      "titulo": "Milei e Bukele apoiam Trump no ataque a Cuba",
+      "link": "https://www.dw.com/pt-br/milei-e-bukele-apoiam-trump-no-ataque-a-cuba/a-80319338?maca=bra-rss-br-all-1030-rdf"
+     },
+     {
+      "veiculo": "g1 Mundo",
+      "titulo": "Ao lado de Bukele e Milei, Trump promete 'Cuba livre' e 'eliminar o comunismo' do Hemisfério Ocidental",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/30/ao-lado-de-bukele-e-milei-trump-promete-cuba-livre-eliminar-comunismo-hemisferio-ocidental.ghtml"
+     }
+    ]
+   }
+  ],
+  "Canadá": [
+   {
+    "titulo": "Liberal MP Bardish Chagger tabled constituent petition to axe Ukraine aid",
+    "resumo": "The petition calls for an end to the $26 billion Canada has provided to Ukraine since 2022, 'despite serious risks of corruption in Ukraine.'",
+    "regiao": "Canadá",
+    "regioes": [
+     "Canadá",
+     "Europa além do centro"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 2,
+    "veiculos": [
+     "CBC",
+     "Global News"
+    ],
+    "locais": 1,
+    "nota": 10.36,
+    "links": [
+     {
+      "veiculo": "Global News",
+      "titulo": "Liberal MP Bardish Chagger tabled constituent petition to axe Ukraine aid",
+      "link": "https://globalnews.ca/news/12210410/liberal-mp-tabled-constituent-petition-to-end-ukraine-aid/"
+     },
+     {
+      "veiculo": "CBC",
+      "titulo": "Petition calling for end to Canadian aid to 'corrupt' Ukraine tabled by Ontario Liberal MP",
+      "link": "https://www.cbc.ca/news/canada/kitchener-waterloo/ontario-liberal-mp-bardish-chagger-constituent-petition-end-ukraine-aid-9.7477392?cmp=rss"
+     }
+    ]
+   },
+   {
+    "titulo": "1 hospitalized after tree falls on chairlift rope at Vancouver Island ski resort",
+    "resumo": "One person was airlifted to hospital with serious injuries from Mount Washington Alpine Resort, where a tree fell on a haul rope for a chairlift.",
+    "regiao": "Canadá",
+    "regioes": [
+     "Canadá",
+     "Estados Unidos"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 2,
+    "veiculos": [
+     "CBC",
+     "Global News"
+    ],
+    "locais": 1,
+    "nota": 10.07,
+    "links": [
+     {
+      "veiculo": "Global News",
+      "titulo": "1 hospitalized after tree falls on chairlift rope at Vancouver Island ski resort",
+      "link": "https://globalnews.ca/news/12210305/tmount-washington-alpine-resort-chairlift-tree-injury/"
+     },
+     {
+      "veiculo": "CBC",
+      "titulo": "1 person injured after tree falls on chairlift at Vancouver Island ski resort",
+      "link": "https://www.cbc.ca/news/canada/british-columbia/mount-washington-ski-resort-injury-bc-chair-lift-9.7477103?cmp=rss"
+     }
+    ]
+   },
+   {
+    "titulo": "Retired Winnipeg couple to be reimbursed after fraudsters took $26K from savings account before Christmas",
+    "resumo": "The holiday season has gotten a little bit happier for a retired Winnipeg couple who lost $26,000 to fraudulent withdrawals from their credit union savings account before Christmas.",
+    "regiao": "Canadá",
+    "regioes": [
+     "Canadá"
+    ],
+    "tipo": "crise",
+    "ruido": false,
+    "n_veiculos": 1,
+    "veiculos": [
+     "CBC"
+    ],
+    "locais": 1,
+    "nota": 7.38,
+    "links": [
+     {
+      "veiculo": "CBC",
+      "titulo": "Retired Winnipeg couple to be reimbursed after fraudsters took $26K from savings account before Christmas",
+      "link": "https://www.cbc.ca/news/canada/manitoba/winnipeg-couple-fraud-reimbursed-steinbach-credit-union-9.7477495?cmp=rss"
+     }
+    ]
+   },
+   {
+    "titulo": "Health Canada recalls Farm Boy product, Oreo snacks, hot chocolate mix",
+    "resumo": "Terra Marshmallow Bliss Hot Chocolate, Farm Boy's Vegan Tikka Masala and the treat-size Dairy Milk Oreo bar have all been recalled since Christmas Eve.",
+    "regiao": "Canadá",
+    "regioes": [
+     "Canadá"
+    ],
+    "tipo": "desenvolvimento",
+    "ruido": false,
+    "n_veiculos": 1,
+    "veiculos": [
+     "Global News"
+    ],
+    "locais": 1,
+    "nota": 7.2,
+    "links": [
+     {
+      "veiculo": "Global News",
+      "titulo": "Health Canada recalls Farm Boy product, Oreo snacks, hot chocolate mix",
+      "link": "https://globalnews.ca/news/12210243/health-canada-food-recalls-hot-chocolate-farm-boy-oreos/"
+     }
+    ]
+   },
+   {
+    "titulo": "Nurses sound alarm over safety risks after nurse killed at Royal Ottawa Mental Health Centre",
+    "resumo": "Nurses and officials are expressing their condolences and calling for increased safety measures for nurses following the death of a nurse at the Royal Ottawa Mental Health Centre.",
+    "regiao": "Canadá",
+    "regioes": [
+     "Canadá"
+    ],
+    "tipo": "crise",
+    "ruido": false,
+    "n_veiculos": 1,
+    "veiculos": [
+     "CBC"
+    ],
+    "locais": 1,
+    "nota": 7.1,
+    "links": [
+     {
+      "veiculo": "CBC",
+      "titulo": "Nurses sound alarm over safety risks after nurse killed at Royal Ottawa Mental Health Centre",
+      "link": "https://www.cbc.ca/news/canada/ottawa/royal-ottawa-medical-health-centre-deaths-nurses-9.7477259?cmp=rss"
+     },
+     {
+      "veiculo": "CBC",
+      "titulo": "Man, 45, charged in connection with fatal stabbing of nurse at Royal Ottawa",
+      "link": "https://www.cbc.ca/news/canada/ottawa/nurse-stabbing-update-ottawa-police-9.7477278?cmp=rss"
+     }
+    ]
+   },
+   {
+    "titulo": "All-Indigenous crew of Canadian scaffolders headed to Las Vegas competition",
+    "resumo": "At the event, ten teams will go head-to-head building a scaffold structure. They'll be judged on planning, teamwork, accuracy, speed and safety.",
+    "regiao": "Canadá",
+    "regioes": [
+     "Canadá"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 1,
+    "veiculos": [
+     "Global News"
+    ],
+    "locais": 1,
+    "nota": 6.94,
+    "links": [
+     {
+      "veiculo": "Global News",
+      "titulo": "All-Indigenous crew of Canadian scaffolders headed to Las Vegas competition",
+      "link": "https://globalnews.ca/news/12209032/canada-indigenous-scaffold-builders-competition/"
+     }
+    ]
+   },
+   {
+    "titulo": "Canadian astronaut Joshua Kutryk recounts high-stakes emergency repair job on ISS",
+    "resumo": "Canadian astronaut Joshua Kutryk recounted the \"tremendous heaviness\" of facing down an emergency repair job after one of two cooling pumps failed abruptly a little over a week ago. He and NASA astronaut Anil Menon were tasked with replacing it, but their first spacewalk went wrong, upping the tension.",
+    "regiao": "Canadá",
+    "regioes": [
+     "Canadá"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 1,
+    "veiculos": [
+     "CBC"
+    ],
+    "locais": 1,
+    "nota": 6.74,
+    "links": [
+     {
+      "veiculo": "CBC",
+      "titulo": "Canadian astronaut Joshua Kutryk recounts high-stakes emergency repair job on ISS",
+      "link": "https://www.cbc.ca/news/science/joshua-kutryk-spacewalk-cooling-pump-replacement-borrowed-time-9.7477515?cmp=rss"
+     }
+    ]
+   },
+   {
+    "titulo": "Alberta minister surprised at scope of online gambling as regulated system rolls out",
+    "resumo": "Alberta's minister responsible for gambling says the rollout of the province's regulated online gaming market has made one thing clear: more Albertans had been making unregulated bets than he expected.",
+    "regiao": "Canadá",
+    "regioes": [
+     "Canadá"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 1,
+    "veiculos": [
+     "CBC"
+    ],
+    "locais": 1,
+    "nota": 6.72,
+    "links": [
+     {
+      "veiculo": "CBC",
+      "titulo": "Alberta minister surprised at scope of online gambling as regulated system rolls out",
+      "link": "https://www.cbc.ca/news/canada/edmonton/year-online-gambling-9.7477023?cmp=rss"
+     }
+    ]
+   },
+   {
+    "titulo": "Younger homeowners face higher emergency repair costs, survey shows",
+    "resumo": "Younger homeowners also paid more for home repairs, with around one-third (32 per cent), saying they spent more than $5,000, compared to 19 per cent of those aged 55 to 64.",
+    "regiao": "Canadá",
+    "regioes": [
+     "Canadá"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 1,
+    "veiculos": [
+     "Global News"
+    ],
+    "locais": 1,
+    "nota": 6.71,
+    "links": [
+     {
+      "veiculo": "Global News",
+      "titulo": "Younger homeowners face higher emergency repair costs, survey shows",
+      "link": "https://globalnews.ca/news/12210028/home-repair-younger-homeowners/"
+     }
+    ]
+   },
+   {
+    "titulo": "Toronto's wait for measurable snow is now the longest on record",
+    "resumo": "Toronto's lack of snow has set a new record, according to an Environment Canada meteorologist, as the city continues to see mild winter weather.",
+    "regiao": "Canadá",
+    "regioes": [
+     "Canadá"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 1,
+    "veiculos": [
+     "CBC"
+    ],
+    "locais": 1,
+    "nota": 6.63,
+    "links": [
+     {
+      "veiculo": "CBC",
+      "titulo": "Toronto's wait for measurable snow is now the longest on record",
+      "link": "https://www.cbc.ca/news/canada/toronto/lack-of-snow-toronto-sets-new-record-9.7477468?cmp=rss"
+     }
+    ]
+   }
+  ],
+  "Europa além do centro": [
+   {
+    "titulo": "Russia and Ukraine exchange prisoners ahead of New Year ceasefires",
+    "resumo": "Russia and Ukraine have each exchanged 350 prisoners of war ahead of a planned New Year ceasefire, according to the Russian defence ministry.",
+    "regiao": "Europa além do centro",
+    "regioes": [
+     "Europa além do centro",
+     "Rússia e Ásia Central",
+     "Estados Unidos"
+    ],
+    "tipo": "crise",
+    "ruido": false,
+    "n_veiculos": 8,
+    "veiculos": [
+     "ABC News",
+     "Africanews",
+     "Euronews",
+     "France 24",
+     "Kyiv Independent",
+     "Radio Free Europe",
+     "Sky News",
+     "South China Morning Post"
+    ],
+    "locais": 4,
+    "nota": 32.85,
+    "links": [
+     {
+      "veiculo": "Sky News",
+      "titulo": "Russia and Ukraine exchange prisoners ahead of New Year ceasefires",
+      "link": "https://news.sky.com/story/russia-and-ukraine-exchange-prisoners-ahead-of-new-year-ceasefires-13628635"
+     },
+     {
+      "veiculo": "Radio Free Europe",
+      "titulo": "Hundreds Of Ukrainian Servicemen Released In Latest Prisoner Swap With Russia",
+      "link": "https://www.rferl.org/a/ukraine-prisoners-of-war-exchange-russia/33930982.html"
+     },
+     {
+      "veiculo": "Kyiv Independent",
+      "titulo": "Ukraine, Russia swap 350 POWs each in first stage of New Year's exchange",
+      "link": "https://kyivindependent.com/ukraine-russia-swap-350-pows-each-in-first-stage-of-new-years-exchange/"
+     },
+     {
+      "veiculo": "Radio Free Europe",
+      "titulo": "Russian Missiles Hit Kyiv Ahead Of Planned Cease-Fire",
+      "link": "https://www.rferl.org/a/russian-missiles-hit-kyiv-ahead-of-planned-cease-fire/33930826.html"
+     },
+     {
+      "veiculo": "Radio Free Europe",
+      "titulo": "Ukraine, Russia Exchange Prisoners As New Year's Cease-Fire Begins",
+      "link": "https://www.rferl.org/a/russia-attacks-ukraine-ahead-of-ceasefire-and-pow-exchange/33930537.html"
+     },
+     {
+      "veiculo": "France 24",
+      "titulo": "Largest Russia-Ukraine POW swap since start of war enters final stage",
+      "link": "https://www.france24.com/en/video/20261230-largest-russia-ukraine-pow-swap-since-start-of-war-enters-final-stage"
+     },
+     {
+      "veiculo": "Africanews",
+      "titulo": "Russia and Ukraine to swap hundreds more prisoners of war",
+      "link": "http://www.africanews.com/2026/12/30/russia-and-ukraine-to-swap-hundreds-more-prisoners-of-war/"
+     },
+     {
+      "veiculo": "Kyiv Independent",
+      "titulo": "Casualties, blackouts reported as Russia targets Kyiv with missiles, drones hours before New Year's ceasefire begins",
+      "link": "https://kyivindependent.com/russia-attacks-kyiv-with-ballistic-missiles-strikes-building/"
+     }
+    ]
+   },
+   {
+    "titulo": "Rússia e Ucrânia trocam prisioneiros em meio a ataques",
+    "resumo": "Enquanto 700 militares são libertados, bombardeios deixam mortos e provocam apagões. Nova trégua de 48 horas está prevista para o Ano-Novo.",
+    "regiao": "Europa além do centro",
+    "regioes": [
+     "Europa além do centro",
+     "Rússia e Ásia Central",
+     "Estados Unidos"
+    ],
+    "tipo": "crise",
+    "ruido": false,
+    "n_veiculos": 6,
+    "veiculos": [
+     "ABC Color (Paraguai)",
+     "Deutsche Welle",
+     "Europa Press",
+     "Folha Mundo",
+     "La Tercera (Chile)",
+     "Observador (Portugal)"
+    ],
+    "locais": 4,
+    "nota": 26.86,
+    "links": [
+     {
+      "veiculo": "DW Brasil",
+      "titulo": "Rússia e Ucrânia trocam prisioneiros em meio a ataques",
+      "link": "https://www.dw.com/pt-br/rússia-e-ucrânia-trocam-prisioneiros-em-meio-a-ataques/a-80322967?maca=bra-rss-br-all-1030-rdf"
+     },
+     {
+      "veiculo": "Folha Mundo",
+      "titulo": "Rússia e Ucrânia se acusam de bombardeios mortais antes de trégua de Ano Novo",
+      "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/russia-e-ucrania-se-acusam-de-bombardeios-mortais-antes-de-tregua-de-ano-novo.shtml"
+     },
+     {
+      "veiculo": "Europa Press",
+      "titulo": "Comienza la tregua de Año Nuevo en Ucrania, segundo alto el fuego de estas Navidades",
+      "link": "https://www.europapress.es/internacional/noticia-comienza-tregua-ano-nuevo-ucrania-segundo-alto-fuego-navidades-20261230222507.html"
+     },
+     {
+      "veiculo": "Observador (Portugal)",
+      "titulo": "Trégua de Ano Novo entre Rússia e Ucrânia em vigor",
+      "link": "https://observador.pt/2026/12/30/entra-em-vigor-2-a-tregua-do-periodo-natalicio-na-ucrania/"
+     },
+     {
+      "veiculo": "La Tercera (Chile)",
+      "titulo": "Comienza alto el fuego de Año Nuevo entre Rusia y Ucrania tras una jornada de mortales ataques",
+      "link": "https://www.latercera.com/mundo/noticia/comienza-alto-el-fuego-de-ano-nuevo-entre-rusia-y-ucrania-tras-una-jornada-de-mortales-ataques/"
+     },
+     {
+      "veiculo": "Observador (Portugal)",
+      "titulo": "22h. Em vigor cessar fogo de Ano Novo entre Rússia e Ucrânia",
+      "link": "https://observador.pt/programas/noticiario/as-noticias-das-22h-1924/"
+     },
+     {
+      "veiculo": "ABC Color (Paraguai)",
+      "titulo": "Entra en vigor la tregua por Año Nuevo entre Rusia y Ucrania",
+      "link": "https://www.abc.com.py/internacionales/2026/12/30/entra-en-vigor-la-tregua-por-ano-nuevo-entre-rusia-y-ucrania/"
+     }
+    ]
+   },
+   {
+    "titulo": "Russia hits Ukraine’s power and water supply hours before two-day ceasefire",
+    "resumo": "Missile barrage plunges parts of country into darkness and traps hundreds of miners underground",
+    "regiao": "Europa além do centro",
+    "regioes": [
+     "Europa além do centro",
+     "Rússia e Ásia Central"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 3,
+    "veiculos": [
+     "Financial Times",
+     "Kyiv Independent",
+     "MyJoyOnline (Gana)"
+    ],
+    "locais": 3,
+    "nota": 15.38,
+    "links": [
+     {
+      "veiculo": "Financial Times",
+      "titulo": "Russia hits Ukraine’s power and water supply hours before two-day ceasefire",
+      "link": "https://www.ft.com/content/dbae4c55-6e23-4605-9f81-a8155e555f5e"
+     },
+     {
+      "veiculo": "Kyiv Independent",
+      "titulo": "Russian attacks cut power, heating and water hours before New Year's ceasefire, as 8 killed, 56 injured across Ukraine",
+      "link": "https://kyivindependent.com/russian-attacks-cut-power-heating-and-water-hours-before-new-years-ceasefire-as-8-killed-56-injured-across-ukraine/"
+     },
+     {
+      "veiculo": "MyJoyOnline (Gana)",
+      "titulo": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+      "link": "https://www.myjoyonline.com/russia-and-ukraine-carry-out-deadly-strikes-ahead-of-new-year-ceasefire/"
+     }
+    ]
+   },
+   {
+    "titulo": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+    "resumo": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+    "regiao": "Europa além do centro",
+    "regioes": [
+     "Europa além do centro",
+     "Rússia e Ásia Central"
+    ],
+    "tipo": "crise",
+    "ruido": false,
+    "n_veiculos": 3,
+    "veiculos": [
+     "BBC",
+     "Euronews",
+     "MyJoyOnline (Gana)"
+    ],
+    "locais": 2,
+    "nota": 14.87,
+    "links": [
+     {
+      "veiculo": "BBC World",
+      "titulo": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+      "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "veiculo": "Euronews",
+      "titulo": "US-brokered New Year ceasefire between Russia and Ukraine comes into effect",
+      "link": "https://www.euronews.com/2026/12/30/us-brokered-new-year-ceasefire-between-russia-and-ukraine-comes-into-effect"
+     },
+     {
+      "veiculo": "MyJoyOnline (Gana)",
+      "titulo": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+      "link": "https://www.myjoyonline.com/second-48-hour-ceasefire-between-ukraine-and-russia-takes-effect/"
+     }
+    ]
+   },
+   {
+    "titulo": "After sweeping victories, Serbia's Student List must now get to work",
+    "resumo": "Chemistry professor Radomir Saicic won a decisive victory in Serbia's presidential election. Now, the student-led protest movement faces its first real test: governing.",
+    "regiao": "Europa além do centro",
+    "regioes": [
+     "Europa além do centro"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 2,
+    "veiculos": [
+     "Balkan Insight",
+     "Deutsche Welle"
+    ],
+    "locais": 2,
+    "nota": 10.4,
+    "links": [
+     {
+      "veiculo": "Deutsche Welle",
+      "titulo": "After sweeping victories, Serbia's Student List must now get to work",
+      "link": "https://www.dw.com/en/after-sweeping-victories-serbia-s-student-list-must-now-get-to-work/a-80317128?maca=en-rss-en-world-4025-rdf"
+     },
+     {
+      "veiculo": "Balkan Insight",
+      "titulo": "Serbia’s Historic Elections Offer a Lesson in Democracy",
+      "link": "https://balkaninsight.com/2026/12/29/serbias-historic-elections-offer-a-lesson-in-democracy/bi/"
+     },
+     {
+      "veiculo": "Balkan Insight",
+      "titulo": "Radomir Saicic Wins Serbia’s Presidency by Landslide, Cementing Student List’s Rule",
+      "link": "https://balkaninsight.com/2026/12/28/radomir-saicic-wins-serbias-presidency-by-landslide-cementing-student-lists-rule/bi/"
+     }
+    ]
+   },
+   {
+    "titulo": "Russian Missiles Pound Kyiv and Ukrainian Cities Hours Before Truce",
+    "resumo": "At least nine regions of Ukraine reported major power cuts as Russia tried to break the backs of cities by shutting off heat and electricity.",
+    "regiao": "Europa além do centro",
+    "regioes": [
+     "Europa além do centro",
+     "Rússia e Ásia Central"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 2,
+    "veiculos": [
+     "France 24",
+     "New York Times"
+    ],
+    "locais": 1,
+    "nota": 10.14,
+    "links": [
+     {
+      "veiculo": "New York Times",
+      "titulo": "Russian Missiles Pound Kyiv and Ukrainian Cities Hours Before Truce",
+      "link": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html"
+     },
+     {
+      "veiculo": "France 24",
+      "titulo": "Russian barrage hits Ukraine hours before New Year truce",
+      "link": "https://www.france24.com/en/russian-barrage-hits-ukraine-hours-before-new-year-truce"
+     }
+    ]
+   },
+   {
+    "titulo": "Um bom fora-da-lei",
+    "resumo": "Clint Eastwood deu-nos heróis ambíguos e conturbados, mergulhando a fundo na crua e vernácula realidade deste mundo de pequenas leis sem nunca se perder nele.",
+    "regiao": "Europa além do centro",
+    "regioes": [
+     "Europa além do centro"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 1,
+    "veiculos": [
+     "Observador (Portugal)"
+    ],
+    "locais": 1,
+    "nota": 7.48,
+    "links": [
+     {
+      "veiculo": "Observador (Portugal)",
+      "titulo": "Um bom fora-da-lei",
+      "link": "https://observador.pt/opiniao/um-bom-fora-da-lei/"
+     }
+    ]
+   },
+   {
+    "titulo": "Man fatally shoots 9-year-old Roma girl in Hungary after alleged racist threats",
+    "resumo": "A 56-year-old man has shot and killed a 9-year-old Roma girl in southwestern Hungary",
+    "regiao": "Europa além do centro",
+    "regioes": [
+     "Europa além do centro",
+     "Europa central (grandes)"
+    ],
+    "tipo": "crise",
+    "ruido": false,
+    "n_veiculos": 1,
+    "veiculos": [
+     "ABC News"
+    ],
+    "locais": 1,
+    "nota": 7.43,
+    "links": [
+     {
+      "veiculo": "ABC News",
+      "titulo": "Man fatally shoots 9-year-old Roma girl in Hungary after alleged racist threats",
+      "link": "https://abcnews.com/International/wireStory/man-fatally-shoots-9-year-roma-girl-hungary-139270268"
+     }
+    ]
+   },
+   {
+    "titulo": "Inimigo Público: Mário Centeno adere ao PS ou sobe a Papa?",
+    "resumo": "Se aderir ao PS, para suceder a Carneiro, Centeno ainda terá de ir jantar panados com 300 concelhias socialistas",
+    "regiao": "Europa além do centro",
+    "regioes": [
+     "Europa além do centro"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 1,
+    "veiculos": [
+     "Expresso (Portugal)"
+    ],
+    "locais": 1,
+    "nota": 7.43,
+    "links": [
+     {
+      "veiculo": "Expresso (Portugal)",
+      "titulo": "Inimigo Público: Mário Centeno adere ao PS ou sobe a Papa?",
+      "link": "https://expresso.pt/inimigo-publico/2026-12-30-mario-centeno-adere-ao-ps-ou-sobe-a-papa--3685309f"
+     }
+    ]
+   },
+   {
+    "titulo": "Russian governor claims Ukrainian attack on Kursk Oblast killed 18, injured 40",
+    "resumo": "Khinshtein also reported damage to five apartment buildings and a private home. Emergency crews continued to clear the rubble, with regional authorities warning that more people could be trapped underneath.",
+    "regiao": "Europa além do centro",
+    "regioes": [
+     "Europa além do centro",
+     "Rússia e Ásia Central"
+    ],
+    "tipo": "crise",
+    "ruido": false,
+    "n_veiculos": 1,
+    "veiculos": [
+     "Kyiv Independent"
+    ],
+    "locais": 1,
+    "nota": 7.39,
+    "links": [
+     {
+      "veiculo": "Kyiv Independent",
+      "titulo": "Russian governor claims Ukrainian attack on Kursk Oblast killed 18, injured 40",
+      "link": "https://kyivindependent.com/russian-governor-claims-ukrainian-attack-on-kursk-oblast-killed-18-injured-40/"
+     }
+    ]
+   }
+  ],
+  "Europa central (grandes)": [
+   {
+    "titulo": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+    "resumo": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
+    "regiao": "Europa central (grandes)",
+    "regioes": [
+     "Europa central (grandes)"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 5,
+    "veiculos": [
+     "BBC",
+     "Euronews",
+     "France 24",
+     "South China Morning Post",
+     "The Guardian"
+    ],
+    "locais": 2,
+    "nota": 20.54,
+    "links": [
+     {
+      "veiculo": "BBC World",
+      "titulo": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+      "link": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "veiculo": "France 24",
+      "titulo": "CEO of Gucci owner Kering calls clients 'crazies' to 'milk like cows'",
+      "link": "https://www.france24.com/en/business/20261230-kering-shares-hit-after-gucci-owner-s-ceo-calls-clients-crazies-to-milk-like-cows"
+     },
+     {
+      "veiculo": "South China Morning Post",
+      "titulo": "Kering CEO apologises for saying Gucci’s biggest spenders were milked ‘like cows’",
+      "link": "https://www.scmp.com/news/world/europe/article/3379867/kering-ceo-apologises-saying-guccis-biggest-spenders-were-milked-cows"
+     },
+     {
+      "veiculo": "The Guardian",
+      "titulo": "Can Gucci boss stay on after ‘self-damaging’ comments about customers?",
+      "link": "https://www.theguardian.com/business/2026/dec/30/how-bad-business-will-gucci-boss-comments-be"
+     },
+     {
+      "veiculo": "The Guardian",
+      "titulo": "Gucci battles PR disaster after boss says top customers ‘milked like cows’",
+      "link": "https://www.theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video"
+     },
+     {
+      "veiculo": "Euronews",
+      "titulo": "Kering shares tumble after Gucci owner's CEO compares clients to 'cows'",
+      "link": "https://www.euronews.com/2026/12/30/kering-shares-tumble-after-gucci-owners-ceo-compares-clients-to-cows"
+     }
+    ]
+   },
+   {
+    "titulo": "German police charge man with murder after fire triggers apartment collapse",
+    "resumo": "German authorities are investigating a 56-year-old resident on suspicion of deliberately causing an explosion that flattened a four-storey apartment building in the western city of Leverkusen, killing eight people. Police said the suspect was found injured near the site of the blast and is not fit for questioning.",
+    "regiao": "Europa central (grandes)",
+    "regioes": [
+     "Europa central (grandes)"
+    ],
+    "tipo": "crise",
+    "ruido": false,
+    "n_veiculos": 4,
+    "veiculos": [
+     "ABC News",
+     "BBC",
+     "France 24",
+     "Sky News"
+    ],
+    "locais": 1,
+    "nota": 16.0,
+    "links": [
+     {
+      "veiculo": "France 24",
+      "titulo": "German police charge man with murder after fire triggers apartment collapse",
+      "link": "https://www.france24.com/en/europe/20261230-german-police-charge-man-murder-fire-triggers-apartment-collapse"
+     },
+     {
+      "veiculo": "Sky News",
+      "titulo": "Resident suspected of causing deliberate blast in fatal building collapse",
+      "link": "https://news.sky.com/story/resident-suspected-of-causing-deliberate-blast-in-german-building-collapse-killing-at-least-eight-people-13628576"
+     },
+     {
+      "veiculo": "BBC World",
+      "titulo": "Resident investigated after eight killed in German building collapse",
+      "link": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "veiculo": "ABC News",
+      "titulo": "German police seek man over explosion at building collapse that killed 8",
+      "link": "https://abcnews.com/International/wireStory/german-police-seek-question-hospitalized-man-explosion-building-139256419"
+     }
+    ]
+   },
+   {
+    "titulo": "Bombeiros encontram oito mortos após desabamento de prédio na Alemanha",
+    "resumo": "Edifício de quatro andares desabou após explosão em Leverkusen. Polícia investiga morador de 56 anos suspeito de ter provocado o incidente.",
+    "regiao": "Europa central (grandes)",
+    "regioes": [
+     "Europa central (grandes)"
+    ],
+    "tipo": "crise",
+    "ruido": false,
+    "n_veiculos": 3,
+    "veiculos": [
+     "Deutsche Welle",
+     "Folha Mundo",
+     "g1 Mundo"
+    ],
+    "locais": 1,
+    "nota": 12.92,
+    "links": [
+     {
+      "veiculo": "DW Brasil",
+      "titulo": "Bombeiros encontram oito mortos após desabamento de prédio na Alemanha",
+      "link": "https://www.dw.com/pt-br/bombeiros-encontram-oito-mortos-após-desabamento-de-prédio-na-alemanha/a-80322381?maca=bra-rss-br-all-1030-rdf"
+     },
+     {
+      "veiculo": "DW Brasil",
+      "titulo": "Equipes buscam sobreviventes após desabamento de prédio na Alemanha",
+      "link": "https://www.dw.com/pt-br/equipes-buscam-sobreviventes-após-desabamento-de-prédio-na-alemanha/a-80312984?maca=bra-rss-br-all-1030-rdf"
+     },
+     {
+      "veiculo": "Folha Mundo",
+      "titulo": "Explosão derruba prédio residencial e deixa ao menos oito mortos na Alemanha",
+      "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/explosao-derruba-predio-residencial-e-deixa-ao-menos-oito-mortos-na-alemanha.shtml"
+     },
+     {
+      "veiculo": "g1 Mundo",
+      "titulo": "Explosão que derrubou prédio e matou 8 na Alemanha pode ter sido causada por morador",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/30/explosao-que-derrubou-prediona-alemanha-pode-ter-sido-causada-por-morador.ghtml"
+     }
+    ]
+   },
+   {
+    "titulo": "El Rey de España cierra consultas para investidura con Feijóo - Diario La Hora",
+    "resumo": "El Rey de España cierra consultas para investidura con Feijóo Diario La Hora",
+    "regiao": "Europa central (grandes)",
+    "regioes": [
+     "Europa central (grandes)"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 2,
+    "veiculos": [
+     "La Hora (Equador)",
+     "La Jornada"
+    ],
+    "locais": 2,
+    "nota": 11.4,
+    "links": [
+     {
+      "veiculo": "La Hora (Equador)",
+      "titulo": "El Rey de España cierra consultas para investidura con Feijóo - Diario La Hora",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSEU5LUMtSDZfUUdHTzdONTk1WUllQTdldk43YUYyRGNDRTMwbUxZSy1KUGIyZmptZFRGejhCTUo2cmRFTzBCZnR6N3BDTHNWR1JtXzFSOVJfMkpxTy1sUzRueG9iNkNwNF8yOXg2alNyYWh3eG94OGhCZUk5eXBVN2VGZms4c0Nla3NIX0l5dWVpcS1Hc0RlOENHcTNoR1VvMmZsTG84TUhMTkF4cVVycWt3?oc=5"
+     },
+     {
+      "veiculo": "La Jornada",
+      "titulo": "Parlamento español votará 12 y 13 de enero la investidura de Núñez Feijóo",
+      "link": "https://www.jornada.com.mx/2026/12/30/mundo/023n1mun?partner=rss"
+     }
+    ]
+   },
+   {
+    "titulo": "Imprensa internacional lamenta morte trágica do goleiro Diógenes, que vivia ‘melhor momento da carreira’",
+    "resumo": "A imprensa internacional repercute nesta quarta-feira (30) a morte do goleiro do Santos, Diógenes Vinicius, de 25 anos, vítima de um acidente de lancha em Búzios, litoral do estado do Rio de Janeiro. O incidente também tirou a vida de outras três pessoas. Jornais da França, Inglaterra, Espanha, entre outros, lamentaram a tragédia no “melhor momento da carreira” do jogador.",
+    "regiao": "Europa central (grandes)",
+    "regioes": [
+     "Europa central (grandes)",
+     "América do Sul",
+     "Brasil"
+    ],
+    "tipo": "crise",
+    "ruido": false,
+    "n_veiculos": 2,
+    "veiculos": [
+     "RFI",
+     "g1 Mundo"
+    ],
+    "locais": 1,
+    "nota": 9.41,
+    "links": [
+     {
+      "veiculo": "RFI Brasil",
+      "titulo": "Imprensa internacional lamenta morte trágica do goleiro Diógenes, que vivia ‘melhor momento da carreira’",
+      "link": "https://www.rfi.fr/br/esportes/20261230-imprensa-internacional-lamenta-morte-tr%C3%A1gica-do-goleiro-di%C3%B3genes-que-vivia-melhor-momento-da-carreira"
+     },
+     {
+      "veiculo": "g1 Mundo",
+      "titulo": "'Trágico': morte de Diógenes, goleiro do Santos, repercute na imprensa mundial",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/30/morte-diogenes-repercute-imprensa-internacional.ghtml"
+     }
+    ]
+   },
+   {
+    "titulo": "Friedrich Merz fordert in Neujahrsansprache »Geduld, Kompromissbereitschaft und Ausdauer«",
+    "resumo": "Kanzler Merz bittet in seiner Neujahrsansprache um Verständnis für das schrittweise Angehen von Reformen. »Seien wir geduldig, wenn die Demokratie Zeit braucht«, heißt es laut vorab verbreitetem Redetext.",
+    "regiao": "Europa central (grandes)",
+    "regioes": [
+     "Europa central (grandes)"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 1,
+    "veiculos": [
+     "Der Spiegel"
+    ],
+    "locais": 1,
+    "nota": 7.42,
+    "links": [
+     {
+      "veiculo": "Der Spiegel Política",
+      "titulo": "Friedrich Merz fordert in Neujahrsansprache »Geduld, Kompromissbereitschaft und Ausdauer«",
+      "link": "https://www.spiegel.de/politik/deutschland/friedrich-merz-fordert-in-neujahrsansprache-geduld-kompromissbereitschaft-und-ausdauer-a-d30f5917-8bf3-4462-84f2-04f03fccf362#ref=rss"
+     }
+    ]
+   },
+   {
+    "titulo": "Remarkable 70-yard Raya throw keeps Arsenal’s title charge on track",
+    "resumo": "Remarkable 70-yard Raya throw keeps Arsenal’s title charge on track",
+    "regiao": "Europa central (grandes)",
+    "regioes": [
+     "Europa central (grandes)"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 1,
+    "veiculos": [
+     "The Telegraph"
+    ],
+    "locais": 1,
+    "nota": 7.42,
+    "links": [
+     {
+      "veiculo": "The Telegraph",
+      "titulo": "Remarkable 70-yard Raya throw keeps Arsenal’s title charge on track",
+      "link": "https://www.telegraph.co.uk/football/2026/12/30/fulham-vs-arsenal-live-score-latest-premier-league-updates/"
+     }
+    ]
+   },
+   {
+    "titulo": "Liverpool stage stunning comeback after red card triggers Villa implosion",
+    "resumo": "Liverpool stage stunning comeback after red card triggers Villa implosion",
+    "regiao": "Europa central (grandes)",
+    "regioes": [
+     "Europa central (grandes)"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 1,
+    "veiculos": [
+     "The Telegraph"
+    ],
+    "locais": 1,
+    "nota": 7.3,
+    "links": [
+     {
+      "veiculo": "The Telegraph",
+      "titulo": "Liverpool stage stunning comeback after red card triggers Villa implosion",
+      "link": "https://www.telegraph.co.uk/football/2026/12/30/aston-villa-vs-liverpool-live-score-latest-premier-league/"
+     }
+    ]
+   },
+   {
+    "titulo": "Commercialisées depuis janvier, des boîtes de thon rappelées dans toute la France après la détection de «polluants éternels»",
+    "resumo": "Cinq références de la marque La Compagnie Bretonne font l’objet d’un rappel, alors que des détections ont établi une teneur excessive en PFOS, un «polluant éternel» aux effets potentiellement néfastes pour la santé.",
+    "regiao": "Europa central (grandes)",
+    "regioes": [
+     "Europa central (grandes)"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 1,
+    "veiculos": [
+     "Le Figaro"
+    ],
+    "locais": 1,
+    "nota": 7.29,
+    "links": [
+     {
+      "veiculo": "Le Figaro",
+      "titulo": "Commercialisées depuis janvier, des boîtes de thon rappelées dans toute la France après la détection de «polluants éternels»",
+      "link": "https://www.lefigaro.fr/conso/commercialisees-depuis-janvier-des-boites-de-thon-rappelees-dans-toute-la-france-apres-la-detection-de-polluants-eternels-20261230"
+     }
+    ]
+   },
+   {
+    "titulo": "Macron prepara seu último discurso de Ano-Novo como presidente da França",
+    "resumo": "“É mais o fim de um capítulo do que de uma história”. Emmanuel Macron deve aproveitar seu último discurso de Ano-Novo, nesta quinta-feira (31), para abordar os grandes desafios dos próximos anos, sem esclarecer qual papel pretende desempenhar no futuro político da França.",
+    "regiao": "Europa central (grandes)",
+    "regioes": [
+     "Europa central (grandes)"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 1,
+    "veiculos": [
+     "RFI"
+    ],
+    "locais": 1,
+    "nota": 7.28,
+    "links": [
+     {
+      "veiculo": "RFI Brasil",
+      "titulo": "Macron prepara seu último discurso de Ano-Novo como presidente da França",
+      "link": "https://www.rfi.fr/br/fran%C3%A7a/20261230-macron-prepara-seu-%C3%BAltimo-discurso-de-ano-novo-como-presidente-da-fran%C3%A7a"
+     }
+    ]
+   }
+  ],
+  "Índia e Sul da Ásia": [
+   {
+    "titulo": "UK couple sentenced after keeping 84 dogs in squalid conditions",
+    "resumo": "David and Delphine Parkes were given suspended prison terms after inspectors found dozens of Springer Spaniels and Patterdale Terriers living among dirt and faeces.",
+    "regiao": "Índia e Sul da Ásia",
+    "regioes": [
+     "Índia e Sul da Ásia",
+     "China e Leste da Ásia"
+    ],
+    "tipo": "crise",
+    "ruido": false,
+    "n_veiculos": 3,
+    "veiculos": [
+     "Dawn (Paquistão)",
+     "Euronews",
+     "South China Morning Post"
+    ],
+    "locais": 3,
+    "nota": 15.73,
+    "links": [
+     {
+      "veiculo": "Euronews",
+      "titulo": "UK couple sentenced after keeping 84 dogs in squalid conditions",
+      "link": "https://www.euronews.com/2026/12/30/uk-couple-sentenced-after-keeping-84-dogs-in-squalid-conditions"
+     },
+     {
+      "veiculo": "Dawn (Paquistão)",
+      "titulo": "UK family sentenced over 84 dogs kept in 'filth and squalor'",
+      "link": "https://www.dawn.com/news/2054822/uk-family-sentenced-over-84-dogs-kept-in-filth-and-squalor"
+     },
+     {
+      "veiculo": "South China Morning Post",
+      "titulo": "UK family sentenced over 84 dogs kept in ‘filth and squalor’",
+      "link": "https://www.scmp.com/news/world/europe/article/3379864/uk-family-sentenced-over-84-dogs-kept-filth-and-squalor"
+     }
+    ]
+   },
+   {
+    "titulo": "Bangladesh Kept Sheikh Hasina Out. Can It Keep Her Supporters Out of Politics?",
+    "resumo": "Hasina’s attempt at returning home may have made the Awami League’s return to legitimate political activity more difficult.",
+    "regiao": "Índia e Sul da Ásia",
+    "regioes": [
+     "Índia e Sul da Ásia"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 2,
+    "veiculos": [
+     "Dawn (Paquistão)",
+     "The Diplomat"
+    ],
+    "locais": 2,
+    "nota": 11.02,
+    "links": [
+     {
+      "veiculo": "The Diplomat",
+      "titulo": "Bangladesh Kept Sheikh Hasina Out. Can It Keep Her Supporters Out of Politics?",
+      "link": "https://thediplomat.com/2026/12/bangladesh-kept-sheikh-hasina-out-can-it-keep-her-supporters-out-of-politics/"
+     },
+     {
+      "veiculo": "Dawn (Paquistão)",
+      "titulo": "Bangladesh launches security crackdown after Sheikh Hasina's failed return from India",
+      "link": "https://www.dawn.com/news/2054761/bangladesh-launches-security-crackdown-after-sheikh-hasinas-failed-return-from-india"
+     }
+    ]
+   },
+   {
+    "titulo": "What next for India’s ‘cockroach’ youth movement",
+    "resumo": "Many wonder whether Gen Z students can capitalise on their summer success and transform into a force for change",
+    "regiao": "Índia e Sul da Ásia",
+    "regioes": [
+     "Índia e Sul da Ásia"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 1,
+    "veiculos": [
+     "Financial Times"
+    ],
+    "locais": 1,
+    "nota": 7.47,
+    "links": [
+     {
+      "veiculo": "Financial Times",
+      "titulo": "What next for India’s ‘cockroach’ youth movement",
+      "link": "https://www.ft.com/content/b5c1d1d2-7450-458d-aa72-41bcde38517c?syn-25a6b1a6=1"
+     }
+    ]
+   },
+   {
+    "titulo": "Uttarakhand Governor’s intervention clears long-pending dues of Corbett safari operators",
+    "resumo": "The issue came to the fore when the association refused to provide four vehicles for the Governor’s December 27-28 visit, citing outstanding payments",
+    "regiao": "Índia e Sul da Ásia",
+    "regioes": [
+     "Índia e Sul da Ásia"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 1,
+    "veiculos": [
+     "The Hindu"
+    ],
+    "locais": 1,
+    "nota": 7.42,
+    "links": [
+     {
+      "veiculo": "The Hindu",
+      "titulo": "Uttarakhand Governor’s intervention clears long-pending dues of Corbett safari operators",
+      "link": "https://www.thehindu.com/news/national/uttarakhand/uttarakhand-governors-intervention-clears-long-pending-dues-of-corbett-safari-operators/article71873884.ece"
+     }
+    ]
+   },
+   {
+    "titulo": "Telangana HC to pronounce orders in Shailima’s plea for protection from arrest in human oocyte racket cases",
+    "resumo": "The petitioner held a meagre 2.41% of shares in the M/s Sadguru Healthcare Services Private Limited accused of being behind the human egg donation racket",
+    "regiao": "Índia e Sul da Ásia",
+    "regioes": [
+     "Índia e Sul da Ásia"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 1,
+    "veiculos": [
+     "The Hindu"
+    ],
+    "locais": 1,
+    "nota": 7.31,
+    "links": [
+     {
+      "veiculo": "The Hindu",
+      "titulo": "Telangana HC to pronounce orders in Shailima’s plea for protection from arrest in human oocyte racket cases",
+      "link": "https://www.thehindu.com/news/national/telangana/telangana-hc-to-pronounce-orders-in-shailimas-plea-for-protection-from-arrest-in-human-oocyte-racket-cases/article71873604.ece"
+     }
+    ]
+   },
+   {
+    "titulo": "Services chiefs stress modernising defence forces, 'institutionalising' lessons from Marka-i-Haq: ISPR",
+    "resumo": "The Services Chiefs’ Conference at General Headquarters (GHQ) on Wednesday stressed the importance of the multi-domain transformation of the defence forces and of “institutionalising” lessons learned during the brief military conflict with India last year, the military’s media wing said. According to the Inter-Services Public Relations (ISPR), the meeting was chaired by Chief of Defence Forces and",
+    "regiao": "Índia e Sul da Ásia",
+    "regioes": [
+     "Índia e Sul da Ásia"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 1,
+    "veiculos": [
+     "Dawn (Paquistão)"
+    ],
+    "locais": 1,
+    "nota": 7.31,
+    "links": [
+     {
+      "veiculo": "Dawn (Paquistão)",
+      "titulo": "Services chiefs stress modernising defence forces, 'institutionalising' lessons from Marka-i-Haq: ISPR",
+      "link": "https://www.dawn.com/news/2054794/services-chiefs-stress-modernising-defence-forces-institutionalising-lessons-from-marka-i-haq-ispr"
+     }
+    ]
+   },
+   {
+    "titulo": "Congress coordination panel: Managing power equations, preparing for 2028 polls",
+    "resumo": "Congress forms a five-member Karnataka coordination panel to institutionalise decision-making, bridge party-government gaps, and sharpen 2028 electoral preparation",
+    "regiao": "Índia e Sul da Ásia",
+    "regioes": [
+     "Índia e Sul da Ásia"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 1,
+    "veiculos": [
+     "The Hindu"
+    ],
+    "locais": 1,
+    "nota": 7.21,
+    "links": [
+     {
+      "veiculo": "The Hindu",
+      "titulo": "Congress coordination panel: Managing power equations, preparing for 2028 polls",
+      "link": "https://www.thehindu.com/news/national/karnataka/congress-coordination-panel-managing-power-equations-preparing-for-2028-polls/article71872474.ece"
+     }
+    ]
+   },
+   {
+    "titulo": "Modi writes to Jayakumar’s wife offering condolence",
+    "resumo": "In his letter, Mr. Modi said Jayakumar had a distinguished career in public service and made valuable contributions to the administration of Keralam",
+    "regiao": "Índia e Sul da Ásia",
+    "regioes": [
+     "Índia e Sul da Ásia"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 1,
+    "veiculos": [
+     "The Hindu"
+    ],
+    "locais": 1,
+    "nota": 7.1,
+    "links": [
+     {
+      "veiculo": "The Hindu",
+      "titulo": "Modi writes to Jayakumar’s wife offering condolence",
+      "link": "https://www.thehindu.com/news/national/kerala/modi-writes-to-jayakumars-wife-offering-condolence/article71873475.ece"
+     }
+    ]
+   },
+   {
+    "titulo": "Info ministry recaps 2026 CT efforts, vows Pakistan will keep hitting ‘proxies of Indian terrorism’",
+    "resumo": "The Ministry of Information and Broadcasting (MoIB) on Wednesday recounted Pakistan’s counter-terrorism efforts in 2026, vowing to keep hitting “proxies of Indian terrorism” until their elimination. “While we usher into 2027, the Government of Pakistan and its security forces backed by the brave people of Pakistan resolve to keep hitting these proxies of Indian terrorism hard till such time we eli",
+    "regiao": "Índia e Sul da Ásia",
+    "regioes": [
+     "Índia e Sul da Ásia"
+    ],
+    "tipo": "crise",
+    "ruido": false,
+    "n_veiculos": 1,
+    "veiculos": [
+     "Dawn (Paquistão)"
+    ],
+    "locais": 1,
+    "nota": 7.1,
+    "links": [
+     {
+      "veiculo": "Dawn (Paquistão)",
+      "titulo": "Info ministry recaps 2026 CT efforts, vows Pakistan will keep hitting ‘proxies of Indian terrorism’",
+      "link": "https://www.dawn.com/news/2054801/info-ministry-recaps-2026-ct-efforts-vows-pakistan-will-keep-hitting-proxies-of-indian-terrorism"
+     }
+    ]
+   },
+   {
+    "titulo": "India's astrologers losing customers to AI apps",
+    "resumo": "ChatGPT and AI-powered astrology apps are challenging India's traditional astrologers. But can technology replace the human trust at the heart of a centuries-old practice?",
+    "regiao": "Índia e Sul da Ásia",
+    "regioes": [
+     "Índia e Sul da Ásia"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 1,
+    "veiculos": [
+     "Deutsche Welle"
+    ],
+    "locais": 1,
+    "nota": 6.99,
+    "links": [
+     {
+      "veiculo": "Deutsche Welle",
+      "titulo": "India's astrologers losing customers to AI apps",
+      "link": "https://www.dw.com/en/india-s-astrologers-losing-customers-to-ai-apps/a-80321191?maca=en-rss-en-world-4025-rdf"
+     }
+    ]
+   }
+  ],
+  "China e Leste da Ásia": [
+   {
+    "titulo": "‘Dune: Part Three’ set to hit Chinese theaters despite backlash over Dalai Lama comment",
+    "resumo": "The release of “Dune: Part Three” appears to be going ahead in China after preview screenings were canceled following comments by the film’s costume designer about the Dalai Lama.",
+    "regiao": "China e Leste da Ásia",
+    "regioes": [
+     "China e Leste da Ásia"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 4,
+    "veiculos": [
+     "BBC",
+     "NBC News",
+     "Observador (Portugal)",
+     "The Guardian"
+    ],
+    "locais": 2,
+    "nota": 17.24,
+    "links": [
+     {
+      "veiculo": "NBC News",
+      "titulo": "‘Dune: Part Three’ set to hit Chinese theaters despite backlash over Dalai Lama comment",
+      "link": "https://www.nbcnews.com/world/asia/dune-part-three-set-release-china-previews-canceled-dalai-lama-rcna617008"
+     },
+     {
+      "veiculo": "The Guardian",
+      "titulo": "Dune: Part Three gets China release despite row over Dalai Lama remarks",
+      "link": "https://www.theguardian.com/world/2026/dec/30/dune-part-three-shows-china-despite-row-dalai-lama-remarks"
+     },
+     {
+      "veiculo": "BBC World",
+      "titulo": "New Dune film to be released in China despite cancellation of premiere",
+      "link": "https://www.bbc.co.uk/news/articles/cvzeede52dldo?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "veiculo": "Observador (Portugal)",
+      "titulo": "\"Duna 3\" chega à China após polémica com Dalai Lama",
+      "link": "https://observador.pt/2026/12/30/china-autoriza-estreia-de-duna-3-apos-polemica-envolvendo-dalai-lama/"
+     }
+    ]
+   },
+   {
+    "titulo": "Philomena Lee, whose search for son inspired Oscar-nominated film, dies",
+    "resumo": "Tributes have been paid to Irish Mother and Baby Homes survivor and campaigner Philomena Lee, who has died at age 93.",
+    "regiao": "China e Leste da Ásia",
+    "regioes": [
+     "China e Leste da Ásia"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 4,
+    "veiculos": [
+     "BBC",
+     "Sky News",
+     "South China Morning Post",
+     "The Guardian"
+    ],
+    "locais": 2,
+    "nota": 17.2,
+    "links": [
+     {
+      "veiculo": "Sky News",
+      "titulo": "Philomena Lee, whose search for son inspired Oscar-nominated film, dies",
+      "link": "https://news.sky.com/story/philomena-lee-whose-search-for-son-inspired-oscar-nominated-film-dies-aged-93-13628620"
+     },
+     {
+      "veiculo": "BBC World",
+      "titulo": "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
+      "link": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "veiculo": "South China Morning Post",
+      "titulo": "Philomena Lee, Irish mother whose search for son inspired Oscar-nominated film, dies at 93",
+      "link": "https://www.scmp.com/news/world/europe/article/3379861/philomena-lee-irish-mother-whose-search-son-inspired-oscar-nominated-film-dies-93"
+     },
+     {
+      "veiculo": "The Guardian",
+      "titulo": "Philomena Lee, whose search for her son inspired Oscar-nominated film, dies aged 93",
+      "link": "https://www.theguardian.com/society/2026/dec/30/philomena-lee-whose-search-for-her-son-inspired-oscar-nominated-film-dies-aged-93"
+     }
+    ]
+   },
+   {
+    "titulo": "11-year-old boy becomes Buddhist leader in Mongolia - as China issues warning",
+    "resumo": "An 11-year-old boy has become the highest-ranking Buddhist leader in Mongolia.",
+    "regiao": "China e Leste da Ásia",
+    "regioes": [
+     "China e Leste da Ásia"
+    ],
+    "tipo": "crise",
+    "ruido": false,
+    "n_veiculos": 2,
+    "veiculos": [
+     "BBC",
+     "Sky News"
+    ],
+    "locais": 3,
+    "nota": 12.55,
+    "links": [
+     {
+      "veiculo": "Sky News",
+      "titulo": "11-year-old boy becomes Buddhist leader in Mongolia - as China issues warning",
+      "link": "https://news.sky.com/story/boy-11-becomes-mongolias-top-buddhist-leader-13628579"
+     },
+     {
+      "veiculo": "BBC News Brasil",
+      "titulo": "Por que menino de 11 anos escolhido como líder budista na Mongólia provoca a ira da China",
+      "link": "https://www.bbc.com/portuguese/articles/ck200lveqq22o?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "veiculo": "BBC Mundo",
+      "titulo": "El niño de 11 años elegido como líder budista de Mongolia que provoca la ira de China",
+      "link": "https://www.bbc.com/mundo/articles/ckzddnqy22yeo?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "titulo": "Wallace & Gromit creator Nick Park knighted in King Charles’ New Year honours",
+    "resumo": "Nick Park, the Oscar-winning creator of beloved animated characters including Wallace & Gromit, received a knighthood from King Charles in the traditional New Year honours list announced on Wednesday. The list also rewards top figures from the worlds of sports and music, along with the rabbi at Heaton Park synagogue in northern England who held the doors shut during a 2025 terror attack in which t",
+    "regiao": "China e Leste da Ásia",
+    "regioes": [
+     "China e Leste da Ásia"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 2,
+    "veiculos": [
+     "South China Morning Post",
+     "The Guardian"
+    ],
+    "locais": 2,
+    "nota": 11.42,
+    "links": [
+     {
+      "veiculo": "South China Morning Post",
+      "titulo": "Wallace & Gromit creator Nick Park knighted in King Charles’ New Year honours",
+      "link": "https://www.scmp.com/news/world/europe/article/3379870/wallace-gromit-creator-nick-park-knighted-king-charles-new-year-honours"
+     },
+     {
+      "veiculo": "The Guardian",
+      "titulo": "Nick Park, Sarah Storey and Lando Norris recognised in new year honours",
+      "link": "https://www.theguardian.com/uk-news/2026/dec/30/new-year-honours-nick-park-sarah-storey-lando-norris"
+     }
+    ]
+   },
+   {
+    "titulo": "Judge refuses prosecutors’ request to sequester jury in Lindsay Clancy retrial",
+    "resumo": "Massachusetts mom, accused of killing her three children, to be retried in March after mistrial earlier this year A judge on Wednesday refused a prosecution request to sequester the jury in the retrial next year of Lindsay Clancy, the Massachusetts mother accused of killing her three children in 2023, and ruled she will not have to undergo another psychiatric examination. Prosecutors had asked a c",
+    "regiao": "China e Leste da Ásia",
+    "regioes": [
+     "China e Leste da Ásia",
+     "Estados Unidos"
+    ],
+    "tipo": "crise",
+    "ruido": false,
+    "n_veiculos": 2,
+    "veiculos": [
+     "South China Morning Post",
+     "The Guardian"
+    ],
+    "locais": 2,
+    "nota": 11.21,
+    "links": [
+     {
+      "veiculo": "The Guardian EUA",
+      "titulo": "Judge refuses prosecutors’ request to sequester jury in Lindsay Clancy retrial",
+      "link": "https://www.theguardian.com/us-news/2026/dec/30/lindsay-clancy-retrial-jury-sequestration-court"
+     },
+     {
+      "veiculo": "South China Morning Post",
+      "titulo": "Judge rejects jury sequestration, pink clothing ban for Lindsay Clancy’s US murder retrial",
+      "link": "https://www.scmp.com/news/world/united-states-canada/article/3379863/judge-rejects-jury-sequestration-pink-clothing-ban-lindsay-clancys-us-murder-retrial"
+     }
+    ]
+   },
+   {
+    "titulo": "Chinese Intelligence Used WilmerHale Lawyer to Target U.S. Diplomats With Sex",
+    "resumo": "The woman’s access to the U.S. Embassy in Beijing let her cultivate American contacts and try to collect secrets until the authorities found out. Her law firm, WilmerHale, fired her in 2024.",
+    "regiao": "China e Leste da Ásia",
+    "regioes": [
+     "China e Leste da Ásia",
+     "Estados Unidos"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 2,
+    "veiculos": [
+     "Financial Times",
+     "New York Times"
+    ],
+    "locais": 1,
+    "nota": 10.23,
+    "links": [
+     {
+      "veiculo": "New York Times Capa",
+      "titulo": "Chinese Intelligence Used WilmerHale Lawyer to Target U.S. Diplomats With Sex",
+      "link": "https://www.nytimes.com/2026/12/30/us/politics/china-spying-wilmerhale-lawyer.html"
+     },
+     {
+      "veiculo": "Financial Times",
+      "titulo": "Law firm fired lawyer accused of targeting US diplomats for China",
+      "link": "https://www.ft.com/content/5b8c4e9c-73f3-4a28-a268-1627f53329ef?syn-25a6b1a6=1"
+     }
+    ]
+   },
+   {
+    "titulo": "(LEAD) Seoul says will continue efforts to establish peace, facilitate U.S.-N. Korea dialogue",
+    "resumo": "SEOUL, Dec. 30 (Yonhap) -- South Korea will continue its efforts to establish la...",
+    "regiao": "China e Leste da Ásia",
+    "regioes": [
+     "China e Leste da Ásia",
+     "Estados Unidos"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 2,
+    "veiculos": [
+     "Euronews",
+     "Yonhap (Coreia do Sul)"
+    ],
+    "locais": 2,
+    "nota": 9.33,
+    "links": [
+     {
+      "veiculo": "Yonhap (Coreia do Sul)",
+      "titulo": "(LEAD) Seoul says will continue efforts to establish peace, facilitate U.S.-N. Korea dialogue",
+      "link": "https://en.yna.co.kr/view/AEN20261230004651315"
+     },
+     {
+      "veiculo": "Yonhap (Coreia do Sul)",
+      "titulo": "Seoul says will continue efforts to establish peace, facilitate U.S.-N. Korea dialogue",
+      "link": "https://en.yna.co.kr/view/AEN20261230004600315"
+     },
+     {
+      "veiculo": "Euronews",
+      "titulo": "North Korea stole a record €6.5 billion in cryptocurrency in 2026, Seoul claims",
+      "link": "https://www.euronews.com/2026/12/30/north-korea-stole-a-record-65-billion-in-cryptocurrency-in-2026-seoul-claims"
+     }
+    ]
+   },
+   {
+    "titulo": "Pentagon says China has advanced its military capabilities as Taiwan concerns grow",
+    "resumo": "An annual Pentagon assessment says China’s military increased its pace of operations around Taiwan and enhanced its combat ability in 2025",
+    "regiao": "China e Leste da Ásia",
+    "regioes": [
+     "China e Leste da Ásia",
+     "Estados Unidos"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 2,
+    "veiculos": [
+     "ABC News",
+     "Financial Times"
+    ],
+    "locais": 1,
+    "nota": 8.99,
+    "links": [
+     {
+      "veiculo": "ABC News",
+      "titulo": "Pentagon says China has advanced its military capabilities as Taiwan concerns grow",
+      "link": "https://abcnews.com/International/wireStory/pentagon-china-advanced-military-capabilities-concerns-grow-taiwan-139255929"
+     },
+     {
+      "veiculo": "Financial Times",
+      "titulo": "China advanced options to assault Taiwan, says Pentagon",
+      "link": "https://www.ft.com/content/552872be-eb20-4701-b502-966645aa9b8d?syn-25a6b1a6=1"
+     }
+    ]
+   },
+   {
+    "titulo": "Global insights shape future-ready construction industry leaders as participating professionals learn how AI can be leveraged for more humane builds",
+    "resumo": "[The content of this article has been produced by our advertising partner.] FCE was designed to address Hong Kong’s need for senior executives and emerging industry leaders to enhance their skill sets through cross-regional and international exposure to companies that have embraced AI integration, strategic thinking, and innovation. Professionals from different aspects of the construction industry",
+    "regiao": "China e Leste da Ásia",
+    "regioes": [
+     "China e Leste da Ásia"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 1,
+    "veiculos": [
+     "South China Morning Post"
+    ],
+    "locais": 1,
+    "nota": 7.5,
+    "links": [
+     {
+      "veiculo": "South China Morning Post",
+      "titulo": "Global insights shape future-ready construction industry leaders as participating professionals learn how AI can be leveraged for more humane builds",
+      "link": "https://www.scmp.com/presented/news/hong-kong/topics/fce-2026-graduation-ceremony/article/3378560/global-insights-shape-future-ready-construction-industry-leaders-participating-professionals-learn"
+     }
+    ]
+   },
+   {
+    "titulo": "Upgraded self-propelled howitzer passes 'fit for combat' testing: arms agency",
+    "resumo": "SEOUL, Dec. 31 (Yonhap) -- An upgraded version of South Korea's K9 self-propelle...",
+    "regiao": "China e Leste da Ásia",
+    "regioes": [
+     "China e Leste da Ásia"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 1,
+    "veiculos": [
+     "Yonhap (Coreia do Sul)"
+    ],
+    "locais": 1,
+    "nota": 7.49,
+    "links": [
+     {
+      "veiculo": "Yonhap (Coreia do Sul)",
+      "titulo": "Upgraded self-propelled howitzer passes 'fit for combat' testing: arms agency",
+      "link": "https://en.yna.co.kr/view/AEN20261231002000315"
+     }
+    ]
+   }
+  ],
+  "Sudeste Asiático e Oceania": [
+   {
+    "titulo": "Homes evacuated on Hawaii as fast-moving fire threatens neighbourhoods",
+    "resumo": "Evacuation orders were given on Hawaii after a fast-moving brush fire burned more than 1,000 acres.",
+    "regiao": "Sudeste Asiático e Oceania",
+    "regioes": [
+     "Sudeste Asiático e Oceania",
+     "Estados Unidos"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 3,
+    "veiculos": [
+     "RNZ Pacific",
+     "Sky News",
+     "The Guardian"
+    ],
+    "locais": 3,
+    "nota": 16.09,
+    "links": [
+     {
+      "veiculo": "Sky News",
+      "titulo": "Homes evacuated on Hawaii as fast-moving fire threatens neighbourhoods",
+      "link": "https://news.sky.com/story/homes-evacuated-on-hawaiis-big-island-as-fast-moving-brush-fire-threatens-neighbourhoods-13628563"
+     },
+     {
+      "veiculo": "RNZ Pacific",
+      "titulo": "Evacuation orders lifted in Hawai'i after brush fire",
+      "link": "https://www.rnz.co.nz/news/pacific/3387094/evacuation-orders-lifted-in-hawai-i-after-brush-fire"
+     },
+     {
+      "veiculo": "RNZ Pacific",
+      "titulo": "Hundreds of homes evacuated as Hawaii battles large brush fire",
+      "link": "https://www.rnz.co.nz/news/pacific/3383287/hundreds-of-homes-evacuated-as-hawaii-battles-large-brush-fire"
+     },
+     {
+      "veiculo": "The Guardian EUA",
+      "titulo": "Fast-moving Hawaii brush fire forces hundreds of evacuations on Big Island – video",
+      "link": "https://www.theguardian.com/us-news/video/2026/dec/30/fast-moving-hawaii-brush-fire-forces-hundreds-of-evacuations-on-big-island-video"
+     }
+    ]
+   },
+   {
+    "titulo": "Award-Winning Australian Writer Denies Using A.I.",
+    "resumo": "Kailum Graves, who has won several literary awards this year, is under scrutiny for possible A.I. use in his writing. “I wrote my stories myself,” he said.",
+    "regiao": "Sudeste Asiático e Oceania",
+    "regioes": [
+     "Sudeste Asiático e Oceania"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 3,
+    "veiculos": [
+     "BBC",
+     "New York Times",
+     "The Guardian"
+    ],
+    "locais": 1,
+    "nota": 11.93,
+    "links": [
+     {
+      "veiculo": "New York Times",
+      "titulo": "Award-Winning Australian Writer Denies Using A.I.",
+      "link": "https://www.nytimes.com/2026/12/30/world/australia/kailum-graves-writer-ai.html"
+     },
+     {
+      "veiculo": "BBC World",
+      "titulo": "AI allegations against award-winning Australian writer prompt magazine to remove stories",
+      "link": "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "veiculo": "The Guardian",
+      "titulo": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
+      "link": "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai"
+     }
+    ]
+   },
+   {
+    "titulo": "Pacific excellence and service recognised in NY honours",
+    "resumo": "Pasifika musicians, entrepreneurs and rugby players are among the recipients of New Zealand's 2027 New Year Honours.",
+    "regiao": "Sudeste Asiático e Oceania",
+    "regioes": [
+     "Sudeste Asiático e Oceania"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 1,
+    "veiculos": [
+     "RNZ Pacific"
+    ],
+    "locais": 1,
+    "nota": 7.49,
+    "links": [
+     {
+      "veiculo": "RNZ Pacific",
+      "titulo": "Pacific excellence and service recognised in NY honours",
+      "link": "https://www.rnz.co.nz/news/pacific/3389123/pacific-excellence-and-service-recognised-in-ny-honours"
+     },
+     {
+      "veiculo": "RNZ Pacific",
+      "titulo": "GirlBoss NZ founder recognised in New Year Honours",
+      "link": "https://www.rnz.co.nz/news/pacific/3387014/girlboss-nz-founder-recognised-in-new-year-honours"
+     }
+    ]
+   },
+   {
+    "titulo": "Turbulent '26 - Pacific Sport year in review",
+    "resumo": "The past 12 months has been a mixture of highs and lows for Pasifika sports teams across the region.",
+    "regiao": "Sudeste Asiático e Oceania",
+    "regioes": [
+     "Sudeste Asiático e Oceania"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 1,
+    "veiculos": [
+     "RNZ Pacific"
+    ],
+    "locais": 1,
+    "nota": 7.36,
+    "links": [
+     {
+      "veiculo": "RNZ Pacific",
+      "titulo": "Turbulent '26 - Pacific Sport year in review",
+      "link": "https://www.rnz.co.nz/news/pacific/3388871/turbulent-26-pacific-sport-year-in-review"
+     },
+     {
+      "veiculo": "RNZ Pacific",
+      "titulo": "2026 in review: the year that was in Pacific news",
+      "link": "https://www.rnz.co.nz/news/pacific/3383515/2026-in-review-the-year-that-was-in-pacific-news"
+     }
+    ]
+   },
+   {
+    "titulo": "Top nickel producer Indonesia facing ‘difficult’ choice over output curbs",
+    "resumo": "Quota cuts to try to shore up prices risk hitting investors that have spent billions on processing facilities",
+    "regiao": "Sudeste Asiático e Oceania",
+    "regioes": [
+     "Sudeste Asiático e Oceania"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 1,
+    "veiculos": [
+     "Financial Times"
+    ],
+    "locais": 1,
+    "nota": 7.36,
+    "links": [
+     {
+      "veiculo": "Financial Times",
+      "titulo": "Top nickel producer Indonesia facing ‘difficult’ choice over output curbs",
+      "link": "https://www.ft.com/content/74505bc9-c973-489b-803c-5b6fa9fcb57a?syn-25a6b1a6=1"
+     }
+    ]
+   },
+   {
+    "titulo": "Police use of firearms under spotlight after fatal incident at American Samoa prison",
+    "resumo": "The use of firearms by American Samoan police is being investigated following a fatal Christmas Day incident at Tafuna prison.",
+    "regiao": "Sudeste Asiático e Oceania",
+    "regioes": [
+     "Sudeste Asiático e Oceania"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 1,
+    "veiculos": [
+     "RNZ Pacific"
+    ],
+    "locais": 1,
+    "nota": 7.23,
+    "links": [
+     {
+      "veiculo": "RNZ Pacific",
+      "titulo": "Police use of firearms under spotlight after fatal incident at American Samoa prison",
+      "link": "https://www.rnz.co.nz/news/pacific/3388707/police-use-of-firearms-under-spotlight-after-fatal-incident-at-american-samoa-prison"
+     },
+     {
+      "veiculo": "RNZ Pacific",
+      "titulo": "Inmate shot dead after reported American Samoa prison incident",
+      "link": "https://www.rnz.co.nz/news/pacific/3383331/inmate-shot-dead-after-reported-american-samoa-prison-incident"
+     }
+    ]
+   },
+   {
+    "titulo": "Kiwi-Samoan tenor Pene Pati adds ONZM to honours cabinet",
+    "resumo": "Kiwi-Samoan opera tenor Pene Pati momentarily thought of not accepting his appointment as Officer of the NZ Order of Merit.",
+    "regiao": "Sudeste Asiático e Oceania",
+    "regioes": [
+     "Sudeste Asiático e Oceania"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 1,
+    "veiculos": [
+     "RNZ Pacific"
+    ],
+    "locais": 1,
+    "nota": 7.12,
+    "links": [
+     {
+      "veiculo": "RNZ Pacific",
+      "titulo": "Kiwi-Samoan tenor Pene Pati adds ONZM to honours cabinet",
+      "link": "https://www.rnz.co.nz/life/people/celebrity/pene-pati-adds-onzm-to-honours-cabinet-it-s-constantly-a-surprise"
+     }
+    ]
+   },
+   {
+    "titulo": "NZ military officer recognised for work in PNG credits regional teamwork",
+    "resumo": "A senior New Zealand military officer who has been recognised in the New Year Honours for his work in the Pacific has credited teamwork for his recognition.",
+    "regiao": "Sudeste Asiático e Oceania",
+    "regioes": [
+     "Sudeste Asiático e Oceania"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 1,
+    "veiculos": [
+     "RNZ Pacific"
+    ],
+    "locais": 1,
+    "nota": 6.93,
+    "links": [
+     {
+      "veiculo": "RNZ Pacific",
+      "titulo": "NZ military officer recognised for work in PNG credits regional teamwork",
+      "link": "https://www.rnz.co.nz/news/pacific/3387024/nz-military-officer-recognised-for-work-in-png-credits-regional-teamwork"
+     }
+    ]
+   },
+   {
+    "titulo": "Weapons of Majority Rule: Hate Speech as Governance in Southeast Asia",
+    "resumo": "Political, religious, and other influential actors increasingly leverage hostile narratives to define national identity along majoritarian lines.",
+    "regiao": "Sudeste Asiático e Oceania",
+    "regioes": [
+     "Sudeste Asiático e Oceania"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 1,
+    "veiculos": [
+     "The Diplomat"
+    ],
+    "locais": 1,
+    "nota": 6.89,
+    "links": [
+     {
+      "veiculo": "The Diplomat",
+      "titulo": "Weapons of Majority Rule: Hate Speech as Governance in Southeast Asia",
+      "link": "https://thediplomat.com/2026/12/weapons-of-majority-rule-hate-speech-as-governance-in-southeast-asia/"
+     }
+    ]
+   },
+   {
+    "titulo": "New Year Honour recognises a lifetime of social work for Pacific people",
+    "resumo": "Yvonne Crichton-Hill says 'significant progress' has been made in recognising the need for 'culturally responsive social services' in New Zealand.",
+    "regiao": "Sudeste Asiático e Oceania",
+    "regioes": [
+     "Sudeste Asiático e Oceania"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 1,
+    "veiculos": [
+     "RNZ Pacific"
+    ],
+    "locais": 1,
+    "nota": 6.63,
+    "links": [
+     {
+      "veiculo": "RNZ Pacific",
+      "titulo": "New Year Honour recognises a lifetime of social work for Pacific people",
+      "link": "https://www.rnz.co.nz/news/pacific/3387012/new-year-honour-recognises-a-lifetime-of-social-work-for-pacific-people"
+     }
+    ]
+   }
+  ],
+  "Oriente Médio": [
+   {
+    "titulo": "FlyDubai Pilot Faces Trial on Terrorism Charges for Attack in Flight to Tel Aviv",
+    "resumo": "The co-pilot who attacked the captain in the cockpit was inspired by Al Qaeda to try to hijack the plane, the Emirati authorities say.",
+    "regiao": "Oriente Médio",
+    "regioes": [
+     "Oriente Médio"
+    ],
+    "tipo": "crise",
+    "ruido": false,
+    "n_veiculos": 4,
+    "veiculos": [
+     "Dawn (Paquistão)",
+     "Financial Times",
+     "MyJoyOnline (Gana)",
+     "New York Times"
+    ],
+    "locais": 3,
+    "nota": 18.99,
+    "links": [
+     {
+      "veiculo": "New York Times",
+      "titulo": "FlyDubai Pilot Faces Trial on Terrorism Charges for Attack in Flight to Tel Aviv",
+      "link": "https://www.nytimes.com/2026/12/30/world/middleeast/flydubai-pilot-israel-terrorism-charges.html"
+     },
+     {
+      "veiculo": "Dawn (Paquistão)",
+      "titulo": "UAE orders trial of flydubai co-pilot over suicide crash plan in Israel",
+      "link": "https://www.dawn.com/news/2054783/uae-orders-trial-of-flydubai-co-pilot-over-suicide-crash-plan-in-israel"
+     },
+     {
+      "veiculo": "Financial Times",
+      "titulo": "UAE to try Flydubai co-pilot for terrorism",
+      "link": "https://www.ft.com/content/47c1b68c-7286-4cff-a08e-fda5ed9de386?syn-25a6b1a6=1"
+     },
+     {
+      "veiculo": "MyJoyOnline (Gana)",
+      "titulo": "Flydubai co-pilot to stand trial in UAE on hijacking and terrorism charges",
+      "link": "https://www.myjoyonline.com/flydubai-co-pilot-to-stand-trial-in-uae-on-hijacking-and-terrorism-charges/"
+     }
+    ]
+   },
+   {
+    "titulo": "Israeli intelligence links Iran to alleged Cuban drone threat to US",
+    "resumo": "Meanwhile, a Reuters investigation has revealed that Donald Trump was briefed by Israeli intelligence in 2025 about an alleged Iranian drone supply to Cuba, which could potentially threaten US targets. The report raises questions about how the alleged threat factored into the US decision to strike Cuba. FRANCE 24’s Leela Jacinto explains what this reveals about Trump’s foreign policy priorities.",
+    "regiao": "Oriente Médio",
+    "regioes": [
+     "Oriente Médio",
+     "México, América Central e Caribe",
+     "Estados Unidos"
+    ],
+    "tipo": "crise",
+    "ruido": false,
+    "n_veiculos": 2,
+    "veiculos": [
+     "France 24",
+     "South China Morning Post"
+    ],
+    "locais": 2,
+    "nota": 11.01,
+    "links": [
+     {
+      "veiculo": "France 24",
+      "titulo": "Israeli intelligence links Iran to alleged Cuban drone threat to US",
+      "link": "https://www.france24.com/en/israeli-intelligence-links-iran-to-alleged-cuban-drone-threat-to-us"
+     },
+     {
+      "veiculo": "South China Morning Post",
+      "titulo": "Trump saw Israeli intelligence suggesting Cuba threat, sources say",
+      "link": "https://www.scmp.com/news/world/united-states-canada/article/3379866/trump-saw-israeli-intelligence-suggesting-cuba-threat-sources-say"
+     }
+    ]
+   },
+   {
+    "titulo": "Netanyahu refuses to leave residence designated for Prime Minister Eisenkot",
+    "resumo": "The former Israeli prime minister is seeking to delay his departure, citing security upgrades at his private home",
+    "regiao": "Oriente Médio",
+    "regioes": [
+     "Oriente Médio"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 2,
+    "veiculos": [
+     "El País",
+     "South China Morning Post"
+    ],
+    "locais": 2,
+    "nota": 10.96,
+    "links": [
+     {
+      "veiculo": "El País em inglês",
+      "titulo": "Netanyahu refuses to leave residence designated for Prime Minister Eisenkot",
+      "link": "https://english.elpais.com/international/2026-12-30/netanyahu-refuses-to-leave-residence-designated-for-prime-minister-eisenkot.html"
+     },
+     {
+      "veiculo": "South China Morning Post",
+      "titulo": "Israel’s Eisenkot staying in hotel as Netanyahu refuses to leave PM’s residence",
+      "link": "https://www.scmp.com/news/world/middle-east/article/3379854/israels-eisenkot-staying-hotel-netanyahu-refuses-leave-pms-residence"
+     }
+    ]
+   },
+   {
+    "titulo": "Turkiye removes Russian air defence systems from country",
+    "resumo": "Turkiye confirmed on Wednesday that it had removed the Russian-made S-400 missile defence system from the country, in a major step towards resolving a longstanding dispute with Washington over its purchase of the weapons. It also removes a significant obstacle to Turkiye accessing the US F-35 fighter jet programme. Ankara has long sought to offload the Russian-made missile defence system whose 201",
+    "regiao": "Oriente Médio",
+    "regioes": [
+     "Oriente Médio",
+     "Rússia e Ásia Central",
+     "Estados Unidos"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 2,
+    "veiculos": [
+     "Dawn (Paquistão)",
+     "South China Morning Post"
+    ],
+    "locais": 2,
+    "nota": 10.27,
+    "links": [
+     {
+      "veiculo": "Dawn (Paquistão)",
+      "titulo": "Turkiye removes Russian air defence systems from country",
+      "link": "https://www.dawn.com/news/2054766/turkiye-removes-russian-air-defence-systems-from-country"
+     },
+     {
+      "veiculo": "South China Morning Post",
+      "titulo": "Turkey’s Russian S-400 defence systems have left the country, removing hurdle for F-35s",
+      "link": "https://www.scmp.com/news/world/europe/article/3379831/turkeys-russian-s-400-defence-systems-have-left-country-removing-hurdle-f-35s"
+     }
+    ]
+   },
+   {
+    "titulo": "Trump Weighing New Round of Major Strikes Against Iran",
+    "resumo": "Administration officials met to discuss options and the Israeli military was on high alert. President Trump has yet to make a final decision and the timing and scale of any attack remain unclear.",
+    "regiao": "Oriente Médio",
+    "regioes": [
+     "Oriente Médio",
+     "Estados Unidos"
+    ],
+    "tipo": "crise",
+    "ruido": false,
+    "n_veiculos": 1,
+    "veiculos": [
+     "New York Times"
+    ],
+    "locais": 1,
+    "nota": 7.48,
+    "links": [
+     {
+      "veiculo": "New York Times Capa",
+      "titulo": "Trump Weighing New Round of Major Strikes Against Iran",
+      "link": "https://www.nytimes.com/2026/12/30/us/politics/trump-iran-strikes.html"
+     }
+    ]
+   },
+   {
+    "titulo": "US companies and 3 countries were main winners from Iran war, Chinese analysis says",
+    "resumo": "American corporations, Russia, Turkey and Oman were the main beneficiaries of the US-Israeli attacks on Iran, according to a new Chinese study. “Those who orchestrate wars do not necessarily profit from them – and firing the first shot does not guarantee the power to define the endgame,” according to Li Bingshuo, an assistant researcher at the Institute of West Asian and African Studies at the Chi",
+    "regiao": "Oriente Médio",
+    "regioes": [
+     "Oriente Médio",
+     "China e Leste da Ásia",
+     "África"
+    ],
+    "tipo": "crise",
+    "ruido": false,
+    "n_veiculos": 1,
+    "veiculos": [
+     "South China Morning Post"
+    ],
+    "locais": 1,
+    "nota": 7.16,
+    "links": [
+     {
+      "veiculo": "South China Morning Post",
+      "titulo": "US companies and 3 countries were main winners from Iran war, Chinese analysis says",
+      "link": "https://www.scmp.com/news/china/diplomacy/article/3379826/us-companies-and-3-countries-were-main-winners-iran-war-chinese-analysis-says"
+     }
+    ]
+   },
+   {
+    "titulo": "Emirati business women hit new record in 2026 ― despite gender bias",
+    "resumo": "Even with months of regional tensions and the economic fallout of the wider Iran war, women entrepreneurs across the Gulf have had a remarkable year. What is driving their success across the Middle East?",
+    "regiao": "Oriente Médio",
+    "regioes": [
+     "Oriente Médio"
+    ],
+    "tipo": "crise",
+    "ruido": false,
+    "n_veiculos": 1,
+    "veiculos": [
+     "Deutsche Welle"
+    ],
+    "locais": 1,
+    "nota": 7.13,
+    "links": [
+     {
+      "veiculo": "Deutsche Welle",
+      "titulo": "Emirati business women hit new record in 2026 ― despite gender bias",
+      "link": "https://www.dw.com/en/emirati-business-women-hit-new-record-in-2026-―-despite-gender-bias/a-80062393?maca=en-rss-en-world-4025-rdf"
+     }
+    ]
+   },
+   {
+    "titulo": "Greetings from Iraq's central marshes, where water is returning after drought",
+    "resumo": "After five years of drought, water is returning now, and families and their water buffalo have started to return as well. Migratory birds and local fish will take longer.",
+    "regiao": "Oriente Médio",
+    "regioes": [
+     "Oriente Médio"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 1,
+    "veiculos": [
+     "NPR"
+    ],
+    "locais": 1,
+    "nota": 7.09,
+    "links": [
+     {
+      "veiculo": "NPR",
+      "titulo": "Greetings from Iraq's central marshes, where water is returning after drought",
+      "link": "https://www.npr.org/2026/12/30/g-s1-160759/iraq-marshes-drought"
+     }
+    ]
+   },
+   {
+    "titulo": "Iran war live: More tankers catch fire after hitting Strait of Hormuz mines",
+    "resumo": "More tankers catch fire after hitting mines in the Strait of Hormuz as Trump prepares to meet his team on Iran combat.",
+    "regiao": "Oriente Médio",
+    "regioes": [
+     "Oriente Médio",
+     "Estados Unidos"
+    ],
+    "tipo": "crise",
+    "ruido": false,
+    "n_veiculos": 1,
+    "veiculos": [
+     "Al Jazeera"
+    ],
+    "locais": 1,
+    "nota": 6.96,
+    "links": [
+     {
+      "veiculo": "Al Jazeera",
+      "titulo": "Iran war live: More tankers catch fire after hitting Strait of Hormuz mines",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss"
+     }
+    ]
+   },
+   {
+    "titulo": "Netanyahu se recusa a deixar residência oficial de Israel, e novo premiê se abriga em hotel",
+    "resumo": "Israel fala em 'novo capítulo' nas relações com o Brasil após saída de Netanyahu Gadi Eisenkot conseguiu tirar Benjamin Netanyahu do poder em Israel. Por outro lado, quase três semanas depois de assumir o cargo de primeiro-ministro, ele ainda enfrenta um problema: fazer com que o antecessor deixe a residência oficial do governo. ✅ Siga o canal de notícias internacionais do g1 no WhatsApp Segundo a",
+    "regiao": "Oriente Médio",
+    "regioes": [
+     "Oriente Médio",
+     "Brasil"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 1,
+    "veiculos": [
+     "g1 Mundo"
+    ],
+    "locais": 1,
+    "nota": 6.89,
+    "links": [
+     {
+      "veiculo": "g1 Mundo",
+      "titulo": "Netanyahu se recusa a deixar residência oficial de Israel, e novo premiê se abriga em hotel",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/30/netanyahu-se-recusa-a-deixar-residencia-oficial-de-israel-e-novo-premie-se-abriga-em-hotel.ghtml"
+     }
+    ]
+   }
+  ],
+  "Rússia e Ásia Central": [
+   {
+    "titulo": "Turkey, Seeking U.S. Stealth Jets, Says It Rid Itself of Russian Missiles",
+    "resumo": "The Turkish government has long coveted the American-made F-35 fighter, but was forbidden to acquire it while the Russian weapons were on its soil.",
+    "regiao": "Rússia e Ásia Central",
+    "regioes": [
+     "Rússia e Ásia Central",
+     "Oriente Médio",
+     "Estados Unidos"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 2,
+    "veiculos": [
+     "Financial Times",
+     "New York Times"
+    ],
+    "locais": 1,
+    "nota": 9.69,
+    "links": [
+     {
+      "veiculo": "New York Times",
+      "titulo": "Turkey, Seeking U.S. Stealth Jets, Says It Rid Itself of Russian Missiles",
+      "link": "https://www.nytimes.com/2026/12/30/world/europe/turkey-russia-missiles-f-35.html"
+     },
+     {
+      "veiculo": "Financial Times",
+      "titulo": "Turkey removes Russian missiles in bid to secure US F-35 jets",
+      "link": "https://www.ft.com/content/dbfcb8c8-cc6e-4e2b-8559-e4dfa7d7841e?syn-25a6b1a6=1"
+     }
+    ]
+   },
+   {
+    "titulo": "Uzbekistan to Launch Agricultural Land Privatization Pilot in 2027",
+    "resumo": "Three possible scenarios and what’s at stake for farmers.",
+    "regiao": "Rússia e Ásia Central",
+    "regioes": [
+     "Rússia e Ásia Central"
+    ],
+    "tipo": "desenvolvimento",
+    "ruido": false,
+    "n_veiculos": 1,
+    "veiculos": [
+     "The Diplomat"
+    ],
+    "locais": 1,
+    "nota": 7.12,
+    "links": [
+     {
+      "veiculo": "The Diplomat",
+      "titulo": "Uzbekistan to Launch Agricultural Land Privatization Pilot in 2027",
+      "link": "https://thediplomat.com/2026/12/uzbekistan-to-launch-agricultural-land-privatization-pilot-in-2027/"
+     }
+    ]
+   },
+   {
+    "titulo": "Russian drone attack critically injures 12-day-old baby in Kherson hours before New Year's ceasefire",
+    "resumo": "The newborn suffered a blast injury and an open traumatic brain injury, according to the local governor.",
+    "regiao": "Rússia e Ásia Central",
+    "regioes": [
+     "Rússia e Ásia Central"
+    ],
+    "tipo": "crise",
+    "ruido": false,
+    "n_veiculos": 1,
+    "veiculos": [
+     "Kyiv Independent"
+    ],
+    "locais": 1,
+    "nota": 7.09,
+    "links": [
+     {
+      "veiculo": "Kyiv Independent",
+      "titulo": "Russian drone attack critically injures 12-day-old baby in Kherson hours before New Year's ceasefire",
+      "link": "https://kyivindependent.com/russian-drone-attack-critically-injures-12-day-old-baby-in-kherson-hours-before-new-years-ceasefire/"
+     }
+    ]
+   },
+   {
+    "titulo": "'All he really wants is to inflict pain' — Zelensky rebuffs Trump's claim Putin wants peace",
+    "resumo": "Kremlin foreign policy aide Yuri Ushakov said on Dec. 30 that U.S. negotiators Steve Witkoff and Jared Kushner would work toward convening another round of peace negotiations in Abu Dhabi as early as January.",
+    "regiao": "Rússia e Ásia Central",
+    "regioes": [
+     "Rússia e Ásia Central",
+     "Estados Unidos"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 1,
+    "veiculos": [
+     "Kyiv Independent"
+    ],
+    "locais": 1,
+    "nota": 6.95,
+    "links": [
+     {
+      "veiculo": "Kyiv Independent",
+      "titulo": "'All he really wants is to inflict pain' — Zelensky rebuffs Trump's claim Putin wants peace",
+      "link": "https://kyivindependent.com/all-he-really-wants-is-to-inflict-pain-zelensky-rebuffs-trumps-claim-putin-wants-peace/"
+     }
+    ]
+   },
+   {
+    "titulo": "Weaponizing winter is a crime against humanity that Russia must answer for",
+    "resumo": "\"Cold — it paralyzes you; there's simply no way to get warm, and terrifying thoughts come into your mind.\" This is the experience of Ukrainians entering their fifth winter since Russia's full-scale invasion, as described by a woman from Dnipro. She and her family",
+    "regiao": "Rússia e Ásia Central",
+    "regioes": [
+     "Rússia e Ásia Central",
+     "Europa além do centro"
+    ],
+    "tipo": "crise",
+    "ruido": false,
+    "n_veiculos": 1,
+    "veiculos": [
+     "Kyiv Independent"
+    ],
+    "locais": 1,
+    "nota": 6.71,
+    "links": [
+     {
+      "veiculo": "Kyiv Independent",
+      "titulo": "Weaponizing winter is a crime against humanity that Russia must answer for",
+      "link": "https://kyivindependent.com/weaponizing-winter-is-a-crime-against-humanity-that-russia-must-answer-for/"
+     }
+    ]
+   },
+   {
+    "titulo": "Kazakhstan’s Ruling Party Suggests Snap Presidential Election",
+    "resumo": "Nearly every presidential election in Kazakhstan since independence in 1991 has been held early, usually in the wake of constitutional referendums. That pattern is repeating.",
+    "regiao": "Rússia e Ásia Central",
+    "regioes": [
+     "Rússia e Ásia Central"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 1,
+    "veiculos": [
+     "The Diplomat"
+    ],
+    "locais": 1,
+    "nota": 6.54,
+    "links": [
+     {
+      "veiculo": "The Diplomat",
+      "titulo": "Kazakhstan’s Ruling Party Suggests Snap Presidential Election",
+      "link": "https://thediplomat.com/2026/12/kazakhstans-ruling-party-suggests-snap-presidential-election/"
+     }
+    ]
+   },
+   {
+    "titulo": "‘I didn’t want to join a war’: claims of trafficking as Russian military enlists record numbers of foreign fighters",
+    "resumo": "With more than 16,000 non-Russians recruited to fight in Ukraine this year, especially from Asia and Latin America, many recruits say they were tricked into signing up As Russia’s war against Ukraine nears the end of its fifth year, an increasing number of foreign fighters from Asia, Africa and the Americas are being enlisted to plug gaps left in its military by heavy losses on the frontline. Last",
+    "regiao": "Rússia e Ásia Central",
+    "regioes": [
+     "Rússia e Ásia Central",
+     "Europa além do centro",
+     "África"
+    ],
+    "tipo": "crise",
+    "ruido": false,
+    "n_veiculos": 1,
+    "veiculos": [
+     "The Guardian"
+    ],
+    "locais": 1,
+    "nota": 6.47,
+    "links": [
+     {
+      "veiculo": "The Guardian África",
+      "titulo": "‘I didn’t want to join a war’: claims of trafficking as Russian military enlists record numbers of foreign fighters",
+      "link": "https://www.theguardian.com/world/2026/dec/30/russia-war-ukraine-military-foreign-fighters-recuitment-trafficking"
+     }
+    ]
+   },
+   {
+    "titulo": "From Ballet To The Battlefield: How Kyrgyz Men End Up In Russia's War",
+    "resumo": "Lured by fake job ads and pressured by Russian police, Kyrgyz men are increasingly ending up on Ukraine's front lines, leaving families in Kyrgyzstan pleading for their return.",
+    "regiao": "Rússia e Ásia Central",
+    "regioes": [
+     "Rússia e Ásia Central",
+     "Europa além do centro"
+    ],
+    "tipo": "crise",
+    "ruido": false,
+    "n_veiculos": 1,
+    "veiculos": [
+     "Radio Free Europe"
+    ],
+    "locais": 1,
+    "nota": 6.37,
+    "links": [
+     {
+      "veiculo": "Radio Free Europe",
+      "titulo": "From Ballet To The Battlefield: How Kyrgyz Men End Up In Russia's War",
+      "link": "https://www.rferl.org/a/kyrgyzstan-migrants-russia-ukraine-war-military-recruitment-scam/33929200.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Downed drone “unequivocally Russian and I’ll send evidence to Kremlin,” says Polish PM after Putin denial",
+    "resumo": "Tusk displayed photographs of the wreckage.",
+    "regiao": "Rússia e Ásia Central",
+    "regioes": [
+     "Rússia e Ásia Central",
+     "Europa além do centro"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 1,
+    "veiculos": [
+     "Notes from Poland"
+    ],
+    "locais": 1,
+    "nota": 6.3,
+    "links": [
+     {
+      "veiculo": "Notes from Poland",
+      "titulo": "Downed drone “unequivocally Russian and I’ll send evidence to Kremlin,” says Polish PM after Putin denial",
+      "link": "https://notesfrompoland.com/2026/12/29/downed-drone-unequivocally-russian-and-ill-send-evidence-to-kremlin-says-polish-pm-after-putin-denial/"
+     }
+    ]
+   },
+   {
+    "titulo": "After EU's unprecedented crypto ban, Kyrgyzstan shuts down 96 companies amid Russia sanctions evasion concerns",
+    "resumo": "Weeks after the EU blacklisted its crypto sector, Kyrgyzstan says it has shut down 96 companies and closed 381 bank accounts.",
+    "regiao": "Rússia e Ásia Central",
+    "regioes": [
+     "Rússia e Ásia Central"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 1,
+    "veiculos": [
+     "Kyiv Independent"
+    ],
+    "locais": 1,
+    "nota": 6.0,
+    "links": [
+     {
+      "veiculo": "Kyiv Independent",
+      "titulo": "After EU's unprecedented crypto ban, Kyrgyzstan shuts down 96 companies amid Russia sanctions evasion concerns",
+      "link": "https://kyivindependent.com/after-eus-unprecedented-crypto-ban-kyrgyzstan-shuts-down-96-companies-amid-russia-sanctions-evasion-concerns/"
+     }
+    ]
+   }
+  ],
+  "Estados Unidos": [
+   {
+    "titulo": "Kim Jong Un says U.S. actions in Cuba justify North Korea’s military expansion",
+    "resumo": "The North Korean leader spoke warmly of his personal relationship with President Donald Trump but sharply criticized U.S. policy toward his country.",
+    "regiao": "Estados Unidos",
+    "regioes": [
+     "Estados Unidos",
+     "México, América Central e Caribe",
+     "China e Leste da Ásia"
+    ],
+    "tipo": "crise",
+    "ruido": false,
+    "n_veiculos": 4,
+    "veiculos": [
+     "ABC News",
+     "New York Times",
+     "Washington Post",
+     "Yonhap (Coreia do Sul)"
+    ],
+    "locais": 2,
+    "nota": 17.69,
+    "links": [
+     {
+      "veiculo": "Washington Post",
+      "titulo": "Kim Jong Un says U.S. actions in Cuba justify North Korea’s military expansion",
+      "link": "https://www.washingtonpost.com/world/2026/12/30/kim-jong-un-says-us-actions-cuba-justify-north-koreas-military-expansion/"
+     },
+     {
+      "veiculo": "New York Times",
+      "titulo": "After U.S. Strike on Cuba, Kim Jong-un Vows North Korea Will Deploy More Long-Range Missiles",
+      "link": "https://www.nytimes.com/2026/12/29/world/asia/north-korea-missiles-trump-cuba.html"
+     },
+     {
+      "veiculo": "Yonhap (Coreia do Sul)",
+      "titulo": "N. Korea's Kim vows 'unshakable' support for Putin ahead of new year",
+      "link": "https://en.yna.co.kr/view/AEN20261231000300315"
+     },
+     {
+      "veiculo": "ABC News",
+      "titulo": "North Korean leader condemns US over Cuba, says nuclear weapons protects his country",
+      "link": "https://abcnews.com/International/wireStory/north-korean-leader-condemns-us-cuba-nuclear-weapons-139247235"
+     },
+     {
+      "veiculo": "Yonhap (Coreia do Sul)",
+      "titulo": "(2nd LD) N. Korea's Kim says has 'good feelings' toward Trump, denounces U.S. strike on Cuba",
+      "link": "https://en.yna.co.kr/view/AEN20261230001152315"
+     }
+    ]
+   },
+   {
+    "titulo": "Trump administration plans to ban money transfers from US to Somalia",
+    "resumo": "Somalia urges the Trump administration to roll back plans to stop Somalis living in the United States from sending money back home to support their families. Next, the families of the victims of a stampede at the Yaoundé Military Stadium on December 26, which left at least 21 people dead and 30 injured before a planned concert by Franco-Congolese rapper Tiakola, are still in shock. Plus, urban cri",
+    "regiao": "Estados Unidos",
+    "regioes": [
+     "Estados Unidos",
+     "África",
+     "México, América Central e Caribe"
+    ],
+    "tipo": "crise",
+    "ruido": false,
+    "n_veiculos": 4,
+    "veiculos": [
+     "Africanews",
+     "Daily Maverick (África do Sul)",
+     "France 24",
+     "New York Times"
+    ],
+    "locais": 2,
+    "nota": 17.63,
+    "links": [
+     {
+      "veiculo": "France 24 África",
+      "titulo": "Trump administration plans to ban money transfers from US to Somalia",
+      "link": "https://www.france24.com/en/tv-shows/eye-on-africa/20261229-trump-plans-to-ban-money-transfers-from-the-us-to-somalia"
+     },
+     {
+      "veiculo": "Daily Maverick (África do Sul)",
+      "titulo": "FOLLOW THE MONEY: Clutching at cobalt – Economic undercurrents of Trump’s attack on Cuba",
+      "link": "https://www.dailymaverick.co.za/article/2026-12-29-clutching-at-cobalt-economic-undercurrents-of-trumps-attack-on-cuba/"
+     },
+     {
+      "veiculo": "New York Times",
+      "titulo": "Trump Blocks Somalis From Sending Money Home?",
+      "link": "https://www.nytimes.com/2026/12/30/world/africa/somalia-trump-remittances-cash.html"
+     },
+     {
+      "veiculo": "Africanews",
+      "titulo": "Somalis fear impact of Trump's plan to ban US money transfers",
+      "link": "http://www.africanews.com/2026/12/29/somalis-fear-impact-of-trumps-plan-to-ban-us-money-transfers/"
+     }
+    ]
+   },
+   {
+    "titulo": "Rose Parade Postponed for First Time Ever as Storms Hit Southern California",
+    "resumo": "Organizers said the parade in Pasadena, a New Year’s Day tradition for more than a century, is likely to be held one day later.",
+    "regiao": "Estados Unidos",
+    "regioes": [
+     "Estados Unidos"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 3,
+    "veiculos": [
+     "BBC",
+     "New York Times",
+     "The Guardian"
+    ],
+    "locais": 1,
+    "nota": 13.3,
+    "links": [
+     {
+      "veiculo": "New York Times Capa",
+      "titulo": "Rose Parade Postponed for First Time Ever as Storms Hit Southern California",
+      "link": "https://www.nytimes.com/2026/12/30/us/rose-bowl-parade.html"
+     },
+     {
+      "veiculo": "BBC World",
+      "titulo": "Organisers halt Rose Parade as California pummelled by relentless storm",
+      "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "veiculo": "The Guardian",
+      "titulo": "Rose Parade postponed as potentially ‘life-threatening’ storm to hit southern California",
+      "link": "https://www.theguardian.com/us-news/2026/dec/30/rose-parade-california-storm"
+     }
+    ]
+   },
+   {
+    "titulo": "Trump designates site of Tulsa race massacre as a national monument",
+    "resumo": "Location under federal protection after 1921 attack on Greenwood’s Black Wall Street, one of worst racial violence outbreaks in US Donald Trump has designated the site of the 1921 Tulsa race massacre as a national monument, putting the location of one of the most horrific outbreaks of racial violence in the US under National Park Service protection. The Republican president earlier this week signe",
+    "regiao": "Estados Unidos",
+    "regioes": [
+     "Estados Unidos"
+    ],
+    "tipo": "crise",
+    "ruido": false,
+    "n_veiculos": 2,
+    "veiculos": [
+     "South China Morning Post",
+     "The Guardian"
+    ],
+    "locais": 2,
+    "nota": 11.42,
+    "links": [
+     {
+      "veiculo": "The Guardian EUA",
+      "titulo": "Trump designates site of Tulsa race massacre as a national monument",
+      "link": "https://www.theguardian.com/us-news/2026/dec/30/trump-tulsa-race-massacre-site-national-monument"
+     },
+     {
+      "veiculo": "South China Morning Post",
+      "titulo": "Trump signs bill making 1921 Tulsa Race Massacre site in Oklahoma a national monument",
+      "link": "https://www.scmp.com/news/world/united-states-canada/article/3379862/trump-signs-bill-making-1921-tulsa-race-massacre-site-oklahoma-national-monument"
+     }
+    ]
+   },
+   {
+    "titulo": "Trump’s next battle is in Congress as he seeks to block War Powers Resolution",
+    "resumo": "The law, which Democrats have vowed to enforce once they take control of both chambers of Congress on Sunday, limits the president’s authority to send troops abroad",
+    "regiao": "Estados Unidos",
+    "regioes": [
+     "Estados Unidos",
+     "México, América Central e Caribe"
+    ],
+    "tipo": "crise",
+    "ruido": false,
+    "n_veiculos": 2,
+    "veiculos": [
+     "El País",
+     "The Guardian"
+    ],
+    "locais": 2,
+    "nota": 11.14,
+    "links": [
+     {
+      "veiculo": "El País em inglês",
+      "titulo": "Trump’s next battle is in Congress as he seeks to block War Powers Resolution",
+      "link": "https://english.elpais.com/usa/2026-12-30/trumps-next-battle-is-in-congress-as-he-seeks-to-block-war-powers-resolution.html"
+     },
+     {
+      "veiculo": "The Guardian EUA",
+      "titulo": "As Democrats prepare to take Congress, can they rein in Trump over Cuba?",
+      "link": "https://www.theguardian.com/us-news/2026/dec/29/democrats-congress-question-white-house-cuba-strike"
+     }
+    ]
+   },
+   {
+    "titulo": "Trump notificó al Congreso del ataque a Cuba un día después del bombardeo pero dentro del tiempo estipulado por ley",
+    "resumo": "El presidente de Estados Unidos, Donald Trump, informó por escrito al Congreso del ataque del lunes contra una instalación militar en La Habana un día después de que ocurriera el bombardeo, dentro del plazo límite de 48 horas estipulado por la ley estadounidense.",
+    "regiao": "Estados Unidos",
+    "regioes": [
+     "Estados Unidos",
+     "México, América Central e Caribe"
+    ],
+    "tipo": "crise",
+    "ruido": false,
+    "n_veiculos": 2,
+    "veiculos": [
+     "Europa Press",
+     "La Tercera (Chile)"
+    ],
+    "locais": 2,
+    "nota": 10.32,
+    "links": [
+     {
+      "veiculo": "Europa Press",
+      "titulo": "Trump notificó al Congreso del ataque a Cuba un día después del bombardeo pero dentro del tiempo estipulado por ley",
+      "link": "https://www.europapress.es/internacional/noticia-trump-notifico-congreso-ataque-cuba-dia-despues-bombardeo-dentro-tiempo-estipulado-ley-20261230212319.html"
+     },
+     {
+      "veiculo": "La Tercera (Chile)",
+      "titulo": "Trump notificó al Congreso del ataque a Cuba un día después del bombardeo pero dentro del tiempo estipulado",
+      "link": "https://www.latercera.com/mundo/noticia/trump-notifico-al-congreso-del-ataque-a-cuba-un-dia-despues-del-bombardeo-pero-dentro-del-tiempo-estipulado/"
+     }
+    ]
+   },
+   {
+    "titulo": "Stellantis to sell US battery stake to Samsung for €760m in EV rethink",
+    "resumo": "The maker of Jeep, Fiat and Peugeot is pulling out of its second North American battery venture this year as it scales back its electric vehicle ambitions amid efforts to return to profitability.",
+    "regiao": "Estados Unidos",
+    "regioes": [
+     "Estados Unidos",
+     "China e Leste da Ásia"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 2,
+    "veiculos": [
+     "Euronews",
+     "Yonhap (Coreia do Sul)"
+    ],
+    "locais": 2,
+    "nota": 9.97,
+    "links": [
+     {
+      "veiculo": "Euronews",
+      "titulo": "Stellantis to sell US battery stake to Samsung for €760m in EV rethink",
+      "link": "https://www.euronews.com/2026/12/30/stellantis-to-sell-us-battery-stake-to-samsung-for-760m-in-ev-rethink"
+     },
+     {
+      "veiculo": "Yonhap (Coreia do Sul)",
+      "titulo": "Samsung SDI to take full ownership of U.S. battery JV with Stellantis",
+      "link": "https://en.yna.co.kr/view/AEN20261230008400320"
+     }
+    ]
+   },
+   {
+    "titulo": "US stocks slip after Fed minutes hint at further rate rises",
+    "resumo": "Tech shares come under selling pressure as worries over high borrowing costs prevail in thin year-end trading",
+    "regiao": "Estados Unidos",
+    "regioes": [
+     "Estados Unidos"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 2,
+    "veiculos": [
+     "Financial Times",
+     "The Guardian"
+    ],
+    "locais": 1,
+    "nota": 9.95,
+    "links": [
+     {
+      "veiculo": "Financial Times",
+      "titulo": "US stocks slip after Fed minutes hint at further rate rises",
+      "link": "https://www.ft.com/content/f68a9c97-3391-4b6b-9108-01383187b6bf?syn-25a6b1a6=1"
+     },
+     {
+      "veiculo": "The Guardian",
+      "titulo": "Fed officials see further rate hikes amid US inflation concern, minutes show",
+      "link": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation"
+     }
+    ]
+   },
+   {
+    "titulo": "Las actas de la Reserva Federal revelan que la mayoría de gobernadores auguran más subidas de los tipos de interés en 2027",
+    "resumo": "Algunos de los miembros de la Fed vislumbran aumentos más drásticos de las tasas para controlar la inflación pese a las presiones de Trump",
+    "regiao": "Estados Unidos",
+    "regioes": [
+     "Estados Unidos"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 2,
+    "veiculos": [
+     "El País",
+     "Europa Press"
+    ],
+    "locais": 2,
+    "nota": 9.87,
+    "links": [
+     {
+      "veiculo": "El País América",
+      "titulo": "Las actas de la Reserva Federal revelan que la mayoría de gobernadores auguran más subidas de los tipos de interés en 2027",
+      "link": "https://elpais.com/us/2026-12-30/las-actas-de-la-reserva-federal-revelan-que-la-mayoria-de-gobernadores-auguran-mas-subidas-de-los-tipos-de-interes-en-2027.html"
+     },
+     {
+      "veiculo": "Europa Press",
+      "titulo": "Los miembros de la Fed no dudan de la necesidad de nuevas subidas de tipos ante una inflación persistente",
+      "link": "https://www.europapress.es/economia/macroeconomia-00338/noticia-miembros-fed-no-dudan-necesidad-nuevas-subidas-tipos-inflacion-persistente-20261230203412.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Trump promises a 'free Cuba' at meeting of Latin American allies",
+    "resumo": "President Trump vowed to \"drive Communism out of our hemisphere,\" at a meeting of Latin American allies on Tuesday evening, a day after the U.S. launched strikes on Cuba.",
+    "regiao": "Estados Unidos",
+    "regioes": [
+     "Estados Unidos",
+     "México, América Central e Caribe"
+    ],
+    "tipo": "crise",
+    "ruido": false,
+    "n_veiculos": 2,
+    "veiculos": [
+     "NPR",
+     "New York Times"
+    ],
+    "locais": 1,
+    "nota": 9.7,
+    "links": [
+     {
+      "veiculo": "NPR",
+      "titulo": "Trump promises a 'free Cuba' at meeting of Latin American allies",
+      "link": "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies"
+     },
+     {
+      "veiculo": "New York Times",
+      "titulo": "Trump Hosts Latin American Leaders in Florida a Day After Cuba Strike",
+      "link": "https://www.nytimes.com/2026/12/29/world/americas/cuba-us-strike-trump-latin-american-leaders.html"
+     },
+     {
+      "veiculo": "New York Times",
+      "titulo": "World Leaders Condemn U.S. Strike on Cuba but Show Little Will to Stop Trump",
+      "link": "https://www.nytimes.com/2026/12/29/world/americas/us-trump-cuba-strikes-un-security-council.html"
+     }
+    ]
+   }
+  ],
+  "Brasil": [
+   {
+    "titulo": "Deixando a ONU, Guterres diz que Brasil tem 'autoridade moral' em meio a tensões internacionais",
+    "resumo": "António Guterres deixa o comando da ONU O secretário-geral da Organização das Nações Unidas (ONU), António Guterres, afirmou que o Brasil tem \"autoridade moral\" diante do atual cenário de tensões internacionais. A declaração foi dada em entrevista ao Podcast ONU News, divulgada nesta quarta-feira (30), em resposta a uma pergunta do âncora da GloboNews Victor Boyadjian. ✅ Siga o canal de notícias i",
+    "regiao": "Brasil",
+    "regioes": [
+     "Brasil"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 2,
+    "veiculos": [
+     "ONU News",
+     "g1 Mundo"
+    ],
+    "locais": 2,
+    "nota": 11.87,
+    "links": [
+     {
+      "veiculo": "g1 Mundo",
+      "titulo": "Deixando a ONU, Guterres diz que Brasil tem 'autoridade moral' em meio a tensões internacionais",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/30/deixando-a-onu-guterres-diz-que-brasil-tem-autoridade-moral-em-meio-a-tensoes-internacionais.ghtml"
+     },
+     {
+      "veiculo": "ONU News",
+      "titulo": "Países lusófonos são pontes contra agravamento de conflitos no mundo, diz Guterres",
+      "link": "https://news.un.org/feed/view/pt/story/2026/12/1855270"
+     }
+    ]
+   },
+   {
+    "titulo": "Lula completa lista de ministros de seu novo mandato; confira nomes",
+    "resumo": "Número de ministros no quarto mandato de Lula será recorde. Titulares das pastas e secretarias tomarão posse junto com o presidente, em 5 de janeiro.",
+    "regiao": "Brasil",
+    "regioes": [
+     "Brasil"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 2,
+    "veiculos": [
+     "ABC Color (Paraguai)",
+     "BBC"
+    ],
+    "locais": 2,
+    "nota": 11.85,
+    "links": [
+     {
+      "veiculo": "BBC News Brasil",
+      "titulo": "Lula completa lista de ministros de seu novo mandato; confira nomes",
+      "link": "https://www.bbc.com/portuguese/articles/cm1dvvqzze1qo?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "veiculo": "ABC Color (Paraguai)",
+      "titulo": "Estos son los 41 ministros del cuarto mandato de Lula",
+      "link": "https://www.abc.com.py/internacionales/2026/12/30/estos-son-los-41-ministros-del-cuarto-mandato-de-lula/"
+     }
+    ]
+   },
+   {
+    "titulo": "Moraes mantém pena de Bolsonaro apesar da Lei da Dosimetria",
+    "resumo": "Ministro do STF rejeita pedido da defesa para reduzir condenação de 27 anos e três meses. Decisão considera que crimes foram cometidos em contextos distintos.",
+    "regiao": "Brasil",
+    "regioes": [
+     "Brasil"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 2,
+    "veiculos": [
+     "BBC",
+     "Deutsche Welle"
+    ],
+    "locais": 1,
+    "nota": 10.38,
+    "links": [
+     {
+      "veiculo": "DW Brasil",
+      "titulo": "Moraes mantém pena de Bolsonaro apesar da Lei da Dosimetria",
+      "link": "https://www.dw.com/pt-br/moraes-mantém-pena-de-bolsonaro-apesar-da-lei-da-dosimetria/a-80323141?maca=bra-rss-br-all-1030-rdf"
+     },
+     {
+      "veiculo": "BBC News Brasil",
+      "titulo": "Os argumentos de Alexandre de Moraes para negar redução da pena de Jair Bolsonaro sob nova lei da dosimetria",
+      "link": "https://www.bbc.com/portuguese/articles/cq700z8yxg2jo?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "titulo": "Rio de Janeiro residents face scorching heat and power cuts in lead up to New Year's Eve festivities",
+    "resumo": "Rio de Janeiro is experiencing a severe heat wave, causing power cuts across the city as it prepares for New Year's Eve celebrations",
+    "regiao": "Brasil",
+    "regioes": [
+     "Brasil"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 2,
+    "veiculos": [
+     "ABC News",
+     "Euronews"
+    ],
+    "locais": 1,
+    "nota": 10.33,
+    "links": [
+     {
+      "veiculo": "ABC News",
+      "titulo": "Rio de Janeiro residents face scorching heat and power cuts in lead up to New Year's Eve festivities",
+      "link": "https://abcnews.com/International/wireStory/rio-de-janeiro-residents-face-scorching-heat-power-139270183"
+     },
+     {
+      "veiculo": "Euronews",
+      "titulo": "Rio de Janeiro faces power cuts amid heatwave ahead of New Year",
+      "link": "https://www.euronews.com/2026/12/30/rio-de-janeiro-faces-power-cuts-amid-heatwave-ahead-of-new-year"
+     }
+    ]
+   },
+   {
+    "titulo": "Goleiro do Santos morre em acidente de lancha em Búzios",
+    "resumo": "Corpo de Diógenes é encontrado após buscas no litoral do Rio de Janeiro. Acidente também mata mãe do jogador, seu filho de 11 meses e a babá da criança.",
+    "regiao": "Brasil",
+    "regioes": [
+     "Brasil"
+    ],
+    "tipo": "crise",
+    "ruido": false,
+    "n_veiculos": 2,
+    "veiculos": [
+     "BBC",
+     "Deutsche Welle"
+    ],
+    "locais": 1,
+    "nota": 10.16,
+    "links": [
+     {
+      "veiculo": "DW Brasil",
+      "titulo": "Goleiro do Santos morre em acidente de lancha em Búzios",
+      "link": "https://www.dw.com/pt-br/goleiro-do-santos-morre-em-acidente-de-lancha-em-búzios/a-80322052?maca=bra-rss-br-all-1030-rdf"
+     },
+     {
+      "veiculo": "BBC News Brasil",
+      "titulo": "Morre Diógenes, goleiro do Santos, em acidente de lancha em Búzios que deixou outras 3 vítimas; o que se sabe",
+      "link": "https://www.bbc.com/portuguese/articles/cqpvv4ge2v9yo?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "titulo": "Família na Inglaterra é condenada por manter 84 cães em condições tão ruins que fizeram policial vomitar",
+    "resumo": "Um agente da organização que fez o resgate descreveu a imagem dos cachorros Springer spaniel ingleses na escada como algo saído de um 'filme de terror' RSPCA Uma família que mantinha 84 cães e dois gatos em condições deploráveis em sua casa em Doncaster, no norte da Inglaterra, foi proibida de ter animais de estimação. O resgate dos animais foi realizado pela RSPCA, a maior organização de preserva",
+    "regiao": "Brasil",
+    "regioes": [
+     "Brasil"
+    ],
+    "tipo": "crise",
+    "ruido": false,
+    "n_veiculos": 2,
+    "veiculos": [
+     "BBC",
+     "g1 Mundo"
+    ],
+    "locais": 1,
+    "nota": 9.64,
+    "links": [
+     {
+      "veiculo": "g1 Mundo",
+      "titulo": "Família na Inglaterra é condenada por manter 84 cães em condições tão ruins que fizeram policial vomitar",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/30/familia-na-inglaterra-e-condenada-por-manter-84-caes-em-condicoes-tao-ruins-que-fizeram-policial-vomitar.ghtml"
+     },
+     {
+      "veiculo": "BBC News Brasil",
+      "titulo": "Família na Inglaterra é condenada por manter 84 cães em condições tão ruins que fizeram policial vomitar",
+      "link": "https://www.bbc.com/portuguese/articles/c50mm9n2z1lko?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "titulo": "Lula tilda de \"mentira\" las acusaciones de EEUU contra Cuba y replica que \"no somos patio trasero de nadie\"",
+    "resumo": "El presidente de Brasil, Luiz Inácio Lula da Silva, ha tildado de \"mentira\" las acusaciones de Estados Unidos sobre la supuesta amenaza militar cubana tras el bombardeo contra La Habana y ha replicado al asesor de la Casa Blanca Stephen Miller que América Latina \"no es patio trasero de nadie\".",
+    "regiao": "Brasil",
+    "regioes": [
+     "Brasil",
+     "México, América Central e Caribe",
+     "América do Sul"
+    ],
+    "tipo": "crise",
+    "ruido": false,
+    "n_veiculos": 1,
+    "veiculos": [
+     "Europa Press"
+    ],
+    "locais": 1,
+    "nota": 7.5,
+    "links": [
+     {
+      "veiculo": "Europa Press",
+      "titulo": "Lula tilda de \"mentira\" las acusaciones de EEUU contra Cuba y replica que \"no somos patio trasero de nadie\"",
+      "link": "https://www.europapress.es/internacional/noticia-lula-tilda-mentira-acusaciones-eeuu-contra-cuba-replica-no-somos-patio-trasero-nadie-20261231015918.html"
+     }
+    ]
+   },
+   {
+    "titulo": "Com Camilo e Fonteles, mas sem Haddad: como escolhas de Lula para ministérios posicionam peças para sua sucessão",
+    "resumo": "Além de organizar a casa para seu novo — e último — governo, Lula também pode estar colocando à prova alguns nomes de olho em sua sucessão, ainda que pareça cedo para falar em 2030.",
+    "regiao": "Brasil",
+    "regioes": [
+     "Brasil"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 1,
+    "veiculos": [
+     "BBC"
+    ],
+    "locais": 1,
+    "nota": 7.45,
+    "links": [
+     {
+      "veiculo": "BBC News Brasil",
+      "titulo": "Com Camilo e Fonteles, mas sem Haddad: como escolhas de Lula para ministérios posicionam peças para sua sucessão",
+      "link": "https://www.bbc.com/portuguese/articles/cmwy0wrgengjo?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "titulo": "Ao menos 4.400 migrantes morreram ou desapareceram em seis rotas marítimas em 2026, diz ONU",
+    "resumo": "Ao menos 4.400 pessoas morreram ou desapareceram desde janeiro em seis das principais rotas marítimas migratórias do mundo, informou a Organização das Nações Unidas ( ONU ) nesta quarta-feira (30). Leia mais (12/30/2026 - 19h42)",
+    "regiao": "Brasil",
+    "regioes": [
+     "Brasil"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 1,
+    "veiculos": [
+     "Folha Mundo"
+    ],
+    "locais": 1,
+    "nota": 7.3,
+    "links": [
+     {
+      "veiculo": "Folha Mundo",
+      "titulo": "Ao menos 4.400 migrantes morreram ou desapareceram em seis rotas marítimas em 2026, diz ONU",
+      "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/ao-menos-4400-migrantes-morreram-ou-desapareceram-em-seis-rotas-maritimas-em-2026-diz-onu.shtml"
+     }
+    ]
+   },
+   {
+    "titulo": "Brazil's Lula taps Jorge Viana as environment minister, snubbing calls to bring back Marina Silva",
+    "resumo": "Brazil's President Luiz Inácio Lula da Silva has appointed Jorge Viana as Environment Minister in his fourth term",
+    "regiao": "Brasil",
+    "regioes": [
+     "Brasil"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 1,
+    "veiculos": [
+     "ABC News"
+    ],
+    "locais": 1,
+    "nota": 7.23,
+    "links": [
+     {
+      "veiculo": "ABC News",
+      "titulo": "Brazil's Lula taps Jorge Viana as environment minister, snubbing calls to bring back Marina Silva",
+      "link": "https://abcnews.com/International/wireStory/brazils-lula-taps-jorge-viana-environment-minister-snubbing-139270264"
+     }
+    ]
+   }
+  ]
+ },
+ "contagem": {
+  "África": 265,
+  "América do Sul": 337,
+  "México, América Central e Caribe": 195,
+  "Canadá": 27,
+  "Europa além do centro": 143,
+  "Europa central (grandes)": 133,
+  "Índia e Sul da Ásia": 90,
+  "China e Leste da Ásia": 80,
+  "Sudeste Asiático e Oceania": 23,
+  "Oriente Médio": 51,
+  "Rússia e Ásia Central": 19,
+  "Estados Unidos": 93,
+  "Brasil": 31
+ },
+ "fontes": [
+  {
+   "veiculo": "BBC World",
+   "regiao": "Mundo",
+   "recentes": 27,
+   "erro": "",
+   "url": "https://feeds.bbci.co.uk/news/world/rss.xml"
+  },
+  {
+   "veiculo": "The Guardian",
+   "regiao": "Mundo",
+   "recentes": 31,
+   "erro": "",
+   "url": "https://www.theguardian.com/world/rss"
+  },
+  {
+   "veiculo": "Al Jazeera",
+   "regiao": "Mundo",
+   "recentes": 25,
+   "erro": "",
+   "url": "https://www.aljazeera.com/xml/rss/all.xml"
+  },
+  {
+   "veiculo": "Deutsche Welle",
+   "regiao": "Mundo",
+   "recentes": 7,
+   "erro": "",
+   "url": "https://rss.dw.com/rdf/rss-en-world"
+  },
+  {
+   "veiculo": "France 24",
+   "regiao": "Mundo",
+   "recentes": 24,
+   "erro": "",
+   "url": "https://www.france24.com/en/rss"
+  },
+  {
+   "veiculo": "New York Times",
+   "regiao": "Mundo",
+   "recentes": 30,
+   "erro": "",
+   "url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
+  },
+  {
+   "veiculo": "NPR",
+   "regiao": "Mundo",
+   "recentes": 10,
+   "erro": "",
+   "url": "https://feeds.npr.org/1004/rss.xml"
+  },
+  {
+   "veiculo": "Euronews",
+   "regiao": "Mundo",
+   "recentes": 50,
+   "erro": "",
+   "url": "https://www.euronews.com/rss"
+  },
+  {
+   "veiculo": "ONU News",
+   "regiao": "Mundo",
+   "recentes": 13,
+   "erro": "",
+   "url": "https://news.un.org/feed/subscribe/pt/news/all/rss.xml"
+  },
+  {
+   "veiculo": "BBC News Brasil",
+   "regiao": "Brasil",
+   "recentes": 13,
+   "erro": "",
+   "url": "https://feeds.bbci.co.uk/portuguese/rss.xml"
+  },
+  {
+   "veiculo": "DW Brasil",
+   "regiao": "Brasil",
+   "recentes": 12,
+   "erro": "",
+   "url": "https://rss.dw.com/rdf/rss-br-all"
+  },
+  {
+   "veiculo": "RFI Brasil",
+   "regiao": "Brasil",
+   "recentes": 14,
+   "erro": "",
+   "url": "https://www.rfi.fr/br/rss"
+  },
+  {
+   "veiculo": "Folha Mundo",
+   "regiao": "Brasil",
+   "recentes": 24,
+   "erro": "",
+   "url": "https://feeds.folha.uol.com.br/mundo/rss091.xml"
+  },
+  {
+   "veiculo": "g1 Mundo",
+   "regiao": "Brasil",
+   "recentes": 38,
+   "erro": "",
+   "url": "https://g1.globo.com/rss/g1/mundo/"
+  },
+  {
+   "veiculo": "Africanews",
+   "regiao": "África",
+   "recentes": 17,
+   "erro": "",
+   "url": "https://www.africanews.com/feed/rss"
+  },
+  {
+   "veiculo": "AllAfrica",
+   "regiao": "África",
+   "recentes": 30,
+   "erro": "",
+   "url": "https://allafrica.com/tools/headlines/rdf/latest/headlines.rdf"
+  },
+  {
+   "veiculo": "AllAfrica Negócios",
+   "regiao": "África",
+   "recentes": 30,
+   "erro": "",
+   "url": "https://allafrica.com/tools/headlines/rdf/business/headlines.rdf"
+  },
+  {
+   "veiculo": "AllAfrica Mulheres",
+   "regiao": "África",
+   "recentes": 23,
+   "erro": "",
+   "url": "https://allafrica.com/tools/headlines/rdf/women/headlines.rdf"
+  },
+  {
+   "veiculo": "AllAfrica Saúde",
+   "regiao": "África",
+   "recentes": 31,
+   "erro": "",
+   "url": "https://allafrica.com/tools/headlines/rdf/health/headlines.rdf"
+  },
+  {
+   "veiculo": "AllAfrica Educação",
+   "regiao": "África",
+   "recentes": 16,
+   "erro": "",
+   "url": "https://allafrica.com/tools/headlines/rdf/education/headlines.rdf"
+  },
+  {
+   "veiculo": "BBC Africa",
+   "regiao": "África",
+   "recentes": 5,
+   "erro": "",
+   "url": "https://feeds.bbci.co.uk/news/world/africa/rss.xml"
+  },
+  {
+   "veiculo": "The Guardian África",
+   "regiao": "África",
+   "recentes": 3,
+   "erro": "",
+   "url": "https://www.theguardian.com/world/africa/rss"
+  },
+  {
+   "veiculo": "France 24 África",
+   "regiao": "África",
+   "recentes": 4,
+   "erro": "",
+   "url": "https://www.france24.com/en/africa/rss"
+  },
+  {
+   "veiculo": "RFI Afrique",
+   "regiao": "África",
+   "recentes": 22,
+   "erro": "",
+   "url": "https://www.rfi.fr/fr/afrique/rss"
+  },
+  {
+   "veiculo": "ONU News África",
+   "regiao": "África",
+   "recentes": 0,
+   "erro": "sem itens",
+   "url": "https://news.un.org/feed/subscribe/en/news/region/africa/feed/rss.xml"
+  },
+  {
+   "veiculo": "The Conversation Africa",
+   "regiao": "África",
+   "recentes": 3,
+   "erro": "",
+   "url": "https://theconversation.com/africa/articles.atom"
+  },
+  {
+   "veiculo": "African Arguments",
+   "regiao": "África",
+   "recentes": 2,
+   "erro": "",
+   "url": "https://africanarguments.org/feed"
+  },
+  {
+   "veiculo": "African Business",
+   "regiao": "África",
+   "recentes": 1,
+   "erro": "",
+   "url": "https://african.business/feed"
+  },
+  {
+   "veiculo": "How we made it in Africa",
+   "regiao": "África",
+   "recentes": 0,
+   "erro": "abriu, mas nada recente",
+   "url": "https://www.howwemadeitinafrica.com/feed"
+  },
+  {
+   "veiculo": "Daily Maverick (África do Sul)",
+   "regiao": "África",
+   "recentes": 17,
+   "erro": "",
+   "url": "https://www.dailymaverick.co.za/dmrss/"
+  },
+  {
+   "veiculo": "Premium Times (Nigéria)",
+   "regiao": "África",
+   "recentes": 15,
+   "erro": "",
+   "url": "https://www.premiumtimesng.com/feed"
+  },
+  {
+   "veiculo": "Club of Mozambique",
+   "regiao": "África",
+   "recentes": 10,
+   "erro": "",
+   "url": "https://clubofmozambique.com/feed/"
+  },
+  {
+   "veiculo": "MercoPress",
+   "regiao": "América do Sul",
+   "recentes": 6,
+   "erro": "",
+   "url": "https://en.mercopress.com/rss/"
+  },
+  {
+   "veiculo": "Buenos Aires Times",
+   "regiao": "América do Sul",
+   "recentes": 6,
+   "erro": "",
+   "url": "https://www.batimes.com.ar/feed"
+  },
+  {
+   "veiculo": "Buenos Aires Herald",
+   "regiao": "América do Sul",
+   "recentes": 9,
+   "erro": "",
+   "url": "https://buenosairesherald.com/feed"
+  },
+  {
+   "veiculo": "Infobae",
+   "regiao": "América do Sul",
+   "recentes": 60,
+   "erro": "",
+   "url": "https://www.infobae.com/arc/outboundfeeds/rss/"
+  },
+  {
+   "veiculo": "Clarín",
+   "regiao": "América do Sul",
+   "recentes": 10,
+   "erro": "",
+   "url": "https://www.clarin.com/rss/lo-ultimo/"
+  },
+  {
+   "veiculo": "El País América",
+   "regiao": "América do Sul",
+   "recentes": 55,
+   "erro": "",
+   "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/america/portada"
+  },
+  {
+   "veiculo": "BBC Mundo",
+   "regiao": "América do Sul",
+   "recentes": 12,
+   "erro": "",
+   "url": "https://feeds.bbci.co.uk/mundo/rss.xml"
+  },
+  {
+   "veiculo": "ABC Color (Paraguai)",
+   "regiao": "América do Sul",
+   "recentes": 60,
+   "erro": "",
+   "url": "https://www.abc.com.py/arc/outboundfeeds/rss/?outputType=xml"
+  },
+  {
+   "veiculo": "El Tiempo (Colômbia)",
+   "regiao": "América do Sul",
+   "recentes": 10,
+   "erro": "",
+   "url": "https://www.eltiempo.com/rss/mundo_latinoamerica.xml"
+  },
+  {
+   "veiculo": "NODAL",
+   "regiao": "América do Sul",
+   "recentes": 8,
+   "erro": "",
+   "url": "https://www.nodal.am/feed/"
+  },
+  {
+   "veiculo": "La Jornada",
+   "regiao": "México, América Central e Caribe",
+   "recentes": 60,
+   "erro": "",
+   "url": "https://www.jornada.com.mx/rss/edicion.xml"
+  },
+  {
+   "veiculo": "Mexico News Daily",
+   "regiao": "México, América Central e Caribe",
+   "recentes": 10,
+   "erro": "",
+   "url": "https://mexiconewsdaily.com/feed/"
+  },
+  {
+   "veiculo": "Haitian Times",
+   "regiao": "México, América Central e Caribe",
+   "recentes": 3,
+   "erro": "",
+   "url": "https://haitiantimes.com/feed/"
+  },
+  {
+   "veiculo": "CBC",
+   "regiao": "Canadá",
+   "recentes": 20,
+   "erro": "",
+   "url": "https://www.cbc.ca/webfeed/rss/rss-canada"
+  },
+  {
+   "veiculo": "Global News",
+   "regiao": "Canadá",
+   "recentes": 10,
+   "erro": "",
+   "url": "https://globalnews.ca/canada/feed/"
+  },
+  {
+   "veiculo": "Notes from Poland",
+   "regiao": "Europa além do centro",
+   "recentes": 6,
+   "erro": "",
+   "url": "https://notesfrompoland.com/feed/"
+  },
+  {
+   "veiculo": "Balkan Insight",
+   "regiao": "Europa além do centro",
+   "recentes": 14,
+   "erro": "",
+   "url": "https://balkaninsight.com/feed/"
+  },
+  {
+   "veiculo": "Kyiv Independent",
+   "regiao": "Europa além do centro",
+   "recentes": 15,
+   "erro": "",
+   "url": "https://kyivindependent.com/news-archive/rss/"
+  },
+  {
+   "veiculo": "ERR News (Estônia)",
+   "regiao": "Europa além do centro",
+   "recentes": 29,
+   "erro": "",
+   "url": "https://news.err.ee/rss"
+  },
+  {
+   "veiculo": "The Hindu",
+   "regiao": "Índia e Sul da Ásia",
+   "recentes": 60,
+   "erro": "",
+   "url": "https://www.thehindu.com/news/national/feeder/default.rss"
+  },
+  {
+   "veiculo": "Dawn (Paquistão)",
+   "regiao": "Índia e Sul da Ásia",
+   "recentes": 26,
+   "erro": "",
+   "url": "https://www.dawn.com/feeds/home"
+  },
+  {
+   "veiculo": "South China Morning Post",
+   "regiao": "China e Leste da Ásia",
+   "recentes": 50,
+   "erro": "",
+   "url": "https://www.scmp.com/rss/91/feed"
+  },
+  {
+   "veiculo": "Nikkei Asia",
+   "regiao": "China e Leste da Ásia",
+   "recentes": 0,
+   "erro": "abriu, mas nada recente",
+   "url": "https://asia.nikkei.com/rss/feed/nar"
+  },
+  {
+   "veiculo": "The Diplomat",
+   "regiao": "Sudeste Asiático e Oceania",
+   "recentes": 10,
+   "erro": "",
+   "url": "https://thediplomat.com/feed/"
+  },
+  {
+   "veiculo": "RNZ Pacific",
+   "regiao": "Sudeste Asiático e Oceania",
+   "recentes": 13,
+   "erro": "",
+   "url": "https://www.rnz.co.nz/rss/pacific.xml"
+  },
+  {
+   "veiculo": "Middle East Eye",
+   "regiao": "Oriente Médio",
+   "recentes": 0,
+   "erro": "sem itens",
+   "url": "https://www.middleeasteye.net/rss"
+  },
+  {
+   "veiculo": "Washington Post",
+   "regiao": "Mundo",
+   "recentes": 9,
+   "erro": "",
+   "url": "https://feeds.washingtonpost.com/rss/world"
+  },
+  {
+   "veiculo": "The Independent",
+   "regiao": "Mundo",
+   "recentes": 0,
+   "erro": "sem itens",
+   "url": "https://www.independent.co.uk/news/world/rss"
+  },
+  {
+   "veiculo": "HuffPost",
+   "regiao": "Mundo",
+   "recentes": 0,
+   "erro": "abriu, mas nada recente",
+   "url": "https://chaski.huffpost.com/us/auto/vertical/world-news"
+  },
+  {
+   "veiculo": "NPR África",
+   "regiao": "África",
+   "recentes": 2,
+   "erro": "",
+   "url": "http://www.npr.org/rss/rss.php?id=1126"
+  },
+  {
+   "veiculo": "Clarín Política",
+   "regiao": "América do Sul",
+   "recentes": 10,
+   "erro": "",
+   "url": "http://www.clarin.com/rss/politica/"
+  },
+  {
+   "veiculo": "Clarín Economía",
+   "regiao": "América do Sul",
+   "recentes": 10,
+   "erro": "",
+   "url": "http://www.clarin.com/rss/economia/"
+  },
+  {
+   "veiculo": "Der Spiegel Economia",
+   "regiao": "Europa central (grandes)",
+   "recentes": 11,
+   "erro": "",
+   "url": "http://www.spiegel.de/wirtschaft/index.rss"
+  },
+  {
+   "veiculo": "Der Spiegel Política",
+   "regiao": "Europa central (grandes)",
+   "recentes": 13,
+   "erro": "",
+   "url": "http://www.spiegel.de/schlagzeilen/rss/0,5291,20,00.xml"
+  },
+  {
+   "veiculo": "La Tercera (Chile)",
+   "regiao": "América do Sul",
+   "recentes": 56,
+   "erro": "",
+   "url": "https://www.latercera.com/arcio/rss/"
+  },
+  {
+   "veiculo": "Financial Times",
+   "regiao": "Mundo",
+   "recentes": 25,
+   "erro": "",
+   "url": "http://www.ft.com/rss/world"
+  },
+  {
+   "veiculo": "Financial Times África",
+   "regiao": "África",
+   "recentes": 2,
+   "erro": "",
+   "url": "http://www.ft.com/rss/world/africa"
+  },
+  {
+   "veiculo": "The Guardian EUA",
+   "regiao": "Estados Unidos",
+   "recentes": 20,
+   "erro": "",
+   "url": "http://www.guardian.co.uk/world/usa/rss"
+  },
+  {
+   "veiculo": "La Nación (Costa Rica)",
+   "regiao": "México, América Central e Caribe",
+   "recentes": 0,
+   "erro": "HTTPError: HTTP Error 404: Not Found",
+   "url": "https://www.nacion.com/arc/outboundfeeds/rss/"
+  },
+  {
+   "veiculo": "El País em inglês",
+   "regiao": "Mundo",
+   "recentes": 10,
+   "erro": "",
+   "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/english.elpais.com/portada"
+  },
+  {
+   "veiculo": "El País",
+   "regiao": "Mundo",
+   "recentes": 56,
+   "erro": "",
+   "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada"
+  },
+  {
+   "veiculo": "Le Monde",
+   "regiao": "Europa central (grandes)",
+   "recentes": 15,
+   "erro": "",
+   "url": "https://www.lemonde.fr/rss/une.xml"
+  },
+  {
+   "veiculo": "Yonhap (Coreia do Sul)",
+   "regiao": "China e Leste da Ásia",
+   "recentes": 60,
+   "erro": "",
+   "url": "https://en.yna.co.kr/RSS/news.xml"
+  },
+  {
+   "veiculo": "Le Monde diplomatique",
+   "regiao": "Mundo",
+   "recentes": 2,
+   "erro": "",
+   "url": "https://www.monde-diplomatique.fr/rss/"
+  },
+  {
+   "veiculo": "Sky News",
+   "regiao": "Mundo",
+   "recentes": 6,
+   "erro": "",
+   "url": "https://feeds.skynews.com/feeds/rss/world.xml"
+  },
+  {
+   "veiculo": "L'Express",
+   "regiao": "Europa central (grandes)",
+   "recentes": 13,
+   "erro": "",
+   "url": "http://www.lexpress.fr/rss/alaune.xml"
+  },
+  {
+   "veiculo": "Europa Press",
+   "regiao": "Mundo",
+   "recentes": 60,
+   "erro": "",
+   "url": "http://www.europapress.es/rss/rss.aspx?ult=1"
+  },
+  {
+   "veiculo": "New York Times Capa",
+   "regiao": "Mundo",
+   "recentes": 17,
+   "erro": "",
+   "url": "http://www.nytimes.com/services/xml/rss/nyt/HomePage.xml"
+  },
+  {
+   "veiculo": "New York Times África",
+   "regiao": "África",
+   "recentes": 4,
+   "erro": "",
+   "url": "http://www.nytimes.com/services/xml/rss/nyt/Africa.xml"
+  },
+  {
+   "veiculo": "La Nación (Argentina)",
+   "regiao": "América do Sul",
+   "recentes": 60,
+   "erro": "",
+   "url": "http://contenidos.lanacion.com.ar/herramientas/rss-origen=2"
+  },
+  {
+   "veiculo": "NBC News",
+   "regiao": "Mundo",
+   "recentes": 6,
+   "erro": "",
+   "url": "http://feeds.nbcnews.com/feeds/worldnews"
+  },
+  {
+   "veiculo": "ABC News",
+   "regiao": "Mundo",
+   "recentes": 18,
+   "erro": "",
+   "url": "http://feeds.abcnews.com/abcnews/internationalheadlines"
+  },
+  {
+   "veiculo": "Todo Noticias (Argentina)",
+   "regiao": "América do Sul",
+   "recentes": 60,
+   "erro": "",
+   "url": "http://tn.com.ar/rss.xml"
+  },
+  {
+   "veiculo": "The Daily Star (Bangladesh)",
+   "regiao": "Índia e Sul da Ásia",
+   "recentes": 0,
+   "erro": "abriu, mas nada recente",
+   "url": "https://www.thedailystar.net/frontpage/rss.xml"
+  },
+  {
+   "veiculo": "Le Figaro",
+   "regiao": "Europa central (grandes)",
+   "recentes": 20,
+   "erro": "",
+   "url": "http://www.lefigaro.fr/rss/figaro_une.xml"
+  },
+  {
+   "veiculo": "Expresso (Portugal)",
+   "regiao": "Europa além do centro",
+   "recentes": 50,
+   "erro": "",
+   "url": "http://feeds.feedburner.com/expresso-geral"
+  },
+  {
+   "veiculo": "Radio Free Europe",
+   "regiao": "Europa além do centro",
+   "recentes": 7,
+   "erro": "",
+   "url": "http://www.rferl.org/api/"
+  },
+  {
+   "veiculo": "The Telegraph",
+   "regiao": "Europa central (grandes)",
+   "recentes": 5,
+   "erro": "",
+   "url": "http://www.telegraph.co.uk/rss"
+  },
+  {
+   "veiculo": "The Namibian",
+   "regiao": "África",
+   "recentes": 7,
+   "erro": "",
+   "url": "http://www.namibian.com.na/rssfeed.php"
+  },
+  {
+   "veiculo": "Jeune Afrique",
+   "regiao": "África",
+   "recentes": 8,
+   "erro": "",
+   "url": "https://www.jeuneafrique.com/feed/"
+  },
+  {
+   "veiculo": "Daily Trust (Nigéria)",
+   "regiao": "África",
+   "recentes": 14,
+   "erro": "",
+   "url": "https://dailytrust.com/feed/"
+  },
+  {
+   "veiculo": "MyJoyOnline (Gana)",
+   "regiao": "África",
+   "recentes": 50,
+   "erro": "",
+   "url": "https://www.myjoyonline.com/feed/"
+  },
+  {
+   "veiculo": "Addis Standard (Etiópia)",
+   "regiao": "África",
+   "recentes": 0,
+   "erro": "HTTPError: HTTP Error 403: Forbidden",
+   "url": "https://addisstandard.com/feed/"
+  },
+  {
+   "veiculo": "Capital FM (Quênia)",
+   "regiao": "África",
+   "recentes": 10,
+   "erro": "",
+   "url": "https://www.capitalfm.co.ke/news/feed/"
+  },
+  {
+   "veiculo": "Morocco World News",
+   "regiao": "África",
+   "recentes": 0,
+   "erro": "HTTPError: HTTP Error 403: Forbidden",
+   "url": "https://www.moroccoworldnews.com/feed/"
+  },
+  {
+   "veiculo": "Daily News Egypt",
+   "regiao": "África",
+   "recentes": 10,
+   "erro": "",
+   "url": "https://www.dailynewsegypt.com/feed/"
+  },
+  {
+   "veiculo": "Disrupt Africa",
+   "regiao": "África",
+   "recentes": 3,
+   "erro": "",
+   "url": "https://disruptafrica.com/feed/"
+  },
+  {
+   "veiculo": "TechCabal",
+   "regiao": "África",
+   "recentes": 10,
+   "erro": "",
+   "url": "https://techcabal.com/feed/"
+  },
+  {
+   "veiculo": "La Nación (Paraguai)",
+   "regiao": "América do Sul",
+   "recentes": 0,
+   "erro": "HTTPError: HTTP Error 404: Not Found",
+   "url": "https://www.lanacion.com.py/arc/outboundfeeds/rss/"
+  },
+  {
+   "veiculo": "El País (Uruguai)",
+   "regiao": "América do Sul",
+   "recentes": 0,
+   "erro": "HTTPError: HTTP Error 403: Forbidden",
+   "url": "https://www.elpais.com.uy/rss/"
+  },
+  {
+   "veiculo": "Los Tiempos (Bolívia)",
+   "regiao": "América do Sul",
+   "recentes": 0,
+   "erro": "HTTPError: HTTP Error 404: Not Found",
+   "url": "https://www.lostiempos.com/rss.xml"
+  },
+  {
+   "veiculo": "El Comercio (Peru)",
+   "regiao": "América do Sul",
+   "recentes": 0,
+   "erro": "HTTPError: HTTP Error 404: Not Found",
+   "url": "https://elcomercio.pe/arc/outboundfeeds/rss/"
+  },
+  {
+   "veiculo": "Observador (Portugal)",
+   "regiao": "Europa além do centro",
+   "recentes": 50,
+   "erro": "",
+   "url": "https://observador.pt/feed/"
+  },
+  {
+   "veiculo": "Rest of World",
+   "regiao": "Mundo",
+   "recentes": 2,
+   "erro": "",
+   "url": "https://restofworld.org/feed/latest/"
+  },
+  {
+   "veiculo": "Latinus (México)",
+   "regiao": "México, América Central e Caribe",
+   "recentes": 12,
+   "erro": "",
+   "url": "https://www.bing.com/news/search?q=site%3Alatinus.us&format=rss&setmkt=es-MX"
+  },
+  {
+   "veiculo": "La Hora (Equador)",
+   "regiao": "América do Sul",
+   "recentes": 60,
+   "erro": "",
+   "url": "https://news.google.com/rss/search?q=site:lahora.com.ec+when:2d&hl=es-419&gl=EC&ceid=EC:es-419"
+  }
+ ]
+}
