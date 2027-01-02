@@ -2,6 +2,8 @@ regiao,veiculo,url,origem,horas
 Mundo,BBC World,https://feeds.bbci.co.uk/news/world/rss.xml,inicial,
 Mundo,The Guardian,https://www.theguardian.com/world/rss,inicial,
 Mundo,Al Jazeera,https://www.aljazeera.com/xml/rss/all.xml,inicial,
+Oriente Médio,Al Jazeera (árabe),https://www.aljazeera.net/aljazeerarss/a7c186be-1baa-4bd4-9d80-a84db769f779/73d0e1b4-532f-45ef-b135-bfdff8b8cab9,diogo,
+Mundo,WION (Índia),https://www.wionews.com/feeds/world/rss.xml,diogo,
 Mundo,Deutsche Welle,https://rss.dw.com/rdf/rss-en-world,inicial,
 Mundo,France 24,https://www.france24.com/en/rss,inicial,
 Mundo,New York Times,https://rss.nytimes.com/services/xml/rss/nyt/World.xml,inicial,

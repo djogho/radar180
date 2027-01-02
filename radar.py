@@ -16,7 +16,7 @@ RODIZIO = ["México, América Central e Caribe", "Índia e Sul da Ásia", "Canad
 PARE = "the a an of to in on for and or is are as at by with from after over says say new its it be has have his her who will o os as um uma de do da dos das em no na nos nas e que com por para se ao mais el la los las un una del y en con su al le les des du et est dans pour sur une".split()
 
 def marca(v):  # AllAfrica Saúde e AllAfrica Mulheres contam como um veículo só
-    for m in ("AllAfrica", "BBC", "The Guardian", "France 24", "RFI", "ONU News", "Clarín", "Der Spiegel", "Financial Times", "New York Times", "NPR",
+    for m in ("AllAfrica", "Al Jazeera", "BBC", "The Guardian", "France 24", "RFI", "ONU News", "Clarín", "Der Spiegel", "Financial Times", "New York Times", "NPR",
               "El País", "Le Monde diplomatique", "Le Monde"):
         if v.startswith(m): return m
     return "Deutsche Welle" if v.startswith("DW") else v
@@ -71,13 +71,16 @@ def coletar(fontes, horas, agora):
     return itens, saude
 
 def agrupar(itens, corte=0.72):
-    if len(itens) < 2: return [[i] for i in itens]
+    # títulos em outro alfabeto (árabe) não têm termos para comparar: cada um vira um grupo próprio
+    sem = [i for i in itens if not re.search(r"[a-z]{3,}", limpar(i["titulo"]))]
+    itens = [i for i in itens if re.search(r"[a-z]{3,}", limpar(i["titulo"]))]
+    if len(itens) < 2: return [[i] for i in itens + sem]
     docs = [limpar(i["titulo"] + " " + i["titulo"] + " " + i["resumo"][:160]) for i in itens]
     X = TfidfVectorizer(stop_words=PARE, sublinear_tf=True, token_pattern=r"(?u)\b[a-z0-9]{3,}\b").fit_transform(docs)
     rot = AgglomerativeClustering(n_clusters=None, distance_threshold=corte, metric="cosine", linkage="average").fit_predict(X.toarray())
     g = {}
     for i, r in zip(itens, rot): g.setdefault(r, []).append(i)
-    return juntar_idiomas(list(g.values()))
+    return juntar_idiomas(list(g.values())) + [[i] for i in sem]
 
 def sinais(grupo):
     """Nomes próprios e números do título: servem para casar a mesma história em línguas diferentes."""
