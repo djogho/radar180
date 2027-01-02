@@ -1,74 +1,10 @@
 {
- "gerado": "2027-01-01T22:12-03:00",
- "noticias_lidas": 1706,
- "historias": 1335,
+ "gerado": "2027-01-01T22:26-03:00",
+ "noticias_lidas": 1722,
+ "historias": 1348,
  "rodizio_do_dia": "Europa além do centro",
  "vagas": {
   "nao_ignorar": [
-   {
-    "titulo": "Avalanches kill dozens in the Indian Himalayas",
-    "resumo": "Dozens of people have died or gone missing after avalanches buried a remote village in the Gurez valley this week.",
-    "regiao": "Índia e Sul da Ásia",
-    "regioes": [
-     "Índia e Sul da Ásia"
-    ],
-    "tipo": "crise",
-    "ruido": false,
-    "n_veiculos": 7,
-    "veiculos": [
-     "ABC News",
-     "Al Jazeera",
-     "France 24",
-     "La Nación (Argentina)",
-     "NPR",
-     "New York Times",
-     "South China Morning Post"
-    ],
-    "locais": 3,
-    "nota": 28.32,
-    "links": [
-     {
-      "veiculo": "NPR",
-      "titulo": "Avalanches kill dozens in the Indian Himalayas",
-      "link": "https://www.npr.org/2027/01/01/nx-s1-6097335/avalanches-kill-dozens-in-the-indian-himalayas"
-     },
-     {
-      "veiculo": "France 24",
-      "titulo": "At least 72 dead in Indian Kashmir after Himalayan avalanche goes undetected for days",
-      "link": "https://www.france24.com/en/asia-pacific/20270101-at-least-72-dead-in-indian-kashmir-after-himalayan-avalanche-goes-undetected-for-days"
-     },
-     {
-      "veiculo": "New York Times",
-      "titulo": "Before Deadly Kashmir Avalanche, Villagers Warned of Danger Above Them",
-      "link": "https://www.nytimes.com/2027/01/01/world/asia/kashmir-avalanche-india-rescue.html"
-     },
-     {
-      "veiculo": "ABC News",
-      "titulo": "Rescuers search for survivors after avalanche in Himalayan Kashmir goes undetected for 4 days",
-      "link": "https://abcnews.com/International/wireStory/rescuers-search-survivors-after-avalanche-buries-village-kashmir-139295534"
-     },
-     {
-      "veiculo": "France 24",
-      "titulo": "Avalache in Indian Kashmir buries Himalaya village",
-      "link": "https://www.france24.com/en/avalache-in-indian-kashmir-buries-himalaya-village"
-     },
-     {
-      "veiculo": "Al Jazeera",
-      "titulo": "Rescues continue as 72 die in two avalanches in Indian-administered Kashmir",
-      "link": "https://www.aljazeera.com/news/2027/1/1/rescues-continue-as-72-die-in-two-avalanches-in-indian-administered-kashmir?traffic_source=rss"
-     },
-     {
-      "veiculo": "South China Morning Post",
-      "titulo": "Rescuers search for avalanche survivors in Kashmir where dozens are feared dead",
-      "link": "https://www.scmp.com/news/asia/south-asia/article/3380034/rescuers-search-avalanche-survivors-kashmir-where-dozens-are-feared-dead"
-     },
-     {
-      "veiculo": "La Nación (Argentina)",
-      "titulo": "Al menos 72 muertos en una avalancha que sepultó una aldea aislada en los Himalayas",
-      "link": "https://www.lanacion.com.ar/el-mundo/al-menos-72-muertos-en-una-avalancha-que-sepulto-una-aldea-aislada-en-los-himalayas-nid01012027/"
-     }
-    ]
-   },
    {
     "titulo": "Israeli strikes across Gaza kill 18 Palestinians, including child, as attacks continue on New Year's Day",
     "resumo": "New Year’s Day marked the most deadly day in Gaza since PM Gadi Eisenkot succeeded Benjamin Netanyahu. His coalition, backed by Israel’s Arab-led Joint List party, has vowed to hold officials, who ran on a ticket of ending violence in the enclave, to account.",
@@ -134,56 +70,121 @@
     ]
    },
    {
-    "titulo": "See how the world celebrated to welcome in 2027",
-    "resumo": "From fireworks to drone shows and New Year’s Day swims, here’s how people around the world began 2027.",
+    "titulo": "Avalanches kill dozens in the Indian Himalayas",
+    "resumo": "Dozens of people have died or gone missing after avalanches buried a remote village in the Gurez valley this week.",
     "regiao": "Índia e Sul da Ásia",
     "regioes": [
-     "Índia e Sul da Ásia",
-     "Europa central (grandes)"
+     "Índia e Sul da Ásia"
     ],
-    "tipo": "geral",
+    "tipo": "crise",
     "ruido": false,
     "n_veiculos": 6,
     "veiculos": [
-     "BBC",
-     "Dawn (Paquistão)",
-     "NBC News",
-     "New York Times",
-     "The Hindu",
-     "Washington Post"
+     "ABC News",
+     "Al Jazeera",
+     "France 24",
+     "La Nación (Argentina)",
+     "NPR",
+     "South China Morning Post"
     ],
-    "locais": 2,
-    "nota": 23.46,
+    "locais": 3,
+    "nota": 25.31,
     "links": [
      {
-      "veiculo": "Washington Post",
-      "titulo": "See how the world celebrated to welcome in 2027",
-      "link": "https://www.washingtonpost.com/world/2027/01/01/see-how-world-celebrated-welcome-2027/"
+      "veiculo": "NPR",
+      "titulo": "Avalanches kill dozens in the Indian Himalayas",
+      "link": "https://www.npr.org/2027/01/01/nx-s1-6097335/avalanches-kill-dozens-in-the-indian-himalayas"
      },
      {
-      "veiculo": "NBC News",
-      "titulo": "Watch New Year’s 2027 celebrations from around the world in 3 minutes",
-      "link": "https://www.nbcnews.com/video/watch-new-year-s-2027-celebrations-from-around-the-world-in-3-minutes-276160581656"
+      "veiculo": "France 24",
+      "titulo": "At least 72 dead in Indian Kashmir after Himalayan avalanche goes undetected for days",
+      "link": "https://www.france24.com/en/asia-pacific/20270101-at-least-72-dead-in-indian-kashmir-after-himalayan-avalanche-goes-undetected-for-days"
+     },
+     {
+      "veiculo": "ABC News",
+      "titulo": "Rescuers search for survivors after avalanche in Himalayan Kashmir goes undetected for 4 days",
+      "link": "https://abcnews.com/International/wireStory/rescuers-search-survivors-after-avalanche-buries-village-kashmir-139295534"
+     },
+     {
+      "veiculo": "France 24",
+      "titulo": "Avalache in Indian Kashmir buries Himalaya village",
+      "link": "https://www.france24.com/en/avalache-in-indian-kashmir-buries-himalaya-village"
+     },
+     {
+      "veiculo": "Al Jazeera",
+      "titulo": "Rescues continue as 72 die in two avalanches in Indian-administered Kashmir",
+      "link": "https://www.aljazeera.com/news/2027/1/1/rescues-continue-as-72-die-in-two-avalanches-in-indian-administered-kashmir?traffic_source=rss"
+     },
+     {
+      "veiculo": "South China Morning Post",
+      "titulo": "Rescuers search for avalanche survivors in Kashmir where dozens are feared dead",
+      "link": "https://www.scmp.com/news/asia/south-asia/article/3380034/rescuers-search-avalanche-survivors-kashmir-where-dozens-are-feared-dead"
+     },
+     {
+      "veiculo": "La Nación (Argentina)",
+      "titulo": "Al menos 72 muertos en una avalancha que sepultó una aldea aislada en los Himalayas",
+      "link": "https://www.lanacion.com.ar/el-mundo/al-menos-72-muertos-en-una-avalancha-que-sepulto-una-aldea-aislada-en-los-himalayas-nid01012027/"
+     }
+    ]
+   },
+   {
+    "titulo": "Trump reignites trade war with Canada",
+    "resumo": "US President Donald Trump has hiked tariffs on Canadian passenger vehicles and auto parts, while Ottawa vowed to retaliate Read Full Article at RT.com",
+    "regiao": "Canadá",
+    "regioes": [
+     "Canadá",
+     "Estados Unidos",
+     "China e Leste da Ásia"
+    ],
+    "tipo": "crise",
+    "ruido": false,
+    "n_veiculos": 7,
+    "veiculos": [
+     "BBC",
+     "Financial Times",
+     "France 24",
+     "RT (estatal russa)",
+     "Sky News",
+     "The Guardian",
+     "Washington Post"
+    ],
+    "locais": 1,
+    "nota": 25.18,
+    "links": [
+     {
+      "veiculo": "RT (estatal russa)",
+      "titulo": "Trump reignites trade war with Canada",
+      "link": "https://rt-english.com/news/650894-trump-canada-trade-war/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
+     },
+     {
+      "veiculo": "Washington Post",
+      "titulo": "Trump to raise tariffs on Canadian cars and auto parts to 35 percent",
+      "link": "https://www.washingtonpost.com/business/2026/12/31/trump-raise-tariffs-canadian-cars-auto-parts-35-percent/"
+     },
+     {
+      "veiculo": "Sky News",
+      "titulo": "Trump reignites trade war by raising tariffs on Canadian cars and auto parts",
+      "link": "https://news.sky.com/story/donald-trump-reignites-trade-war-by-raising-tariffs-on-canadian-cars-and-auto-parts-13629038"
+     },
+     {
+      "veiculo": "France 24",
+      "titulo": "Trump escalates trade war with Canada over vehicle tariffs",
+      "link": "https://www.france24.com/en/trump-escalates-trade-war-with-canada-over-vehicle-tariffs"
+     },
+     {
+      "veiculo": "The Guardian",
+      "titulo": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+      "link": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts"
      },
      {
       "veiculo": "BBC World",
-      "titulo": "In pictures: World rings in new year with spectacular celebrations",
-      "link": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss"
+      "titulo": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
      },
      {
-      "veiculo": "Dawn (Paquistão)",
-      "titulo": "In pictures: How people around the world welcomed 2027",
-      "link": "https://www.dawn.com/news/2055204/in-pictures-how-people-around-the-world-welcomed-2027"
-     },
-     {
-      "veiculo": "The Hindu",
-      "titulo": "New Year celebrations Highlights: World welcomes 2027 with hopes and reflection",
-      "link": "https://www.thehindu.com/news/international/new-year-celebrations-across-world-2027/article71876204.ece"
-     },
-     {
-      "veiculo": "New York Times",
-      "titulo": "New Year’s 2027: Celebrations Around the World",
-      "link": "https://www.nytimes.com/2026/12/31/world/new-years-2027-celebrations-photos.html"
+      "veiculo": "Financial Times",
+      "titulo": "Trump to hit Canadian cars with 35% tariff in escalation of trade war",
+      "link": "https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063?syn-25a6b1a6=1"
      }
     ]
    }
@@ -207,7 +208,7 @@
      "ONU News"
     ],
     "locais": 1,
-    "nota": 13.29,
+    "nota": 13.28,
     "links": [
      {
       "veiculo": "ONU News África",
@@ -282,69 +283,75 @@
     ]
    },
    {
-    "titulo": "Central Africa: 'Humanitarian Pause' in DR Congo Expected to Aid Relief Efforts But Miss Some Ebola Areas",
-    "resumo": "[allAfrica] A one-month humanitarian pause took effect late Thursday in parts of North and South Kivu provinces in the Democratic Republic of the Congo. The ceasefire follows an agreement between the DR Congo government in Kinshasa and a coalition of rebel groups known as the Front for the Refoundation of the Nation (FRN), headed by former Congolese President Joseph Kabila.",
+    "titulo": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
+    "resumo": "Agreement covers areas of country’s east where conflict has made it harder to contain deadly outbreak of Ebola The Democratic Republic of the Congo government and rebel groups have agreed to a one-month ceasefire in the country’s east, where conflict has made it harder to contain an outbreak of Ebola. The ceasefire, described as a “humanitarian pause”, between the government and the Front for the ",
     "regiao": "África",
     "regioes": [
      "África"
     ],
-    "tipo": "desenvolvimento",
+    "tipo": "crise",
     "ruido": false,
-    "n_veiculos": 1,
+    "n_veiculos": 3,
     "veiculos": [
-     "AllAfrica"
+     "AllAfrica",
+     "France 24",
+     "The Guardian"
     ],
-    "locais": 1,
-    "nota": 7.47,
+    "locais": 2,
+    "nota": 14.84,
     "links": [
      {
+      "veiculo": "The Guardian",
+      "titulo": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
+      "link": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups"
+     },
+     {
+      "veiculo": "France 24",
+      "titulo": "DR Congo and rebel alliance agree to month-long ceasefire",
+      "link": "https://www.france24.com/en/tv-shows/eye-on-africa/20270101-dr-congo-and-rebel-alliance-agree-to-month-long-ceasefire"
+     },
+     {
       "veiculo": "AllAfrica",
-      "titulo": "Central Africa: 'Humanitarian Pause' in DR Congo Expected to Aid Relief Efforts But Miss Some Ebola Areas",
-      "link": "https://allafrica.com/stories/202701020001.html"
+      "titulo": "Congo-Kinshasa: DR Congo and Kabila's Rebels Begin Month of Truce After Fighting in East",
+      "link": "https://allafrica.com/stories/202701010195.html"
      }
     ]
    }
   ],
   "america_do_sul": [
    {
-    "titulo": "Colômbia bombardeia grupo paramilitar no primeiro dia de 2027",
-    "resumo": "Ofensiva ordenada pelo presidente Abelardo de la Espriella atinge grupo armado no norte do país. Governo relata cerca de 29 mortos, em meio a críticas pelo risco de atingir menores de idade.",
+    "titulo": "Bombardeio militar contra grupo narcotraficante deixa 29 mortos na Colômbia",
+    "resumo": "Um bombardeio militar contra um grupo de narcotraficantes no norte da Colômbia deixou pelo menos 29 mortos nesta sexta-feira (1º), segundo um balanço preliminar divulgado pelo presidente Abelardo de La Espriella. O líder de direita enfrenta a pior onda de violência no país em uma década, com frequentes ataques contra as forças de segurança e civis, realizados por guerrilhas e organizações de narco",
     "regiao": "América do Sul",
     "regioes": [
      "América do Sul"
     ],
     "tipo": "crise",
     "ruido": false,
-    "n_veiculos": 5,
+    "n_veiculos": 4,
     "veiculos": [
-     "Deutsche Welle",
      "Europa Press",
      "La Nación (Argentina)",
      "La Tercera (Chile)",
      "g1 Mundo"
     ],
     "locais": 3,
-    "nota": 22.12,
+    "nota": 18.41,
     "links": [
-     {
-      "veiculo": "DW Brasil",
-      "titulo": "Colômbia bombardeia grupo paramilitar no primeiro dia de 2027",
-      "link": "https://www.dw.com/pt-br/colômbia-bombardeia-grupo-paramilitar-no-primeiro-dia-de-2027/a-80333175?maca=bra-rss-br-all-1030-rdf"
-     },
      {
       "veiculo": "g1 Mundo",
       "titulo": "Bombardeio militar contra grupo narcotraficante deixa 29 mortos na Colômbia",
       "link": "https://g1.globo.com/mundo/noticia/2027/01/01/bombardeio-militar-colombia.ghtml"
      },
      {
-      "veiculo": "La Nación (Argentina)",
-      "titulo": "Un bombardeo del Ejército deja 29 muertos de un grupo ilegal armado en Colombia",
-      "link": "https://www.lanacion.com.ar/el-mundo/un-bombardeo-del-ejercito-deja-29-muertos-de-un-grupo-ilegal-armado-en-colombia-nid01012027/"
-     },
-     {
       "veiculo": "Europa Press",
       "titulo": "Al menos 29 muertos en un bombardeo del Ejército en el norte de Colombia",
       "link": "https://www.europapress.es/internacional/noticia-menos-29-muertos-bombardeo-ejercito-norte-colombia-20270101231042.html"
+     },
+     {
+      "veiculo": "La Nación (Argentina)",
+      "titulo": "Un bombardeo del Ejército deja 29 muertos de un grupo ilegal armado en Colombia",
+      "link": "https://www.lanacion.com.ar/el-mundo/un-bombardeo-del-ejercito-deja-29-muertos-de-un-grupo-ilegal-armado-en-colombia-nid01012027/"
      },
      {
       "veiculo": "La Tercera (Chile)",
@@ -354,37 +361,44 @@
     ]
    },
    {
-    "titulo": "María Corina Machado convoca a una marcha el 23 de enero para exigir fecha de elecciones en Venezuela",
-    "resumo": "En un mensaje de Año Nuevo, la líder opositora dijo que “hay fuerzas oscuras” que quieren evitar que se defina el calendario electoral. Calificó a 2027 como el año de “nuestra liberación”.",
+    "titulo": "La explosión de un camión en Nueva York dejó ocho heridos: las autoridades investigan las causas",
+    "resumo": "La onda expansiva destrozó las ventanas de los edificios cercanos. La Policía detuvo a un hombre y aseguró que, en principio, fue un accidente.",
     "regiao": "América do Sul",
     "regioes": [
-     "América do Sul"
+     "América do Sul",
+     "México, América Central e Caribe"
     ],
     "tipo": "geral",
     "ruido": false,
-    "n_veiculos": 3,
+    "n_veiculos": 4,
     "veiculos": [
+     "ABC Color (Paraguai)",
      "La Tercera (Chile)",
-     "Observador (Portugal)",
+     "Latinus (México)",
      "Todo Noticias (Argentina)"
     ],
     "locais": 2,
-    "nota": 13.17,
+    "nota": 17.15,
     "links": [
      {
-      "veiculo": "La Tercera (Chile)",
-      "titulo": "María Corina Machado convoca a una marcha el 23 de enero para exigir fecha de elecciones en Venezuela",
-      "link": "https://www.latercera.com/mundo/noticia/maria-corina-machado-convoca-a-una-marcha-el-23-de-enero-para-exigir-fecha-de-elecciones-en-venezuela/"
-     },
-     {
-      "veiculo": "Observador (Portugal)",
-      "titulo": "María Corina Machado apela a manifestações na Venezuela",
-      "link": "https://observador.pt/2027/01/01/maria-corina-machado-apela-a-manifestacoes-na-venezuela-para-exigir-eleicoes-em-2027/"
-     },
-     {
       "veiculo": "Todo Noticias (Argentina)",
-      "titulo": "María Corina Machado convocó a una movilización internacional para exigir la fecha de las elecciones en Venezuela",
-      "link": "https://tn.com.ar/internacional/2027/01/01/maria-corina-machado-convoco-a-una-movilizacion-internacional-para-exigir-la-fecha-de-las-elecciones-en-venezuela/"
+      "titulo": "La explosión de un camión en Nueva York dejó ocho heridos: las autoridades investigan las causas",
+      "link": "https://tn.com.ar/internacional/2027/01/01/la-explosion-de-un-camion-en-nueva-york-causo-ocho-heridos-las-autoridades-investigan-las-causas/"
+     },
+     {
+      "veiculo": "Latinus (México)",
+      "titulo": "Explosión de camión en Nueva York que dejó ocho heridos habría sido provocada por un tanque de gas en una estufa improvisada",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b38522e681940f993ff4b8f55da83d0&url=https%3a%2f%2flatinus.us%2feu%2f2027%2f1%2f1%2ftanque-de-gas-en-estufa-improvisada-de-camion-posible-causa-de-explosion-en-ny-que-dejo-ocho-heridos-186876.html&c=12425729177883120926&mkt=es-mx"
+     },
+     {
+      "veiculo": "La Tercera (Chile)",
+      "titulo": "Autoridades indagan la explosión de un camión en Nueva York",
+      "link": "https://www.latercera.com/mundo/noticia/autoridades-indagan-la-explosion-de-un-camion-en-nueva-york/"
+     },
+     {
+      "veiculo": "ABC Color (Paraguai)",
+      "titulo": "Explosión de un camión de mudanza en Nueva York deja al menos ocho heridos",
+      "link": "https://www.abc.com.py/internacionales/2027/01/01/explosion-de-un-camion-de-mudanza-en-nueva-york-deja-al-menos-ocho-heridos/"
      }
     ]
    },
@@ -402,7 +416,7 @@
      "Clarín"
     ],
     "locais": 1,
-    "nota": 7.13,
+    "nota": 7.12,
     "links": [
      {
       "veiculo": "Clarín",
@@ -433,7 +447,7 @@
      "Sky News"
     ],
     "locais": 2,
-    "nota": 20.93,
+    "nota": 20.92,
     "links": [
      {
       "veiculo": "France 24",
@@ -484,7 +498,7 @@
      "Euronews"
     ],
     "locais": 1,
-    "nota": 11.64,
+    "nota": 11.63,
     "links": [
      {
       "veiculo": "BBC World",
@@ -518,7 +532,7 @@
      "ONU News"
     ],
     "locais": 2,
-    "nota": 11.5,
+    "nota": 11.49,
     "links": [
      {
       "veiculo": "ONU News",
@@ -537,6 +551,41 @@
  "por_regiao": {
   "África": [
    {
+    "titulo": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
+    "resumo": "Agreement covers areas of country’s east where conflict has made it harder to contain deadly outbreak of Ebola The Democratic Republic of the Congo government and rebel groups have agreed to a one-month ceasefire in the country’s east, where conflict has made it harder to contain an outbreak of Ebola. The ceasefire, described as a “humanitarian pause”, between the government and the Front for the ",
+    "regiao": "África",
+    "regioes": [
+     "África"
+    ],
+    "tipo": "crise",
+    "ruido": false,
+    "n_veiculos": 3,
+    "veiculos": [
+     "AllAfrica",
+     "France 24",
+     "The Guardian"
+    ],
+    "locais": 2,
+    "nota": 14.84,
+    "links": [
+     {
+      "veiculo": "The Guardian",
+      "titulo": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
+      "link": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups"
+     },
+     {
+      "veiculo": "France 24",
+      "titulo": "DR Congo and rebel alliance agree to month-long ceasefire",
+      "link": "https://www.france24.com/en/tv-shows/eye-on-africa/20270101-dr-congo-and-rebel-alliance-agree-to-month-long-ceasefire"
+     },
+     {
+      "veiculo": "AllAfrica",
+      "titulo": "Congo-Kinshasa: DR Congo and Kabila's Rebels Begin Month of Truce After Fighting in East",
+      "link": "https://allafrica.com/stories/202701010195.html"
+     }
+    ]
+   },
+   {
     "titulo": "Ebola outbreak surpasses 14,000 cases and 7,000 deaths in DR Congo",
     "resumo": "More than 14,000 confirmed Ebola cases and 7,184 deaths have been recorded across eight provinces of the Democratic Republic of the Congo (DRC) since the latest outbreak of the virus according to the Congolese health authorities.",
     "regiao": "África",
@@ -554,7 +603,7 @@
      "ONU News"
     ],
     "locais": 1,
-    "nota": 13.29,
+    "nota": 13.28,
     "links": [
      {
       "veiculo": "ONU News África",
@@ -614,7 +663,7 @@
      "RFI"
     ],
     "locais": 1,
-    "nota": 13.15,
+    "nota": 13.14,
     "links": [
      {
       "veiculo": "RFI Afrique",
@@ -650,7 +699,7 @@
      "Notes from Poland"
     ],
     "locais": 2,
-    "nota": 11.7,
+    "nota": 11.69,
     "links": [
      {
       "veiculo": "Notes from Poland",
@@ -679,7 +728,7 @@
      "RFI"
     ],
     "locais": 1,
-    "nota": 10.38,
+    "nota": 10.37,
     "links": [
      {
       "veiculo": "RFI Afrique",
@@ -695,35 +744,6 @@
       "veiculo": "RFI Afrique",
       "titulo": "À la Une: Une trêve pour commencer l’année dans l'est de la RDC",
       "link": "https://www.rfi.fr/fr/podcasts/revue-de-presse-afrique/20270101-%C3%A0-la-une-une-tr%C3%AAve-pour-commencer-l-ann%C3%A9e-dans-l-est-de-la-rdc"
-     }
-    ]
-   },
-   {
-    "titulo": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
-    "resumo": "Agreement covers areas of country’s east where conflict has made it harder to contain deadly outbreak of Ebola The Democratic Republic of the Congo government and rebel groups have agreed to a one-month ceasefire in the country’s east, where conflict has made it harder to contain an outbreak of Ebola. The ceasefire, described as a “humanitarian pause”, between the government and the Front for the ",
-    "regiao": "África",
-    "regioes": [
-     "África"
-    ],
-    "tipo": "crise",
-    "ruido": false,
-    "n_veiculos": 2,
-    "veiculos": [
-     "France 24",
-     "The Guardian"
-    ],
-    "locais": 1,
-    "nota": 10.35,
-    "links": [
-     {
-      "veiculo": "The Guardian",
-      "titulo": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
-      "link": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups"
-     },
-     {
-      "veiculo": "France 24",
-      "titulo": "DR Congo and rebel alliance agree to month-long ceasefire",
-      "link": "https://www.france24.com/en/tv-shows/eye-on-africa/20270101-dr-congo-and-rebel-alliance-agree-to-month-long-ceasefire"
      }
     ]
    },
@@ -744,7 +764,7 @@
      "AllAfrica"
     ],
     "locais": 1,
-    "nota": 10.35,
+    "nota": 10.34,
     "links": [
      {
       "veiculo": "Africanews",
@@ -774,35 +794,6 @@
     ]
    },
    {
-    "titulo": "La ONU celebra la pausa humanitaria acordada por el Gobierno de RDC y el FRN",
-    "resumo": "La secretaria general de la ONU en funciones, Catherine Pollard, ha expresado este viernes su satisfacción por el acuerdo alcanzado por el Gobierno de República Democrática del Congo (RDC) y la coalición rebelde Frente Refundación de la Nación (FRN), encabezada por el expresidente Joseph Kabila e integrada por el M23, para establecer una pausa humanitaria de un mes, vigente desde el 31 de diciembr",
-    "regiao": "África",
-    "regioes": [
-     "África"
-    ],
-    "tipo": "crise",
-    "ruido": false,
-    "n_veiculos": 2,
-    "veiculos": [
-     "ABC Color (Paraguai)",
-     "Europa Press"
-    ],
-    "locais": 2,
-    "nota": 9.96,
-    "links": [
-     {
-      "veiculo": "Europa Press",
-      "titulo": "La ONU celebra la pausa humanitaria acordada por el Gobierno de RDC y el FRN",
-      "link": "https://www.europapress.es/internacional/noticia-onu-celebra-pausa-humanitaria-acordada-gobierno-rdc-frn-20270101224653.html"
-     },
-     {
-      "veiculo": "ABC Color (Paraguai)",
-      "titulo": "La ONU celebra la pausa humanitaria en la RDC y pide respetar el cese de hostilidades",
-      "link": "https://www.abc.com.py/internacionales/2027/01/01/la-onu-celebra-la-pausa-humanitaria-en-la-rdc-y-pide-respetar-el-cese-de-hostilidades/"
-     }
-    ]
-   },
-   {
     "titulo": "Plane Crash: Gov Lawal commiserates with XEjet over of crew members",
     "resumo": "Zamfara State Governor Dauda Lawal has expressed his heartfelt condolences to XEJet’s management and staff, as well as the families of the four crew members who died in a plane crash. The crash occurred on Monday, December 28, 2026, in Imo State and involved an Embraer 145 aircraft registered as 5N-BZN. In a condolence message […]",
     "regiao": "África",
@@ -817,7 +808,7 @@
      "Daily Trust (Nigéria)"
     ],
     "locais": 1,
-    "nota": 9.88,
+    "nota": 9.87,
     "links": [
      {
       "veiculo": "Daily Trust (Nigéria)",
@@ -842,6 +833,35 @@
     ]
    },
    {
+    "titulo": "La ONU celebra la pausa humanitaria acordada por el Gobierno de RDC y el FRN",
+    "resumo": "La secretaria general de la ONU en funciones, Catherine Pollard, ha expresado este viernes su satisfacción por el acuerdo alcanzado por el Gobierno de República Democrática del Congo (RDC) y la coalición rebelde Frente Refundación de la Nación (FRN), encabezada por el expresidente Joseph Kabila e integrada por el M23, para establecer una pausa humanitaria de un mes, vigente desde el 31 de diciembr",
+    "regiao": "África",
+    "regioes": [
+     "África"
+    ],
+    "tipo": "crise",
+    "ruido": false,
+    "n_veiculos": 2,
+    "veiculos": [
+     "ABC Color (Paraguai)",
+     "Europa Press"
+    ],
+    "locais": 2,
+    "nota": 9.85,
+    "links": [
+     {
+      "veiculo": "Europa Press",
+      "titulo": "La ONU celebra la pausa humanitaria acordada por el Gobierno de RDC y el FRN",
+      "link": "https://www.europapress.es/internacional/noticia-onu-celebra-pausa-humanitaria-acordada-gobierno-rdc-frn-20270101224653.html"
+     },
+     {
+      "veiculo": "ABC Color (Paraguai)",
+      "titulo": "La ONU celebra la pausa humanitaria en la RDC y pide respetar el cese de hostilidades",
+      "link": "https://www.abc.com.py/internacionales/2027/01/01/la-onu-celebra-la-pausa-humanitaria-en-la-rdc-y-pide-respetar-el-cese-de-hostilidades/"
+     }
+    ]
+   },
+   {
     "titulo": "South Africa: Trump Cuts Rwanda, South Africa From Duty-Free Trade Pact",
     "resumo": "[allAfrica] U.S. President Donald Trump has signed an order removing South Africa and Rwanda from the African Growth and Opportunity Act (AGOA), ending their duty-free access to the US market from 1 January 2027.",
     "regiao": "África",
@@ -858,7 +878,7 @@
      "MyJoyOnline (Gana)"
     ],
     "locais": 1,
-    "nota": 9.72,
+    "nota": 9.71,
     "links": [
      {
       "veiculo": "AllAfrica Negócios",
@@ -912,7 +932,7 @@
      "TechCabal"
     ],
     "locais": 1,
-    "nota": 9.65,
+    "nota": 9.64,
     "links": [
      {
       "veiculo": "TechCabal",
@@ -929,39 +949,28 @@
   ],
   "América do Sul": [
    {
-    "titulo": "Colômbia bombardeia grupo paramilitar no primeiro dia de 2027",
-    "resumo": "Ofensiva ordenada pelo presidente Abelardo de la Espriella atinge grupo armado no norte do país. Governo relata cerca de 29 mortos, em meio a críticas pelo risco de atingir menores de idade.",
+    "titulo": "Bombardeio militar contra grupo narcotraficante deixa 29 mortos na Colômbia",
+    "resumo": "Um bombardeio militar contra um grupo de narcotraficantes no norte da Colômbia deixou pelo menos 29 mortos nesta sexta-feira (1º), segundo um balanço preliminar divulgado pelo presidente Abelardo de La Espriella. O líder de direita enfrenta a pior onda de violência no país em uma década, com frequentes ataques contra as forças de segurança e civis, realizados por guerrilhas e organizações de narco",
     "regiao": "América do Sul",
     "regioes": [
      "América do Sul"
     ],
     "tipo": "crise",
     "ruido": false,
-    "n_veiculos": 5,
+    "n_veiculos": 4,
     "veiculos": [
-     "Deutsche Welle",
      "Europa Press",
      "La Nación (Argentina)",
      "La Tercera (Chile)",
      "g1 Mundo"
     ],
     "locais": 3,
-    "nota": 22.12,
+    "nota": 18.41,
     "links": [
-     {
-      "veiculo": "DW Brasil",
-      "titulo": "Colômbia bombardeia grupo paramilitar no primeiro dia de 2027",
-      "link": "https://www.dw.com/pt-br/colômbia-bombardeia-grupo-paramilitar-no-primeiro-dia-de-2027/a-80333175?maca=bra-rss-br-all-1030-rdf"
-     },
      {
       "veiculo": "g1 Mundo",
       "titulo": "Bombardeio militar contra grupo narcotraficante deixa 29 mortos na Colômbia",
       "link": "https://g1.globo.com/mundo/noticia/2027/01/01/bombardeio-militar-colombia.ghtml"
-     },
-     {
-      "veiculo": "La Nación (Argentina)",
-      "titulo": "Un bombardeo del Ejército deja 29 muertos de un grupo ilegal armado en Colombia",
-      "link": "https://www.lanacion.com.ar/el-mundo/un-bombardeo-del-ejercito-deja-29-muertos-de-un-grupo-ilegal-armado-en-colombia-nid01012027/"
      },
      {
       "veiculo": "Europa Press",
@@ -969,9 +978,56 @@
       "link": "https://www.europapress.es/internacional/noticia-menos-29-muertos-bombardeo-ejercito-norte-colombia-20270101231042.html"
      },
      {
+      "veiculo": "La Nación (Argentina)",
+      "titulo": "Un bombardeo del Ejército deja 29 muertos de un grupo ilegal armado en Colombia",
+      "link": "https://www.lanacion.com.ar/el-mundo/un-bombardeo-del-ejercito-deja-29-muertos-de-un-grupo-ilegal-armado-en-colombia-nid01012027/"
+     },
+     {
       "veiculo": "La Tercera (Chile)",
       "titulo": "Colombia reporta 29 muertos tras ofensiva militar contra grupo narcotraficante en el norte del país",
       "link": "https://www.latercera.com/mundo/noticia/colombia-reporta-29-muertos-tras-ofensiva-militar-contra-grupo-narcotraficante-en-el-norte-del-pais/"
+     }
+    ]
+   },
+   {
+    "titulo": "La explosión de un camión en Nueva York dejó ocho heridos: las autoridades investigan las causas",
+    "resumo": "La onda expansiva destrozó las ventanas de los edificios cercanos. La Policía detuvo a un hombre y aseguró que, en principio, fue un accidente.",
+    "regiao": "América do Sul",
+    "regioes": [
+     "América do Sul",
+     "México, América Central e Caribe"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 4,
+    "veiculos": [
+     "ABC Color (Paraguai)",
+     "La Tercera (Chile)",
+     "Latinus (México)",
+     "Todo Noticias (Argentina)"
+    ],
+    "locais": 2,
+    "nota": 17.15,
+    "links": [
+     {
+      "veiculo": "Todo Noticias (Argentina)",
+      "titulo": "La explosión de un camión en Nueva York dejó ocho heridos: las autoridades investigan las causas",
+      "link": "https://tn.com.ar/internacional/2027/01/01/la-explosion-de-un-camion-en-nueva-york-causo-ocho-heridos-las-autoridades-investigan-las-causas/"
+     },
+     {
+      "veiculo": "Latinus (México)",
+      "titulo": "Explosión de camión en Nueva York que dejó ocho heridos habría sido provocada por un tanque de gas en una estufa improvisada",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b38522e681940f993ff4b8f55da83d0&url=https%3a%2f%2flatinus.us%2feu%2f2027%2f1%2f1%2ftanque-de-gas-en-estufa-improvisada-de-camion-posible-causa-de-explosion-en-ny-que-dejo-ocho-heridos-186876.html&c=12425729177883120926&mkt=es-mx"
+     },
+     {
+      "veiculo": "La Tercera (Chile)",
+      "titulo": "Autoridades indagan la explosión de un camión en Nueva York",
+      "link": "https://www.latercera.com/mundo/noticia/autoridades-indagan-la-explosion-de-un-camion-en-nueva-york/"
+     },
+     {
+      "veiculo": "ABC Color (Paraguai)",
+      "titulo": "Explosión de un camión de mudanza en Nueva York deja al menos ocho heridos",
+      "link": "https://www.abc.com.py/internacionales/2027/01/01/explosion-de-un-camion-de-mudanza-en-nueva-york-deja-al-menos-ocho-heridos/"
      }
     ]
    },
@@ -991,7 +1047,7 @@
      "Todo Noticias (Argentina)"
     ],
     "locais": 2,
-    "nota": 13.17,
+    "nota": 13.06,
     "links": [
      {
       "veiculo": "La Tercera (Chile)",
@@ -1028,7 +1084,7 @@
      "Todo Noticias (Argentina)"
     ],
     "locais": 1,
-    "nota": 13.09,
+    "nota": 12.98,
     "links": [
      {
       "veiculo": "Todo Noticias (Argentina)",
@@ -1036,49 +1092,14 @@
       "link": "https://tn.com.ar/politica/2027/01/01/el-gobierno-recomendo-evitar-viajes-a-medio-oriente-y-difundio-telefonos-de-emergencia-para-los-argentinos-en-la-region/"
      },
      {
-      "veiculo": "Infobae",
-      "titulo": "Tensión en Medio Oriente: Cancillería les pidió a los argentinos evitar viajes y extremar las precauciones en la región",
-      "link": "https://www.infobae.com/politica/2027/01/02/tension-en-medio-oriente-cancilleria-les-pidio-a-los-argentinos-evitar-viajes-y-extremar-las-precauciones-en-la-region/"
-     },
-     {
       "veiculo": "La Nación (Argentina)",
       "titulo": "El Mundial de básquetbol tendrá el regreso de Argentina y se jugará en Medio Oriente por primera vez en la historia",
       "link": "https://www.lanacion.com.ar/deportes/basquetbol/el-mundial-de-basquetbol-tendra-el-regreso-de-argentina-y-se-jugara-en-medio-oriente-por-primera-vez-nid01012027/"
-     }
-    ]
-   },
-   {
-    "titulo": "La explosión de un camión en Nueva York dejó ocho heridos: las autoridades investigan las causas",
-    "resumo": "La onda expansiva destrozó las ventanas de los edificios cercanos. La Policía detuvo a un hombre y aseguró que, en principio, fue un accidente.",
-    "regiao": "América do Sul",
-    "regioes": [
-     "América do Sul"
-    ],
-    "tipo": "geral",
-    "ruido": false,
-    "n_veiculos": 3,
-    "veiculos": [
-     "ABC Color (Paraguai)",
-     "La Tercera (Chile)",
-     "Todo Noticias (Argentina)"
-    ],
-    "locais": 1,
-    "nota": 12.76,
-    "links": [
-     {
-      "veiculo": "Todo Noticias (Argentina)",
-      "titulo": "La explosión de un camión en Nueva York dejó ocho heridos: las autoridades investigan las causas",
-      "link": "https://tn.com.ar/internacional/2027/01/01/la-explosion-de-un-camion-en-nueva-york-causo-ocho-heridos-las-autoridades-investigan-las-causas/"
      },
      {
-      "veiculo": "La Tercera (Chile)",
-      "titulo": "Autoridades indagan la explosión de un camión en Nueva York",
-      "link": "https://www.latercera.com/mundo/noticia/autoridades-indagan-la-explosion-de-un-camion-en-nueva-york/"
-     },
-     {
-      "veiculo": "ABC Color (Paraguai)",
-      "titulo": "Explosión de un camión de mudanza en Nueva York deja al menos ocho heridos",
-      "link": "https://www.abc.com.py/internacionales/2027/01/01/explosion-de-un-camion-de-mudanza-en-nueva-york-deja-al-menos-ocho-heridos/"
+      "veiculo": "Infobae",
+      "titulo": "Tensión en Medio Oriente: Cancillería les pidió a los argentinos evitar viajes y extremar las precauciones en la región",
+      "link": "https://www.infobae.com/politica/2027/01/02/tension-en-medio-oriente-cancilleria-les-pidio-a-los-argentinos-evitar-viajes-y-extremar-las-precauciones-en-la-region/"
      }
     ]
    },
@@ -1097,7 +1118,7 @@
      "El País"
     ],
     "locais": 1,
-    "nota": 9.93,
+    "nota": 9.92,
     "links": [
      {
       "veiculo": "BBC Mundo",
@@ -1156,7 +1177,7 @@
      "Infobae"
     ],
     "locais": 1,
-    "nota": 9.47,
+    "nota": 9.16,
     "links": [
      {
       "veiculo": "ABC Color (Paraguai)",
@@ -1185,7 +1206,7 @@
      "Infobae"
     ],
     "locais": 1,
-    "nota": 9.27,
+    "nota": 8.96,
     "links": [
      {
       "veiculo": "ABC Color (Paraguai)",
@@ -1205,35 +1226,6 @@
     ]
    },
    {
-    "titulo": "Muere António Damásio, neurocientífico portugués y premio Príncipe de Asturias, a los 82 años",
-    "resumo": "El investigador, autor de ‘El error de Descartes’, destacó por sus estudios sobre el papel de las emociones en la toma de decisiones de los humanos",
-    "regiao": "América do Sul",
-    "regioes": [
-     "América do Sul"
-    ],
-    "tipo": "geral",
-    "ruido": false,
-    "n_veiculos": 2,
-    "veiculos": [
-     "El País",
-     "Infobae"
-    ],
-    "locais": 1,
-    "nota": 8.56,
-    "links": [
-     {
-      "veiculo": "El País América",
-      "titulo": "Muere António Damásio, neurocientífico portugués y premio Príncipe de Asturias, a los 82 años",
-      "link": "https://elpais.com/ciencia/2027-01-01/muere-antonio-damasio-neurocientifico-portugues-y-premio-principe-de-asturias-a-los-82-anos.html"
-     },
-     {
-      "veiculo": "Infobae",
-      "titulo": "Murió a los 82 años António Damásio, el neurocientífico que explicó por qué las emociones son clave para tomar decisiones",
-      "link": "https://www.infobae.com/america/ciencia-america/2027/01/01/murio-a-los-82-anos-antonio-damasio-el-neurocientifico-que-explico-por-que-las-emociones-son-clave-para-tomar-decisiones/"
-     }
-    ]
-   },
-   {
     "titulo": "Una alcaldesa electa en Perú muere horas antes de asumir el cargo",
     "resumo": "",
     "regiao": "América do Sul",
@@ -1248,7 +1240,7 @@
      "Infobae"
     ],
     "locais": 1,
-    "nota": 8.47,
+    "nota": 8.46,
     "links": [
      {
       "veiculo": "ABC Color (Paraguai)",
@@ -1259,6 +1251,35 @@
       "veiculo": "Infobae",
       "titulo": "Fallece alcaldesa electa a pocas horas de asumir el cargo: iba a dirigir el distrito de Sumbilca, en Huaral",
       "link": "https://www.infobae.com/peru/2027/01/01/fallece-alcaldesa-electa-a-pocas-horas-de-asumir-el-cargo-iba-a-dirigir-el-distrito-de-sumbilca-en-huaral/"
+     }
+    ]
+   },
+   {
+    "titulo": "Maduro was set to remove Delcy Rodríguez two days after the attack that ousted him",
+    "resumo": "The now-interim president had been considering resigning. The US raid on Caracas on January 3 derailed the autocrat’s plans",
+    "regiao": "América do Sul",
+    "regioes": [
+     "América do Sul",
+     "Estados Unidos"
+    ],
+    "tipo": "crise",
+    "ruido": false,
+    "n_veiculos": 1,
+    "veiculos": [
+     "El País"
+    ],
+    "locais": 2,
+    "nota": 8.29,
+    "links": [
+     {
+      "veiculo": "El País em inglês",
+      "titulo": "Maduro was set to remove Delcy Rodríguez two days after the attack that ousted him",
+      "link": "https://english.elpais.com/international/2027-01-01/maduro-was-set-to-remove-delcy-rodriguez-two-days-after-the-attack-that-ousted-him.html"
+     },
+     {
+      "veiculo": "El País América",
+      "titulo": "Maduro iba a destituir a Delcy Rodríguez dos días después del ataque que lo sacó del poder",
+      "link": "https://elpais.com/america/2026-12-31/maduro-iba-a-destituir-a-delcy-rodriguez-dos-dias-despues-del-ataque-que-lo-saco-del-poder.html"
      }
     ]
    }
@@ -1284,7 +1305,7 @@
      "g1 Mundo"
     ],
     "locais": 2,
-    "nota": 22.77,
+    "nota": 22.76,
     "links": [
      {
       "veiculo": "BBC News Brasil",
@@ -1336,7 +1357,7 @@
      "The Guardian"
     ],
     "locais": 1,
-    "nota": 12.41,
+    "nota": 12.4,
     "links": [
      {
       "veiculo": "The Guardian",
@@ -1371,7 +1392,7 @@
      "Yonhap (Coreia do Sul)"
     ],
     "locais": 2,
-    "nota": 11.88,
+    "nota": 11.87,
     "links": [
      {
       "veiculo": "Haitian Times",
@@ -1402,7 +1423,7 @@
      "Radio Free Europe"
     ],
     "locais": 2,
-    "nota": 11.72,
+    "nota": 11.71,
     "links": [
      {
       "veiculo": "Radio Free Europe",
@@ -1413,36 +1434,6 @@
       "veiculo": "Al Jazeera",
       "titulo": "Cuba relying on China to develop drones, US intel assessment claims",
       "link": "https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "titulo": "Cuba admite que fabricaba drones en la base atacada por EE UU, pero solo de carácter “defensivo”",
-    "resumo": "Las autoridades informan que 16 bombas destruyeron completamente el complejo militar",
-    "regiao": "México, América Central e Caribe",
-    "regioes": [
-     "México, América Central e Caribe",
-     "Estados Unidos"
-    ],
-    "tipo": "crise",
-    "ruido": false,
-    "n_veiculos": 2,
-    "veiculos": [
-     "El País",
-     "La Tercera (Chile)"
-    ],
-    "locais": 2,
-    "nota": 11.61,
-    "links": [
-     {
-      "veiculo": "El País",
-      "titulo": "Cuba admite que fabricaba drones en la base atacada por EE UU, pero solo de carácter “defensivo”",
-      "link": "https://elpais.com/america/2027-01-01/cuba-admite-que-fabricaba-drones-en-la-base-atacada-por-ee-uu-pero-solo-de-caracter-defensivo.html"
-     },
-     {
-      "veiculo": "La Tercera (Chile)",
-      "titulo": "Cuba admite que fabricaba drones en la instalación militar bombardeada por EE.UU., pero que eran estrictamente de carácter “defensivo”",
-      "link": "https://www.latercera.com/mundo/noticia/cuba-admite-que-los-drones-fabricados-en-la-instalacion-militar-bombardeada-por-eeuu-eran-estrictamente-de-caracter-defensivo/"
      }
     ]
    },
@@ -1462,7 +1453,7 @@
      "Dawn (Paquistão)"
     ],
     "locais": 2,
-    "nota": 11.51,
+    "nota": 11.5,
     "links": [
      {
       "veiculo": "BBC World",
@@ -1473,6 +1464,36 @@
       "veiculo": "Dawn (Paquistão)",
       "titulo": "Cuba says drones built at military site bombed by US were strictly for defence",
       "link": "https://www.dawn.com/news/2055239/cuba-says-drones-built-at-military-site-bombed-by-us-were-strictly-for-defence"
+     }
+    ]
+   },
+   {
+    "titulo": "Cuba admite que fabricaba drones en la base atacada por EE UU, pero solo de carácter “defensivo”",
+    "resumo": "Las autoridades informan que 16 bombas destruyeron completamente el complejo militar",
+    "regiao": "México, América Central e Caribe",
+    "regioes": [
+     "México, América Central e Caribe",
+     "Estados Unidos"
+    ],
+    "tipo": "crise",
+    "ruido": false,
+    "n_veiculos": 2,
+    "veiculos": [
+     "El País",
+     "La Tercera (Chile)"
+    ],
+    "locais": 2,
+    "nota": 11.5,
+    "links": [
+     {
+      "veiculo": "El País",
+      "titulo": "Cuba admite que fabricaba drones en la base atacada por EE UU, pero solo de carácter “defensivo”",
+      "link": "https://elpais.com/america/2027-01-01/cuba-admite-que-fabricaba-drones-en-la-base-atacada-por-ee-uu-pero-solo-de-caracter-defensivo.html"
+     },
+     {
+      "veiculo": "La Tercera (Chile)",
+      "titulo": "Cuba admite que fabricaba drones en la instalación militar bombardeada por EE.UU., pero que eran estrictamente de carácter “defensivo”",
+      "link": "https://www.latercera.com/mundo/noticia/cuba-admite-que-los-drones-fabricados-en-la-instalacion-militar-bombardeada-por-eeuu-eran-estrictamente-de-caracter-defensivo/"
      }
     ]
    },
@@ -1521,7 +1542,7 @@
      "La Nación (Argentina)"
     ],
     "locais": 1,
-    "nota": 10.46,
+    "nota": 10.45,
     "links": [
      {
       "veiculo": "El Tiempo (Colômbia)",
@@ -1551,7 +1572,7 @@
      "g1 Mundo"
     ],
     "locais": 1,
-    "nota": 10.17,
+    "nota": 10.16,
     "links": [
      {
       "veiculo": "BBC News Brasil",
@@ -1581,7 +1602,7 @@
      "g1 Mundo"
     ],
     "locais": 1,
-    "nota": 10.14,
+    "nota": 10.13,
     "links": [
      {
       "veiculo": "BBC News Brasil",
@@ -1598,28 +1619,34 @@
   ],
   "Canadá": [
    {
-    "titulo": "Trump to raise tariffs on Canadian cars and auto parts to 35 percent",
-    "resumo": "The new duties conclude a tumultuous year of trade policy between the United States and Canada.",
+    "titulo": "Trump reignites trade war with Canada",
+    "resumo": "US President Donald Trump has hiked tariffs on Canadian passenger vehicles and auto parts, while Ottawa vowed to retaliate Read Full Article at RT.com",
     "regiao": "Canadá",
     "regioes": [
      "Canadá",
      "Estados Unidos",
      "China e Leste da Ásia"
     ],
-    "tipo": "geral",
+    "tipo": "crise",
     "ruido": false,
-    "n_veiculos": 6,
+    "n_veiculos": 7,
     "veiculos": [
      "BBC",
      "Financial Times",
      "France 24",
+     "RT (estatal russa)",
      "Sky News",
      "The Guardian",
      "Washington Post"
     ],
     "locais": 1,
-    "nota": 21.78,
+    "nota": 25.18,
     "links": [
+     {
+      "veiculo": "RT (estatal russa)",
+      "titulo": "Trump reignites trade war with Canada",
+      "link": "https://rt-english.com/news/650894-trump-canada-trade-war/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
+     },
      {
       "veiculo": "Washington Post",
       "titulo": "Trump to raise tariffs on Canadian cars and auto parts to 35 percent",
@@ -1666,7 +1693,7 @@
      "CBC"
     ],
     "locais": 1,
-    "nota": 7.22,
+    "nota": 7.21,
     "links": [
      {
       "veiculo": "CBC",
@@ -1689,7 +1716,7 @@
      "CBC"
     ],
     "locais": 1,
-    "nota": 7.15,
+    "nota": 7.14,
     "links": [
      {
       "veiculo": "CBC",
@@ -1712,7 +1739,7 @@
      "CBC"
     ],
     "locais": 1,
-    "nota": 6.97,
+    "nota": 6.96,
     "links": [
      {
       "veiculo": "CBC",
@@ -1759,7 +1786,7 @@
      "Global News"
     ],
     "locais": 1,
-    "nota": 6.89,
+    "nota": 6.88,
     "links": [
      {
       "veiculo": "Global News",
@@ -1782,7 +1809,7 @@
      "Le Figaro"
     ],
     "locais": 1,
-    "nota": 6.76,
+    "nota": 6.65,
     "links": [
      {
       "veiculo": "Le Figaro",
@@ -1805,7 +1832,7 @@
      "CBC"
     ],
     "locais": 1,
-    "nota": 6.62,
+    "nota": 6.61,
     "links": [
      {
       "veiculo": "CBC",
@@ -1828,7 +1855,7 @@
      "Global News"
     ],
     "locais": 1,
-    "nota": 6.61,
+    "nota": 6.6,
     "links": [
      {
       "veiculo": "Global News",
@@ -1882,7 +1909,7 @@
      "Sky News"
     ],
     "locais": 2,
-    "nota": 20.93,
+    "nota": 20.92,
     "links": [
      {
       "veiculo": "France 24",
@@ -1933,7 +1960,7 @@
      "Euronews"
     ],
     "locais": 1,
-    "nota": 11.64,
+    "nota": 11.63,
     "links": [
      {
       "veiculo": "BBC World",
@@ -1967,7 +1994,7 @@
      "ONU News"
     ],
     "locais": 2,
-    "nota": 11.5,
+    "nota": 11.49,
     "links": [
      {
       "veiculo": "ONU News",
@@ -1998,7 +2025,7 @@
      "RFI"
     ],
     "locais": 2,
-    "nota": 10.81,
+    "nota": 10.8,
     "links": [
      {
       "veiculo": "RFI Brasil",
@@ -2027,7 +2054,7 @@
      "Observador (Portugal)"
     ],
     "locais": 1,
-    "nota": 10.17,
+    "nota": 10.16,
     "links": [
      {
       "veiculo": "Observador (Portugal)",
@@ -2066,7 +2093,7 @@
      "Observador (Portugal)"
     ],
     "locais": 1,
-    "nota": 9.83,
+    "nota": 9.82,
     "links": [
      {
       "veiculo": "Expresso (Portugal)",
@@ -2095,7 +2122,7 @@
      "Observador (Portugal)"
     ],
     "locais": 1,
-    "nota": 8.62,
+    "nota": 8.61,
     "links": [
      {
       "veiculo": "Expresso (Portugal)",
@@ -2123,7 +2150,7 @@
      "Expresso (Portugal)"
     ],
     "locais": 1,
-    "nota": 7.33,
+    "nota": 7.32,
     "links": [
      {
       "veiculo": "Expresso (Portugal)",
@@ -2170,7 +2197,7 @@
      "Deutsche Welle"
     ],
     "locais": 1,
-    "nota": 7.18,
+    "nota": 7.17,
     "links": [
      {
       "veiculo": "DW Brasil",
@@ -2199,7 +2226,7 @@
      "g1 Mundo"
     ],
     "locais": 2,
-    "nota": 20.54,
+    "nota": 20.53,
     "links": [
      {
       "veiculo": "RFI Brasil",
@@ -2208,7 +2235,7 @@
      },
      {
       "veiculo": "BBC News Brasil",
-      "titulo": "Por que, a partir desta sexta, quem completar 18 anos nunca mais poderá comprar cigarros no Reino Unido",
+      "titulo": "Por que, a partir de agora, quem completar 18 anos nunca mais poderá comprar cigarros no Reino Unido",
       "link": "https://www.bbc.com/portuguese/articles/cqy775d25yy6o?at_medium=RSS&at_campaign=rss"
      },
      {
@@ -2246,7 +2273,7 @@
      "New York Times"
     ],
     "locais": 2,
-    "nota": 20.5,
+    "nota": 20.49,
     "links": [
      {
       "veiculo": "NPR",
@@ -2276,6 +2303,54 @@
     ]
    },
    {
+    "titulo": "Macron delivers his final New Year's address ahead of departure this spring",
+    "resumo": "French President Emmanuel Macron delivered his annual New Year's Eve address on Thursday night, marking his final such speech before leaving office this spring. Simon Moritz looks back at the key moments and messages from his address.",
+    "regiao": "Europa central (grandes)",
+    "regioes": [
+     "Europa central (grandes)",
+     "Europa além do centro"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 5,
+    "veiculos": [
+     "ABC News",
+     "Euronews",
+     "France 24",
+     "L'Express",
+     "RT (estatal russa)"
+    ],
+    "locais": 2,
+    "nota": 20.14,
+    "links": [
+     {
+      "veiculo": "France 24",
+      "titulo": "Macron delivers his final New Year's address ahead of departure this spring",
+      "link": "https://www.france24.com/en/macron-delivers-his-final-new-year-s-address-ahead-of-departure-this-spring"
+     },
+     {
+      "veiculo": "RT (estatal russa)",
+      "titulo": "Macron vows to keep arming Kiev in New Year’s address",
+      "link": "https://rt-english.com/news/650882-macron-vow-arming-kiev/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
+     },
+     {
+      "veiculo": "ABC News",
+      "titulo": "Macron says in farewell NYE address that 'history will judge' his 10 years in power",
+      "link": "https://abcnews.com/International/wireStory/macron-farewell-new-years-eve-address-history-judge-139287021"
+     },
+     {
+      "veiculo": "L'Express",
+      "titulo": "⁠⁠Vœux aux Français : Emmanuel Macron mise sur la nostalgie et fait le pari de \"l'époque Macron\"",
+      "link": "https://www.lexpress.fr/politique/voeux-aux-francais-emmanuel-macron-mise-sur-la-nostalgie-et-sur-le-pari-de-lepoque-macron-VBZYEGLOORAQ5FUMIZT4X4XFCE/"
+     },
+     {
+      "veiculo": "Euronews",
+      "titulo": "'History will judge my years in office', French president Emmanuel Macron says in final New Year address",
+      "link": "https://www.euronews.com/2027/01/01/history-will-judge-my-years-in-office-french-president-emmanuel-macron-says-in-final-new-y"
+     }
+    ]
+   },
+   {
     "titulo": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
     "resumo": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.",
     "regiao": "Europa central (grandes)",
@@ -2293,7 +2368,7 @@
      "The Guardian"
     ],
     "locais": 1,
-    "nota": 18.69,
+    "nota": 18.68,
     "links": [
      {
       "veiculo": "BBC World",
@@ -2333,43 +2408,31 @@
     ]
    },
    {
-    "titulo": "Macron delivers his final New Year's address ahead of departure this spring",
-    "resumo": "French President Emmanuel Macron delivered his annual New Year's Eve address on Thursday night, marking his final such speech before leaving office this spring. Simon Moritz looks back at the key moments and messages from his address.",
+    "titulo": "First European country introduces lifetime cigarette sales ban",
+    "resumo": "The UK has introduced a generational ban that permanently bars anyone born after 2008 from buying cigarettes and other tobacco products Read Full Article at RT.com",
     "regiao": "Europa central (grandes)",
     "regioes": [
      "Europa central (grandes)"
     ],
     "tipo": "geral",
     "ruido": false,
-    "n_veiculos": 4,
+    "n_veiculos": 2,
     "veiculos": [
-     "ABC News",
-     "Euronews",
-     "France 24",
-     "L'Express"
+     "Dawn (Paquistão)",
+     "RT (estatal russa)"
     ],
     "locais": 2,
-    "nota": 17.14,
+    "nota": 11.19,
     "links": [
      {
-      "veiculo": "France 24",
-      "titulo": "Macron delivers his final New Year's address ahead of departure this spring",
-      "link": "https://www.france24.com/en/macron-delivers-his-final-new-year-s-address-ahead-of-departure-this-spring"
+      "veiculo": "RT (estatal russa)",
+      "titulo": "First European country introduces lifetime cigarette sales ban",
+      "link": "https://rt-english.com/news/650885-uk-tobacco-sale-ban/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
      },
      {
-      "veiculo": "ABC News",
-      "titulo": "Macron says in farewell NYE address that 'history will judge' his 10 years in power",
-      "link": "https://abcnews.com/International/wireStory/macron-farewell-new-years-eve-address-history-judge-139287021"
-     },
-     {
-      "veiculo": "L'Express",
-      "titulo": "⁠⁠Vœux aux Français : Emmanuel Macron mise sur la nostalgie et fait le pari de \"l'époque Macron\"",
-      "link": "https://www.lexpress.fr/politique/voeux-aux-francais-emmanuel-macron-mise-sur-la-nostalgie-et-sur-le-pari-de-lepoque-macron-VBZYEGLOORAQ5FUMIZT4X4XFCE/"
-     },
-     {
-      "veiculo": "Euronews",
-      "titulo": "'History will judge my years in office', French president Emmanuel Macron says in final New Year address",
-      "link": "https://www.euronews.com/2027/01/01/history-will-judge-my-years-in-office-french-president-emmanuel-macron-says-in-final-new-y"
+      "veiculo": "Dawn (Paquistão)",
+      "titulo": "Britain becomes first in Europe to enforce generational tobacco sales ban",
+      "link": "https://www.dawn.com/news/2055220/britain-becomes-first-in-europe-to-enforce-generational-tobacco-sales-ban"
      }
     ]
    },
@@ -2389,7 +2452,7 @@
      "MyJoyOnline (Gana)"
     ],
     "locais": 2,
-    "nota": 10.61,
+    "nota": 10.6,
     "links": [
      {
       "veiculo": "Le Monde",
@@ -2418,7 +2481,7 @@
      "Le Monde"
     ],
     "locais": 1,
-    "nota": 10.28,
+    "nota": 10.27,
     "links": [
      {
       "veiculo": "Le Monde",
@@ -2449,7 +2512,7 @@
      "South China Morning Post"
     ],
     "locais": 2,
-    "nota": 10.14,
+    "nota": 10.13,
     "links": [
      {
       "veiculo": "South China Morning Post",
@@ -2479,7 +2542,7 @@
      "g1 Mundo"
     ],
     "locais": 2,
-    "nota": 10.0,
+    "nota": 9.99,
     "links": [
      {
       "veiculo": "Expresso (Portugal)",
@@ -2509,7 +2572,7 @@
      "La Tercera (Chile)"
     ],
     "locais": 2,
-    "nota": 9.85,
+    "nota": 9.84,
     "links": [
      {
       "veiculo": "La Tercera (Chile)",
@@ -2520,35 +2583,6 @@
       "veiculo": "Europa Press",
       "titulo": "Reino Unido retira \"provisionalmente\" a su personal en Irán",
       "link": "https://www.europapress.es/internacional/noticia-reino-unido-retira-provisionalmente-personal-iran-20270101200655.html"
-     }
-    ]
-   },
-   {
-    "titulo": "Uk enforces \"smoke-free generation\" law",
-    "resumo": "The UK has become the first country in Europe to introduce a generational ban on tobacco sales, as a new law comes into force. Anyone born on or after January 1, 2009 will never be legally allowed to buy cigarettes under government plans to create a smoke-free generation. The Tobacco and Vapes Act, approved last April, effectively raises the legal age for purchasing tobacco by one year every year,",
-    "regiao": "Europa central (grandes)",
-    "regioes": [
-     "Europa central (grandes)"
-    ],
-    "tipo": "geral",
-    "ruido": false,
-    "n_veiculos": 2,
-    "veiculos": [
-     "Euronews",
-     "France 24"
-    ],
-    "locais": 1,
-    "nota": 9.75,
-    "links": [
-     {
-      "veiculo": "France 24",
-      "titulo": "Uk enforces \"smoke-free generation\" law",
-      "link": "https://www.france24.com/en/uk-enforces-smoke-free-generation-law"
-     },
-     {
-      "veiculo": "Euronews",
-      "titulo": "Lifetime smoking ban for under-18s creating 'smoke-free generation' comes into force in UK",
-      "link": "https://www.euronews.com/2027/01/01/lifetime-smoking-ban-for-under-18s-creating-smoke-free-generation-comes-into-force-in-uk"
      }
     ]
    }
@@ -2563,18 +2597,17 @@
     ],
     "tipo": "crise",
     "ruido": false,
-    "n_veiculos": 7,
+    "n_veiculos": 6,
     "veiculos": [
      "ABC News",
      "Al Jazeera",
      "France 24",
      "La Nación (Argentina)",
      "NPR",
-     "New York Times",
      "South China Morning Post"
     ],
     "locais": 3,
-    "nota": 28.32,
+    "nota": 25.31,
     "links": [
      {
       "veiculo": "NPR",
@@ -2585,11 +2618,6 @@
       "veiculo": "France 24",
       "titulo": "At least 72 dead in Indian Kashmir after Himalayan avalanche goes undetected for days",
       "link": "https://www.france24.com/en/asia-pacific/20270101-at-least-72-dead-in-indian-kashmir-after-himalayan-avalanche-goes-undetected-for-days"
-     },
-     {
-      "veiculo": "New York Times",
-      "titulo": "Before Deadly Kashmir Avalanche, Villagers Warned of Danger Above Them",
-      "link": "https://www.nytimes.com/2027/01/01/world/asia/kashmir-avalanche-india-rescue.html"
      },
      {
       "veiculo": "ABC News",
@@ -2638,7 +2666,7 @@
      "Washington Post"
     ],
     "locais": 2,
-    "nota": 23.46,
+    "nota": 23.45,
     "links": [
      {
       "veiculo": "Washington Post",
@@ -2689,7 +2717,7 @@
      "g1 Mundo"
     ],
     "locais": 2,
-    "nota": 17.23,
+    "nota": 17.22,
     "links": [
      {
       "veiculo": "Expresso (Portugal)",
@@ -2733,7 +2761,7 @@
      "The Guardian"
     ],
     "locais": 2,
-    "nota": 11.12,
+    "nota": 11.11,
     "links": [
      {
       "veiculo": "Dawn (Paquistão)",
@@ -2762,7 +2790,7 @@
      "South China Morning Post"
     ],
     "locais": 2,
-    "nota": 10.63,
+    "nota": 10.62,
     "links": [
      {
       "veiculo": "Deutsche Welle",
@@ -2820,7 +2848,7 @@
      "The Hindu"
     ],
     "locais": 1,
-    "nota": 7.37,
+    "nota": 7.36,
     "links": [
      {
       "veiculo": "The Hindu",
@@ -2843,7 +2871,7 @@
      "The Hindu"
     ],
     "locais": 1,
-    "nota": 7.27,
+    "nota": 7.26,
     "links": [
      {
       "veiculo": "The Hindu",
@@ -2866,7 +2894,7 @@
      "The Hindu"
     ],
     "locais": 1,
-    "nota": 7.14,
+    "nota": 7.13,
     "links": [
      {
       "veiculo": "The Hindu",
@@ -2876,8 +2904,8 @@
     ]
    },
    {
-    "titulo": "Maharashtra to set up medicine warehouses with cold-chain facilities in 20 districts, including Mumbai",
-    "resumo": "CM Devendra Fadnavis also directs digitisation of patient-related systems, audit of medical equipment and reforms in medicine procurement",
+    "titulo": "Before Deadly Kashmir Avalanche, Villagers Warned of Danger Above Them",
+    "resumo": "Indian rescuers have found five survivors and more than 40 bodies so far. Some residents of the area said the local government had ignored pleas to build barriers on a nearby ridge.",
     "regiao": "Índia e Sul da Ásia",
     "regioes": [
      "Índia e Sul da Ásia"
@@ -2886,15 +2914,15 @@
     "ruido": false,
     "n_veiculos": 1,
     "veiculos": [
-     "The Hindu"
+     "New York Times"
     ],
     "locais": 1,
-    "nota": 7.04,
+    "nota": 7.09,
     "links": [
      {
-      "veiculo": "The Hindu",
-      "titulo": "Maharashtra to set up medicine warehouses with cold-chain facilities in 20 districts, including Mumbai",
-      "link": "https://www.thehindu.com/news/national/maharashtra/maharashtra-to-set-up-medicine-warehouses-with-cold-chain-facilities-in-20-districts-including-mumbai/article71880870.ece"
+      "veiculo": "New York Times",
+      "titulo": "Before Deadly Kashmir Avalanche, Villagers Warned of Danger Above Them",
+      "link": "https://www.nytimes.com/2027/01/01/world/asia/kashmir-avalanche-india-rescue.html"
      }
     ]
    }
@@ -2915,7 +2943,7 @@
      "South China Morning Post"
     ],
     "locais": 2,
-    "nota": 10.65,
+    "nota": 10.64,
     "links": [
      {
       "veiculo": "New York Times",
@@ -2944,7 +2972,7 @@
      "Yonhap (Coreia do Sul)"
     ],
     "locais": 2,
-    "nota": 10.3,
+    "nota": 10.19,
     "links": [
      {
       "veiculo": "Yonhap (Coreia do Sul)",
@@ -2955,6 +2983,29 @@
       "veiculo": "Euronews",
       "titulo": "Global AI boom fuels South Korea's fastest export growth in 53 years",
       "link": "https://www.euronews.com/2027/01/01/global-ai-boom-fuels-south-koreas-fastest-export-growth-in-53-years"
+     }
+    ]
+   },
+   {
+    "titulo": "Box office hits post-pandemic low in Dec. as 'Avengers: Doomsday' falls short",
+    "resumo": "SEOUL, Jan. 2 (Yonhap) -- The number of moviegoers in South Korea fell below 10 ...",
+    "regiao": "China e Leste da Ásia",
+    "regioes": [
+     "China e Leste da Ásia"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 1,
+    "veiculos": [
+     "Yonhap (Coreia do Sul)"
+    ],
+    "locais": 1,
+    "nota": 7.49,
+    "links": [
+     {
+      "veiculo": "Yonhap (Coreia do Sul)",
+      "titulo": "Box office hits post-pandemic low in Dec. as 'Avengers: Doomsday' falls short",
+      "link": "https://en.yna.co.kr/view/AEN20270102000600315"
      }
     ]
    },
@@ -2972,7 +3023,7 @@
      "South China Morning Post"
     ],
     "locais": 1,
-    "nota": 7.49,
+    "nota": 7.48,
     "links": [
      {
       "veiculo": "South China Morning Post",
@@ -2997,7 +3048,7 @@
      "Yonhap (Coreia do Sul)"
     ],
     "locais": 1,
-    "nota": 7.48,
+    "nota": 7.37,
     "links": [
      {
       "veiculo": "Yonhap (Coreia do Sul)",
@@ -3032,34 +3083,6 @@
     ]
    },
    {
-    "titulo": "Top headlines in major S. Korean newspapers",
-    "resumo": "SEOUL, Jan. 2 (Yonhap) -- The following are the top headlines in major South Kor...",
-    "regiao": "China e Leste da Ásia",
-    "regioes": [
-     "China e Leste da Ásia"
-    ],
-    "tipo": "geral",
-    "ruido": false,
-    "n_veiculos": 1,
-    "veiculos": [
-     "Yonhap (Coreia do Sul)"
-    ],
-    "locais": 1,
-    "nota": 7.37,
-    "links": [
-     {
-      "veiculo": "Yonhap (Coreia do Sul)",
-      "titulo": "Top headlines in major S. Korean newspapers",
-      "link": "https://en.yna.co.kr/view/AEN20270102000500315"
-     },
-     {
-      "veiculo": "Yonhap (Coreia do Sul)",
-      "titulo": "Top headlines in major S. Korean newspapers",
-      "link": "https://en.yna.co.kr/view/AEN20270101000600315"
-     }
-    ]
-   },
-   {
     "titulo": "New year, old problems: debt-laden Thais fear collectors knocking on doors",
     "resumo": "With a flick of his wrist, a pillion rider on the motorcycle flings business cards across the pavement into small shops along a road in Bangkok. “Get cash loans now!” – the card screams in Thai, promising anything from 10,000 baht (US$294) to 1 million baht within 24 hours. Anyone can qualify, and all an applicant has to do is call the number listed on the cards, it says, without mentioning a catc",
     "regiao": "China e Leste da Ásia",
@@ -3073,12 +3096,40 @@
      "South China Morning Post"
     ],
     "locais": 1,
-    "nota": 7.35,
+    "nota": 7.34,
     "links": [
      {
       "veiculo": "South China Morning Post",
       "titulo": "New year, old problems: debt-laden Thais fear collectors knocking on doors",
       "link": "https://www.scmp.com/week-asia/economics/article/3380087/new-year-old-problems-debt-laden-thais-fear-collectors-knocking-doors"
+     }
+    ]
+   },
+   {
+    "titulo": "Top headlines in major S. Korean newspapers",
+    "resumo": "SEOUL, Jan. 2 (Yonhap) -- The following are the top headlines in major South Kor...",
+    "regiao": "China e Leste da Ásia",
+    "regioes": [
+     "China e Leste da Ásia"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 1,
+    "veiculos": [
+     "Yonhap (Coreia do Sul)"
+    ],
+    "locais": 1,
+    "nota": 7.26,
+    "links": [
+     {
+      "veiculo": "Yonhap (Coreia do Sul)",
+      "titulo": "Top headlines in major S. Korean newspapers",
+      "link": "https://en.yna.co.kr/view/AEN20270102000500315"
+     },
+     {
+      "veiculo": "Yonhap (Coreia do Sul)",
+      "titulo": "Top headlines in major S. Korean newspapers",
+      "link": "https://en.yna.co.kr/view/AEN20270101000600315"
      }
     ]
    },
@@ -3096,36 +3147,12 @@
      "South China Morning Post"
     ],
     "locais": 1,
-    "nota": 7.25,
+    "nota": 7.24,
     "links": [
      {
       "veiculo": "South China Morning Post",
       "titulo": "Shanghai and Hong Kong expanding efforts to build cross-border gold trading ecosystem",
       "link": "https://www.scmp.com/business/commodities/article/3380062/shanghai-and-hong-kong-expanding-efforts-build-cross-border-gold-trading-ecosystem"
-     }
-    ]
-   },
-   {
-    "titulo": "Frédéric Dabi : « Les dix personnalités préférées des 15-24 ans et celles des 65 ans et plus n’ont plus un seul nom en commun »",
-    "resumo": "ENTRETIEN - Publié le 30 décembre 2026, le classement des personnalités préférées des Français place à nouveau Jean-Jacques Goldman en tête. De HugoDécrypte à Jordan Bardella, le directeur général opinion de l’Ifop analyse les grandes évolutions dans les préférences des Français.",
-    "regiao": "China e Leste da Ásia",
-    "regioes": [
-     "China e Leste da Ásia",
-     "Oriente Médio"
-    ],
-    "tipo": "geral",
-    "ruido": false,
-    "n_veiculos": 1,
-    "veiculos": [
-     "Le Figaro"
-    ],
-    "locais": 1,
-    "nota": 7.18,
-    "links": [
-     {
-      "veiculo": "Le Figaro",
-      "titulo": "Frédéric Dabi : « Les dix personnalités préférées des 15-24 ans et celles des 65 ans et plus n’ont plus un seul nom en commun »",
-      "link": "https://www.lefigaro.fr/vox/societe/frederic-dabi-les-dix-personnalites-preferees-des-15-24-ans-et-celles-des-65-ans-et-plus-n-ont-plus-un-seul-nom-en-commun-20270101"
      }
     ]
    },
@@ -3144,7 +3171,7 @@
      "Expresso (Portugal)"
     ],
     "locais": 1,
-    "nota": 7.1,
+    "nota": 7.09,
     "links": [
      {
       "veiculo": "Expresso (Portugal)",
@@ -3154,25 +3181,26 @@
     ]
    },
    {
-    "titulo": "BMW und Mercedes: Rückruf von fast 800.000 Autos in China",
-    "resumo": "Ein potenziell undichter Stecker, ein rissanfälliger Schlauch: Wegen möglicher Sicherheitsmängel müssen die deutschen Premiumhersteller BMW und Mercedes in China Hunderttausende Fahrzeuge in die Werkstätten holen.",
+    "titulo": "Frédéric Dabi : « Les dix personnalités préférées des 15-24 ans et celles des 65 ans et plus n’ont plus un seul nom en commun »",
+    "resumo": "ENTRETIEN - Publié le 30 décembre 2026, le classement des personnalités préférées des Français place à nouveau Jean-Jacques Goldman en tête. De HugoDécrypte à Jordan Bardella, le directeur général opinion de l’Ifop analyse les grandes évolutions dans les préférences des Français.",
     "regiao": "China e Leste da Ásia",
     "regioes": [
-     "China e Leste da Ásia"
+     "China e Leste da Ásia",
+     "Oriente Médio"
     ],
     "tipo": "geral",
     "ruido": false,
     "n_veiculos": 1,
     "veiculos": [
-     "Der Spiegel"
+     "Le Figaro"
     ],
     "locais": 1,
-    "nota": 7.05,
+    "nota": 7.07,
     "links": [
      {
-      "veiculo": "Der Spiegel Economia",
-      "titulo": "BMW und Mercedes: Rückruf von fast 800.000 Autos in China",
-      "link": "https://www.spiegel.de/wirtschaft/unternehmen/bmw-und-mercedes-rueckruf-von-fast-800-000-autos-in-china-a-738c706c-3382-451f-923a-629d8b605c4d#ref=rss"
+      "veiculo": "Le Figaro",
+      "titulo": "Frédéric Dabi : « Les dix personnalités préférées des 15-24 ans et celles des 65 ans et plus n’ont plus un seul nom en commun »",
+      "link": "https://www.lefigaro.fr/vox/societe/frederic-dabi-les-dix-personnalites-preferees-des-15-24-ans-et-celles-des-65-ans-et-plus-n-ont-plus-un-seul-nom-en-commun-20270101"
      }
     ]
    }
@@ -3216,7 +3244,7 @@
      "The Guardian"
     ],
     "locais": 1,
-    "nota": 5.87,
+    "nota": 5.86,
     "links": [
      {
       "veiculo": "The Guardian",
@@ -3244,7 +3272,7 @@
      "South China Morning Post"
     ],
     "locais": 1,
-    "nota": 5.19,
+    "nota": 5.18,
     "links": [
      {
       "veiculo": "South China Morning Post",
@@ -3291,7 +3319,7 @@
      "South China Morning Post"
     ],
     "locais": 1,
-    "nota": 4.73,
+    "nota": 4.72,
     "links": [
      {
       "veiculo": "South China Morning Post",
@@ -3385,22 +3413,22 @@
      "Latinus (México)"
     ],
     "locais": 3,
-    "nota": 22.48,
+    "nota": 22.38,
     "links": [
      {
       "veiculo": "Latinus (México)",
       "titulo": "Irán anuncia represalia “contundente y decisiva” tras los ataques de EU e Israel",
-      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b384f134b4244e19eff0b8ebea9f31b&url=https%3a%2f%2flatinus.us%2fmundo%2f2027%2f1%2f1%2firan-anuncia-represalia-contundente-y-decisiva-tras-los-ataques-de-eu-e-israel-186894.html&c=18067601264426537214&mkt=es-mx"
-     },
-     {
-      "veiculo": "ABC Color (Paraguai)",
-      "titulo": "Irán anuncia el inicio de una respuesta “contundente y decisiva” a ataques de EEUU-Israel",
-      "link": "https://www.abc.com.py/internacionales/2027/01/01/iran-anuncia-el-inicio-de-una-respuesta-contundente-y-decisiva-a-ataques-de-eeuu-israel/"
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b38522e681940f993ff4b8f55da83d0&url=https%3a%2f%2flatinus.us%2fmundo%2f2027%2f1%2f1%2firan-anuncia-represalia-contundente-y-decisiva-tras-los-ataques-de-eu-e-israel-186894.html&c=18067601264426537214&mkt=es-mx"
      },
      {
       "veiculo": "La Tercera (Chile)",
       "titulo": "Irán amenaza con una respuesta “inmediata y devastadora” tras los ataques de EE.UU. e Israel",
       "link": "https://www.latercera.com/mundo/noticia/iran-amenaza-con-una-respuesta-inmediata-y-devastadora-tras-los-ataques-de-eeuu-e-israel/"
+     },
+     {
+      "veiculo": "ABC Color (Paraguai)",
+      "titulo": "Irán anuncia el inicio de una respuesta “contundente y decisiva” a ataques de EEUU-Israel",
+      "link": "https://www.abc.com.py/internacionales/2027/01/01/iran-anuncia-el-inicio-de-una-respuesta-contundente-y-decisiva-a-ataques-de-eeuu-israel/"
      },
      {
       "veiculo": "Europa Press",
@@ -3484,7 +3512,7 @@
    },
    {
     "titulo": "Estados Unidos e Israel lanzan una nueva ola de ataques contra Irán",
-    "resumo": "Teherán responde lanzando misiles contra Israel, que cierra su espacio aéreo. Trump considera que se trata de una operación “rara vez vista en la era militar moderna”",
+    "resumo": "Teherán responde disparando misiles contra Israel, que cierra su espacio aéreo. Trump considera que se trata de una operación “rara vez vista en la era militar moderna”",
     "regiao": "Oriente Médio",
     "regioes": [
      "Oriente Médio",
@@ -3502,13 +3530,8 @@
      "Todo Noticias (Argentina)"
     ],
     "locais": 2,
-    "nota": 21.0,
+    "nota": 20.99,
     "links": [
-     {
-      "veiculo": "Infobae",
-      "titulo": "Estados Unidos e Israel lanzaron nuevos ataques contra Irán",
-      "link": "https://www.infobae.com/america/mundo/2027/01/01/estados-unidos-e-israel-lanzaron-nuevos-ataques-contra-iran/"
-     },
      {
       "veiculo": "El País América",
       "titulo": "Estados Unidos e Israel lanzan una nueva ola de ataques contra Irán",
@@ -3521,18 +3544,18 @@
      },
      {
       "veiculo": "Europa Press",
-      "titulo": "Los líderes demócratas del Congreso de EEUU critican los ataques contra Irán e impulsarán una ley para frenarlos",
-      "link": "https://www.europapress.es/internacional/noticia-lideres-democratas-congreso-eeuu-critican-ataques-contra-iran-impulsaran-ley-frenarlos-20270102011545.html"
-     },
-     {
-      "veiculo": "Infobae",
       "titulo": "EEUU e Israel lanzan nuevos ataques con drones, cazas y misiles contra Irán",
-      "link": "https://www.infobae.com/america/agencias/2027/01/02/eeuu-e-israel-lanzan-nuevos-ataques-con-drones-cazas-y-misiles-contra-iran/"
+      "link": "https://www.europapress.es/internacional/noticia-trump-confirma-ataques-drones-cazas-misiles-contra-iran-urge-congreso-actuar-20270102003742.html"
      },
      {
       "veiculo": "Europa Press",
-      "titulo": "EEUU e Israel lanzan nuevos ataques con drones, cazas y misiles contra Irán",
-      "link": "https://www.europapress.es/internacional/noticia-trump-confirma-ataques-drones-cazas-misiles-contra-iran-urge-congreso-actuar-20270102003742.html"
+      "titulo": "Trump explica que está sopesando nuevos ataques contra Cuba e Irán",
+      "link": "https://www.europapress.es/internacional/noticia-trump-explica-sopesando-nuevos-ataques-contra-cuba-iran-20270101234845.html"
+     },
+     {
+      "veiculo": "Infobae",
+      "titulo": "Estados Unidos e Israel lanzaron nuevos ataques contra Irán",
+      "link": "https://www.infobae.com/america/mundo/2027/01/01/estados-unidos-e-israel-lanzaron-nuevos-ataques-contra-iran/"
      },
      {
       "veiculo": "ABC Color (Paraguai)",
@@ -3540,9 +3563,14 @@
       "link": "https://www.abc.com.py/internacionales/2027/01/01/trump-confirma-ataques-con-misiles-aereos-y-con-drones-contra-iran/"
      },
      {
-      "veiculo": "Europa Press",
-      "titulo": "Trump explica que está sopesando nuevos ataques contra Cuba e Irán",
-      "link": "https://www.europapress.es/internacional/noticia-trump-explica-sopesando-nuevos-ataques-contra-cuba-iran-20270101234845.html"
+      "veiculo": "ABC Color (Paraguai)",
+      "titulo": "EE.UU. e Israel lanzan nuevos ataques a gran escala contra Irán, según Axios",
+      "link": "https://www.abc.com.py/internacionales/2027/01/01/eeuu-e-israel-lanzan-nuevos-ataques-a-gran-escala-contra-iran-segun-axios/"
+     },
+     {
+      "veiculo": "Infobae",
+      "titulo": "EEUU e Israel lanzan nuevos ataques con drones, cazas y misiles contra Irán",
+      "link": "https://www.infobae.com/america/agencias/2027/01/02/eeuu-e-israel-lanzan-nuevos-ataques-con-drones-cazas-y-misiles-contra-iran/"
      }
     ]
    },
@@ -3565,7 +3593,7 @@
      "Radio Free Europe"
     ],
     "locais": 3,
-    "nota": 19.09,
+    "nota": 19.08,
     "links": [
      {
       "veiculo": "Radio Free Europe",
@@ -3607,7 +3635,7 @@
      "La Tercera (Chile)"
     ],
     "locais": 2,
-    "nota": 17.96,
+    "nota": 17.95,
     "links": [
      {
       "veiculo": "BBC Mundo",
@@ -3649,7 +3677,7 @@
      "MyJoyOnline (Gana)"
     ],
     "locais": 2,
-    "nota": 16.5,
+    "nota": 16.49,
     "links": [
      {
       "veiculo": "Al Jazeera",
@@ -3690,7 +3718,7 @@
      "South China Morning Post"
     ],
     "locais": 3,
-    "nota": 16.25,
+    "nota": 16.24,
     "links": [
      {
       "veiculo": "Al Jazeera",
@@ -3710,14 +3738,14 @@
     ]
    },
    {
-    "titulo": "La nueva ofensiva \"a gran escala\" de EEUU e Israel contra Irán durará días, según Fox News",
-    "resumo": "",
+    "titulo": "Ofensiva de EU e Israel contra Irán durará días y será similar a la operación \"Furia Épica\": Fox News",
+    "resumo": "El gobierno de Trump desplegó a varios bombarderos estratégicos B-1 desde su territorio y hasta Irán con munición de alto calibre, lo que indica que los objetivos podrían haber sido instalaciones mili ...",
     "regiao": "Oriente Médio",
     "regioes": [
      "Oriente Médio",
      "Estados Unidos"
     ],
-    "tipo": "geral",
+    "tipo": "crise",
     "ruido": false,
     "n_veiculos": 3,
     "veiculos": [
@@ -3726,17 +3754,17 @@
      "Latinus (México)"
     ],
     "locais": 2,
-    "nota": 14.99,
+    "nota": 14.78,
     "links": [
+     {
+      "veiculo": "Latinus (México)",
+      "titulo": "Ofensiva de EU e Israel contra Irán durará días y será similar a la operación \"Furia Épica\": Fox News",
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b38522e681940f993ff4b8f55da83d0&url=https%3a%2f%2flatinus.us%2feu%2f2027%2f1%2f1%2fofensiva-de-eu-e-israel-contra-iran-durara-dias-y-sera-similar-a-la-operacion-furia-epica-fox-news-186893.html&c=18266487366273927729&mkt=es-mx"
+     },
      {
       "veiculo": "ABC Color (Paraguai)",
       "titulo": "La nueva ofensiva \"a gran escala\" de EEUU e Israel contra Irán durará días, según Fox News",
       "link": "https://www.abc.com.py/internacionales/2027/01/01/la-nueva-ofensiva-a-gran-escala-de-eeuu-e-israel-contra-iran-durara-dias-segun-fox-news/"
-     },
-     {
-      "veiculo": "Latinus (México)",
-      "titulo": "Ofensiva de EU e Israel contra Irán durará días y será similar a la operación \"Furia Épica\": Fox News",
-      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b384f134b4244e19eff0b8ebea9f31b&url=https%3a%2f%2flatinus.us%2feu%2f2027%2f1%2f1%2fofensiva-de-eu-e-israel-contra-iran-durara-dias-y-sera-similar-a-la-operacion-furia-epica-fox-news-186893.html&c=18266487366273927729&mkt=es-mx"
      },
      {
       "veiculo": "ABC Color (Paraguai)",
@@ -3747,11 +3775,6 @@
       "veiculo": "Infobae",
       "titulo": "La nueva ofensiva \"a gran escala\" de EEUU e Israel contra Irán durará días, según Fox News",
       "link": "https://www.infobae.com/america/agencias/2027/01/02/la-nueva-ofensiva-a-gran-escala-de-eeuu-e-israel-contra-iran-durara-dias-segun-fox-news/"
-     },
-     {
-      "veiculo": "Infobae",
-      "titulo": "La nueva ofensiva de EE.UU. e Israel contra Irán durará días, según Fox News",
-      "link": "https://www.infobae.com/america/agencias/2027/01/02/la-nueva-ofensiva-de-eeuu-e-israel-contra-iran-durara-dias-segun-fox-news/"
      }
     ]
    },
@@ -3771,12 +3794,12 @@
      "Latinus (México)"
     ],
     "locais": 2,
-    "nota": 14.77,
+    "nota": 14.56,
     "links": [
      {
       "veiculo": "Latinus (México)",
       "titulo": "Israel cancela clases, reuniones y actividades no esenciales por la escalada militar contra Irán",
-      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b384f134b4244e19eff0b8ebea9f31b&url=https%3a%2f%2flatinus.us%2fmundo%2f2027%2f1%2f1%2fisrael-cancela-clases-reuniones-y-actividades-no-esenciales-por-la-escalada-militar-contra-iran-186890.html&c=11112228094709793179&mkt=es-mx"
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b38522e681940f993ff4b8f55da83d0&url=https%3a%2f%2flatinus.us%2fmundo%2f2027%2f1%2f1%2fisrael-cancela-clases-reuniones-y-actividades-no-esenciales-por-la-escalada-militar-contra-iran-186890.html&c=11112228094709793179&mkt=es-mx"
      },
      {
       "veiculo": "ABC Color (Paraguai)",
@@ -3809,7 +3832,7 @@
      "Kyiv Independent"
     ],
     "locais": 2,
-    "nota": 11.07,
+    "nota": 11.06,
     "links": [
      {
       "veiculo": "ABC News",
@@ -3837,7 +3860,7 @@
      "The Diplomat"
     ],
     "locais": 1,
-    "nota": 7.22,
+    "nota": 7.21,
     "links": [
      {
       "veiculo": "The Diplomat",
@@ -3860,7 +3883,7 @@
      "NPR"
     ],
     "locais": 1,
-    "nota": 7.2,
+    "nota": 7.19,
     "links": [
      {
       "veiculo": "NPR",
@@ -3883,7 +3906,7 @@
      "Kyiv Independent"
     ],
     "locais": 1,
-    "nota": 7.19,
+    "nota": 7.18,
     "links": [
      {
       "veiculo": "Kyiv Independent",
@@ -3907,7 +3930,7 @@
      "Deutsche Welle"
     ],
     "locais": 1,
-    "nota": 6.53,
+    "nota": 6.52,
     "links": [
      {
       "veiculo": "DW Brasil",
@@ -3931,7 +3954,7 @@
      "Kyiv Independent"
     ],
     "locais": 1,
-    "nota": 6.33,
+    "nota": 6.32,
     "links": [
      {
       "veiculo": "Kyiv Independent",
@@ -3954,7 +3977,7 @@
      "Kyiv Independent"
     ],
     "locais": 1,
-    "nota": 6.02,
+    "nota": 6.01,
     "links": [
      {
       "veiculo": "Kyiv Independent",
@@ -4002,7 +4025,7 @@
      "Expresso (Portugal)"
     ],
     "locais": 1,
-    "nota": 5.94,
+    "nota": 5.93,
     "links": [
      {
       "veiculo": "Expresso (Portugal)",
@@ -4026,7 +4049,7 @@
      "South China Morning Post"
     ],
     "locais": 1,
-    "nota": 4.87,
+    "nota": 4.86,
     "links": [
      {
       "veiculo": "South China Morning Post",
@@ -4055,7 +4078,7 @@
      "The Guardian"
     ],
     "locais": 2,
-    "nota": 20.16,
+    "nota": 20.15,
     "links": [
      {
       "veiculo": "BBC World",
@@ -4085,6 +4108,52 @@
     ]
    },
    {
+    "titulo": "Tornadoes Are Unusual in Southern California. It’s Had Two This Week.",
+    "resumo": "“This isn’t Tornado Alley, you know,” said one meteorologist in Los Angeles.",
+    "regiao": "Estados Unidos",
+    "regioes": [
+     "Estados Unidos"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 4,
+    "veiculos": [
+     "Al Jazeera",
+     "France 24",
+     "New York Times",
+     "The Guardian"
+    ],
+    "locais": 1,
+    "nota": 16.3,
+    "links": [
+     {
+      "veiculo": "New York Times Capa",
+      "titulo": "Tornadoes Are Unusual in Southern California. It’s Had Two This Week.",
+      "link": "https://www.nytimes.com/2027/01/01/weather/tornadoes-southern-california-rare.html"
+     },
+     {
+      "veiculo": "New York Times Capa",
+      "titulo": "A Sinkhole Opened Under a Home as Storm Battered Southern California",
+      "link": "https://www.nytimes.com/2027/01/01/weather/california-sinkholes-storm.html"
+     },
+     {
+      "veiculo": "Al Jazeera",
+      "titulo": "New year storm hits California",
+      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-storm-hits-california?traffic_source=rss"
+     },
+     {
+      "veiculo": "France 24",
+      "titulo": "Powerful storm batters California",
+      "link": "https://www.france24.com/en/powerful-storm-batters-california"
+     },
+     {
+      "veiculo": "The Guardian",
+      "titulo": "California starts new year drenched by powerful winter storm",
+      "link": "https://www.theguardian.com/us-news/2027/jan/01/california-storm-rain"
+     }
+    ]
+   },
+   {
     "titulo": "Governador reduz pena de prisão perpétua de Brendan Dassey, da série 'Making a Murderer'",
     "resumo": "Brendan Dassey em corte de Manitowoc, em Wisconsin (EUA), em 2010 Sue Pischke / Herald Times Reporter via AP O governador de Wisconsin, Tony Evers, reduziu nesta sexta-feira (1º) a pena de prisão perpétua de Brendan Dassey, um homem condenado por estupro e assassinato na adolescência e cuja história foi retratada em \"Making a Murderer\". A série documental lançada pela Netflix no final de 2015 se t",
     "regiao": "Estados Unidos",
@@ -4101,7 +4170,7 @@
      "g1 Mundo"
     ],
     "locais": 3,
-    "nota": 15.91,
+    "nota": 15.9,
     "links": [
      {
       "veiculo": "g1 Mundo",
@@ -4121,42 +4190,6 @@
     ]
    },
    {
-    "titulo": "EUA voltam a bombardear o Irã e Trump fala em 'algo raramente visto na era militar moderna'",
-    "resumo": "Mídia estatal iraniana relata que explosões foram ouvidas por todo o país, inclusive na capital, Teerã.",
-    "regiao": "Estados Unidos",
-    "regioes": [
-     "Estados Unidos",
-     "Oriente Médio"
-    ],
-    "tipo": "crise",
-    "ruido": false,
-    "n_veiculos": 3,
-    "veiculos": [
-     "BBC",
-     "Folha Mundo",
-     "g1 Mundo"
-    ],
-    "locais": 1,
-    "nota": 13.46,
-    "links": [
-     {
-      "veiculo": "BBC News Brasil",
-      "titulo": "EUA voltam a bombardear o Irã e Trump fala em 'algo raramente visto na era militar moderna'",
-      "link": "https://www.bbc.com/portuguese/articles/cmd662n1wq4eo?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "veiculo": "Folha Mundo",
-      "titulo": "Ataque ao Irã tem proporção raramente vista na era militar moderna, diz Trump",
-      "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2027/01/ataque-ao-ira-tem-proporcao-raramente-vista-na-era-militar-moderna-diz-trump.shtml"
-     },
-     {
-      "veiculo": "g1 Mundo",
-      "titulo": "Trump confirma ataque dos EUA ao Irã: 'Ofensiva como poucas vezes se viu na era militar moderna'",
-      "link": "https://g1.globo.com/mundo/noticia/2027/01/01/trump-ataque-eua-ira.ghtml"
-     }
-    ]
-   },
-   {
     "titulo": "Outcry after Trump seeks use of cold war-era anti-communist law",
     "resumo": "DSA supporters push back after president directs officials to use 1954 Communist Control Act The authorization of a cold war-era anti-communist law that could potentially be used to investigate leftists and members of the Democratic Socialists of America got strong pushback from legal experts and members and supporters of the DSA, who will next week see five members sworn into Congress. Donald Tru",
     "regiao": "Estados Unidos",
@@ -4172,7 +4205,7 @@
      "The Guardian"
     ],
     "locais": 3,
-    "nota": 12.54,
+    "nota": 12.53,
     "links": [
      {
       "veiculo": "The Guardian EUA",
@@ -4192,41 +4225,6 @@
     ]
    },
    {
-    "titulo": "New year storm hits California",
-    "resumo": "Flood alerts remain in place across southern California due to a winter storm that has lasted several days",
-    "regiao": "Estados Unidos",
-    "regioes": [
-     "Estados Unidos"
-    ],
-    "tipo": "crise",
-    "ruido": false,
-    "n_veiculos": 3,
-    "veiculos": [
-     "Al Jazeera",
-     "France 24",
-     "The Guardian"
-    ],
-    "locais": 1,
-    "nota": 12.36,
-    "links": [
-     {
-      "veiculo": "Al Jazeera",
-      "titulo": "New year storm hits California",
-      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-storm-hits-california?traffic_source=rss"
-     },
-     {
-      "veiculo": "France 24",
-      "titulo": "Powerful storm batters California",
-      "link": "https://www.france24.com/en/powerful-storm-batters-california"
-     },
-     {
-      "veiculo": "The Guardian",
-      "titulo": "California starts new year drenched by powerful winter storm",
-      "link": "https://www.theguardian.com/us-news/2027/jan/01/california-storm-rain"
-     }
-    ]
-   },
-   {
     "titulo": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
     "resumo": "Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history.",
     "regiao": "Estados Unidos",
@@ -4241,7 +4239,7 @@
      "The Guardian"
     ],
     "locais": 2,
-    "nota": 10.76,
+    "nota": 10.75,
     "links": [
      {
       "veiculo": "BBC World",
@@ -4261,32 +4259,32 @@
     ]
    },
    {
-    "titulo": "Miguel Díaz-Canel dio nuevo mensaje antes de Año Nuevo tras ataque de Estados Unidos a Cuba: dijo que 'ni las amenazas ni los peligros han terminado'",
-    "resumo": "Añadió que desde la administración del presidente estadounidense buscan 'cumplir con sus intereses políticos'.",
+    "titulo": "EUA voltam a bombardear o Irã e Trump fala em 'algo raramente visto na era militar moderna'",
+    "resumo": "Mídia estatal iraniana relata que explosões foram ouvidas por todo o país, inclusive na capital, Teerã.",
     "regiao": "Estados Unidos",
     "regioes": [
      "Estados Unidos",
-     "México, América Central e Caribe"
+     "Oriente Médio"
     ],
     "tipo": "crise",
     "ruido": false,
     "n_veiculos": 2,
     "veiculos": [
-     "El Tiempo (Colômbia)",
-     "La Jornada"
+     "BBC",
+     "Folha Mundo"
     ],
-    "locais": 2,
-    "nota": 10.6,
+    "locais": 1,
+    "nota": 10.45,
     "links": [
      {
-      "veiculo": "El Tiempo (Colômbia)",
-      "titulo": "Miguel Díaz-Canel dio nuevo mensaje antes de Año Nuevo tras ataque de Estados Unidos a Cuba: dijo que 'ni las amenazas ni los peligros han terminado'",
-      "link": "https://www.eltiempo.com/mundo/latinoamerica/miguel-diaz-canel-dio-nuevo-mensaje-antes-de-ano-nuevo-tras-ataque-de-estados-unidos-a-cuba-dijo-que-ni-las-amenazas-ni-los-peligros-han-terminado-3613056"
+      "veiculo": "BBC News Brasil",
+      "titulo": "EUA voltam a bombardear o Irã e Trump fala em 'algo raramente visto na era militar moderna'",
+      "link": "https://www.bbc.com/portuguese/articles/cmd662n1wq4eo?at_medium=RSS&at_campaign=rss"
      },
      {
-      "veiculo": "La Jornada",
-      "titulo": "Cuba alerta de otro ataque de EU mañana, durante el festejo de la revolución",
-      "link": "https://www.jornada.com.mx/2026/12/31/mundo/015n1mun?partner=rss"
+      "veiculo": "Folha Mundo",
+      "titulo": "Ataque ao Irã tem proporção raramente vista na era militar moderna, diz Trump",
+      "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2027/01/ataque-ao-ira-tem-proporcao-raramente-vista-na-era-militar-moderna-diz-trump.shtml"
      }
     ]
    },
@@ -4305,7 +4303,7 @@
      "The Guardian"
     ],
     "locais": 1,
-    "nota": 10.37,
+    "nota": 10.36,
     "links": [
      {
       "veiculo": "New York Times Capa",
@@ -4335,7 +4333,7 @@
      "La Nación (Argentina)"
     ],
     "locais": 1,
-    "nota": 10.28,
+    "nota": 10.27,
     "links": [
      {
       "veiculo": "Clarín",
@@ -4350,32 +4348,61 @@
     ]
    },
    {
-    "titulo": "California Storm Photos: See How the Rain and Flooding Have Impacted Travel and Businesses",
-    "resumo": "People up and down the state are facing days of heavy rain and snow.",
+    "titulo": "Caminhão explode em Nova York e fere oito pessoas",
+    "resumo": "Um caminhão explodiu nesta sexta-feira (1º) no bairro de East Village, em Nova York , nos Estados Unidos , e deixou oito pessoas feridas, segundo o Corpo de Bombeiros. Leia mais (01/01/2027 - 19h24)",
     "regiao": "Estados Unidos",
     "regioes": [
-     "Estados Unidos",
-     "Europa central (grandes)"
+     "Estados Unidos"
     ],
     "tipo": "crise",
     "ruido": false,
     "n_veiculos": 2,
     "veiculos": [
-     "ABC News",
-     "New York Times"
+     "Folha Mundo",
+     "g1 Mundo"
     ],
     "locais": 1,
-    "nota": 10.16,
+    "nota": 10.07,
     "links": [
      {
-      "veiculo": "New York Times Capa",
-      "titulo": "California Storm Photos: See How the Rain and Flooding Have Impacted Travel and Businesses",
-      "link": "https://www.nytimes.com/2026/12/30/weather/california-storm-flooding-photos.html"
+      "veiculo": "Folha Mundo",
+      "titulo": "Caminhão explode em Nova York e fere oito pessoas",
+      "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2027/01/caminhao-explode-em-nova-york-e-fere-oito-pessoas.shtml"
      },
      {
-      "veiculo": "ABC News",
-      "titulo": "Storm Éric slams France, snarling holiday travel with wind, rain and snow",
-      "link": "https://abcnews.com/International/wireStory/storm-ric-slams-france-snarling-new-year-travel-139296783"
+      "veiculo": "g1 Mundo",
+      "titulo": "Caminhão explode em Nova York e deixa 8 feridos, 2 em estado grave",
+      "link": "https://g1.globo.com/mundo/noticia/2027/01/01/caminhao-explode-em-nova-york.ghtml"
+     }
+    ]
+   },
+   {
+    "titulo": "EUA deslocam equipamentos militares para possível novo ataque a Cuba, diz jornal",
+    "resumo": "O governo dos Estados Unidos está deslocando equipamentos militares para preparar uma possível segunda rodada de ataques contra Cuba caso o presidente Donald Trump autorize a operação, segundo autoridades americanas ouvidas pelo jornal Wall Street Journal . Leia mais (01/01/2027 - 18h56)",
+    "regiao": "Estados Unidos",
+    "regioes": [
+     "Estados Unidos",
+     "México, América Central e Caribe"
+    ],
+    "tipo": "crise",
+    "ruido": false,
+    "n_veiculos": 2,
+    "veiculos": [
+     "Folha Mundo",
+     "g1 Mundo"
+    ],
+    "locais": 1,
+    "nota": 9.95,
+    "links": [
+     {
+      "veiculo": "Folha Mundo",
+      "titulo": "EUA deslocam equipamentos militares para possível novo ataque a Cuba, diz jornal",
+      "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2027/01/eua-deslocam-equipamentos-militares-para-possivel-novo-ataque-a-cuba-diz-jornal.shtml"
+     },
+     {
+      "veiculo": "g1 Mundo",
+      "titulo": "EUA se preparam para novos ataques a Cuba, diz jornal",
+      "link": "https://g1.globo.com/mundo/noticia/2027/01/01/eua-se-preparam-para-novos-ataques-a-cuba-diz-jornal.ghtml"
      }
     ]
    }
@@ -4395,7 +4422,7 @@
      "RFI"
     ],
     "locais": 1,
-    "nota": 6.98,
+    "nota": 6.97,
     "links": [
      {
       "veiculo": "RFI Brasil",
@@ -4418,7 +4445,7 @@
      "BBC"
     ],
     "locais": 1,
-    "nota": 6.82,
+    "nota": 6.81,
     "links": [
      {
       "veiculo": "BBC News Brasil",
@@ -4441,7 +4468,7 @@
      "RFI"
     ],
     "locais": 1,
-    "nota": 6.65,
+    "nota": 6.64,
     "links": [
      {
       "veiculo": "RFI Brasil",
@@ -4464,7 +4491,7 @@
      "BBC"
     ],
     "locais": 1,
-    "nota": 6.35,
+    "nota": 6.34,
     "links": [
      {
       "veiculo": "BBC News Brasil",
@@ -4487,7 +4514,7 @@
      "Deutsche Welle"
     ],
     "locais": 1,
-    "nota": 6.1,
+    "nota": 6.09,
     "links": [
      {
       "veiculo": "DW Brasil",
@@ -4579,7 +4606,7 @@
      "ABC Color (Paraguai)"
     ],
     "locais": 1,
-    "nota": 5.39,
+    "nota": 5.38,
     "links": [
      {
       "veiculo": "ABC Color (Paraguai)",
@@ -4602,7 +4629,7 @@
      "g1 Mundo"
     ],
     "locais": 1,
-    "nota": 4.88,
+    "nota": 4.87,
     "links": [
      {
       "veiculo": "g1 Mundo",
@@ -4614,18 +4641,18 @@
   ]
  },
  "contagem": {
-  "África": 235,
-  "América do Sul": 250,
-  "México, América Central e Caribe": 122,
+  "África": 233,
+  "América do Sul": 254,
+  "México, América Central e Caribe": 124,
   "Canadá": 20,
-  "Europa além do centro": 105,
-  "Europa central (grandes)": 129,
-  "Índia e Sul da Ásia": 88,
-  "China e Leste da Ásia": 66,
+  "Europa além do centro": 106,
+  "Europa central (grandes)": 128,
+  "Índia e Sul da Ásia": 90,
+  "China e Leste da Ásia": 67,
   "Sudeste Asiático e Oceania": 7,
-  "Oriente Médio": 107,
+  "Oriente Médio": 113,
   "Rússia e Ásia Central": 15,
-  "Estados Unidos": 99,
+  "Estados Unidos": 97,
   "Brasil": 13
  },
  "fontes": [
@@ -4667,7 +4694,7 @@
   {
    "veiculo": "New York Times",
    "regiao": "Mundo",
-   "recentes": 50,
+   "recentes": 52,
    "erro": "",
    "url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
   },
@@ -4684,6 +4711,13 @@
    "recentes": 42,
    "erro": "",
    "url": "https://www.euronews.com/rss"
+  },
+  {
+   "veiculo": "RT (estatal russa)",
+   "regiao": "Mundo",
+   "recentes": 13,
+   "erro": "",
+   "url": "https://www.rt.com/rss/news/"
   },
   {
    "veiculo": "ONU News",
@@ -4912,7 +4946,7 @@
   {
    "veiculo": "El Tiempo (Colômbia)",
    "regiao": "América do Sul",
-   "recentes": 5,
+   "recentes": 4,
    "erro": "",
    "url": "https://www.eltiempo.com/rss/mundo_latinoamerica.xml"
   },
@@ -5150,7 +5184,7 @@
   {
    "veiculo": "Yonhap (Coreia do Sul)",
    "regiao": "China e Leste da Ásia",
-   "recentes": 25,
+   "recentes": 26,
    "erro": "",
    "url": "https://en.yna.co.kr/RSS/news.xml"
   },
