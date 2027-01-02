@@ -1,6 +1,6 @@
-# Radar 180: 01/01/2027, 23h57
+# Radar 180: 01/01/2027, 23h58
 
-1727 notícias lidas, 1356 histórias. Rodízio de hoje: **Europa além do centro**.
+1720 notícias lidas, 1346 histórias. Rodízio de hoje: **Europa além do centro**.
 
 ## Não dá para ignorar
 
@@ -11,14 +11,14 @@
 ## África
 
 - **Ebola outbreak surpasses 14,000 cases and 7,000 deaths in DR Congo** (África, desenvolvimento, 3 veículos: AllAfrica, MyJoyOnline (Gana), ONU News) [abrir](https://news.un.org/feed/view/en/story/2026/12/1169090)
+- **New Year’s 2027: Celebrations Around the World** (África, geral, 4 veículos: BBC, NBC News, New York Times, Washington Post) [abrir](https://www.nytimes.com/2026/12/31/world/new-years-2027-celebrations-photos.html)
 - **Scholarships Without Roofs? India’s African Students and the Siddis of Hyderabad** (África, desenvolvimento, 2 veículos: African Arguments, AllAfrica) [abrir](https://allafrica.com/stories/202612310031.html)
-- **Central Africa: 'Humanitarian Pause' in DR Congo Expected to Aid Relief Efforts But Miss Some Ebola Areas** (África, desenvolvimento, 1 veículo: AllAfrica) [abrir](https://allafrica.com/stories/202701020001.html)
 
 ## América do Sul
 
 - **Colômbia bombardeia grupo paramilitar no primeiro dia de 2027** (América do Sul, crise, 5 veículos: Deutsche Welle, Europa Press, La Nación (Argentina), La Tercera (Chile), g1 Mundo) [abrir](https://www.dw.com/pt-br/colômbia-bombardeia-grupo-paramilitar-no-primeiro-dia-de-2027/a-80333175?maca=bra-rss-br-all-1030-rdf)
 - **De la Espriella redobla su ofensiva contra los grupos armados en Colombia con un operativo que deja al menos 31 muertos** (América do Sul, crise, 4 veículos: BBC, El País, Infobae, New York Times) [abrir](https://www.infobae.com/america/the-new-york-times/2027/01/02/hay-al-menos-31-muertos-en-un-ataque-aereo-a-paramilitares-en-colombia/)
-- **El secretario de Guerra de EU promete “fuerza abrumadora” ante cualquier respuesta iraní** (América do Sul, crise, 2 veículos: ABC Color (Paraguai), Latinus (México)) [abrir](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b38678f1f2040adbceb729c054f46fa&url=https%3a%2f%2flatinus.us%2feu%2f2027%2f1%2f1%2fel-secretario-de-guerra-de-eu-promete-fuerza-abrumadora-ante-cualquier-respuesta-irani-186900.html&c=3786357955847105841&mkt=es-mx)
+- **El secretario de Guerra de EU promete “fuerza abrumadora” ante cualquier respuesta iraní** (América do Sul, crise, 2 veículos: ABC Color (Paraguai), Latinus (México)) [abrir](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3867e38bf4452bb9bee7282a47b6d4&url=https%3a%2f%2flatinus.us%2feu%2f2027%2f1%2f1%2fel-secretario-de-guerra-de-eu-promete-fuerza-abrumadora-ante-cualquier-respuesta-irani-186900.html&c=3786357955847105841&mkt=es-mx)
 
 ## Rodízio: Europa além do centro
 
@@ -30,22 +30,22 @@
 
 ### África (234)
 
+- New Year’s 2027: Celebrations Around the World (geral, 4) [abrir](https://www.nytimes.com/2026/12/31/world/new-years-2027-celebrations-photos.html)
 - Ebola outbreak surpasses 14,000 cases and 7,000 deaths in DR Congo (desenvolvimento, 3) [abrir](https://news.un.org/feed/view/en/story/2026/12/1169090)
 - Liberia: l'ancienne vice-présidente Jewel Howard-Taylor de retour en prison, accusée de trafic de drogue (geral, 3) [abrir](https://www.rfi.fr/fr/afrique/20270101-liberia-l-ancienne-vice-pr%C3%A9sidente-jewel-howard-taylor-de-retour-en-prison-accus%C3%A9e-de-trafic-de-drogue)
 - Poland condemns killings of Christians in Nigeria and Mozambique (crise, 2) [abrir](https://notesfrompoland.com/2027/01/01/poland-condemns-killings-of-christians-in-nigeria-and-mozambique/)
+- Cape Town welcomes 2027 with fireworks as world celebrates new year (geral, 2) [abrir](http://www.africanews.com/2027/01/01/cape-town-welcomes-2027-with-fireworks-as-world-celebrates-new-year/)
 - Est de la RDC: la trêve déjà fragilisée, le FRN dénonce des attaques (crise, 2) [abrir](https://www.rfi.fr/fr/afrique/20270101-est-de-la-rdc-la-tr%C3%AAve-d%C3%A9j%C3%A0-fragilis%C3%A9e-le-frn-d%C3%A9noncent-des-attaques)
-- New humanitarian pause in DR Congo already undermined by accusations (geral, 2) [abrir](http://www.africanews.com/2027/01/01/new-humanitarian-pause-in-dr-congo-already-undermined-by-accusations/)
 - DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups (crise, 2) [abrir](https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups)
+- New humanitarian pause in DR Congo already undermined by accusations (geral, 2) [abrir](http://www.africanews.com/2027/01/01/new-humanitarian-pause-in-dr-congo-already-undermined-by-accusations/)
 - Plane Crash: Gov Lawal commiserates with XEjet over of crew members (geral, 2) [abrir](https://dailytrust.com/plane-crash-gov-lawal-commiserates-with-xejet-over-of-crew-members/)
 - South Africa: Trump Cuts Rwanda, South Africa From Duty-Free Trade Pact (geral, 2) [abrir](https://allafrica.com/stories/202612310203.html)
-- CBN gives banks till September 2027 to move transaction data home (crise, 2) [abrir](https://techcabal.com/2026/12/31/cbn-data-localisation-extension-2027/)
-- Al Jazeera Journalist Killed in Strikes on Sudan Hotel (crise, 2) [abrir](https://www.nytimes.com/2026/12/31/world/africa/aljazeera-cameraman-killed-sudan-ethiopa.html)
 
 ### América do Sul (238)
 
 - Colômbia bombardeia grupo paramilitar no primeiro dia de 2027 (crise, 5) [abrir](https://www.dw.com/pt-br/colômbia-bombardeia-grupo-paramilitar-no-primeiro-dia-de-2027/a-80333175?maca=bra-rss-br-all-1030-rdf)
 - De la Espriella redobla su ofensiva contra los grupos armados en Colombia con un operativo que deja al menos 31 muertos (crise, 4) [abrir](https://www.infobae.com/america/the-new-york-times/2027/01/02/hay-al-menos-31-muertos-en-un-ataque-aereo-a-paramilitares-en-colombia/)
-- El secretario de Guerra de EU promete “fuerza abrumadora” ante cualquier respuesta iraní (crise, 2) [abrir](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b38678f1f2040adbceb729c054f46fa&url=https%3a%2f%2flatinus.us%2feu%2f2027%2f1%2f1%2fel-secretario-de-guerra-de-eu-promete-fuerza-abrumadora-ante-cualquier-respuesta-irani-186900.html&c=3786357955847105841&mkt=es-mx)
+- El secretario de Guerra de EU promete “fuerza abrumadora” ante cualquier respuesta iraní (crise, 2) [abrir](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3867e38bf4452bb9bee7282a47b6d4&url=https%3a%2f%2flatinus.us%2feu%2f2027%2f1%2f1%2fel-secretario-de-guerra-de-eu-promete-fuerza-abrumadora-ante-cualquier-respuesta-irani-186900.html&c=3786357955847105841&mkt=es-mx)
 - José Luis Manzano le puso un 9 al Gobierno de Milei y destacó la velocidad del ajuste: "Nunca se vio esta disciplina fiscal y monetaria" (geral, 2) [abrir](https://www.clarin.com/politica/jose-luis-manzano-puso-9-gobierno-milei-destaco-velocidad-ajuste-vio-disciplina-fiscal-monetaria_0_Mxch8FfkpV.html)
 - Como a América Latina volta a se dividir por causa dos EUA e de Cuba (crise, 2) [abrir](https://www.bbc.com/portuguese/articles/cr1eeg8p91xjo?at_medium=RSS&at_campaign=rss)
 - La ONU celebra la pausa humanitaria acordada por el Gobierno de RDC y el FRN (crise, 2) [abrir](https://www.europapress.es/internacional/noticia-onu-celebra-pausa-humanitaria-acordada-gobierno-rdc-frn-20270101224653.html)
@@ -57,15 +57,15 @@
 ### México, América Central e Caribe (117)
 
 - Raúl Castro afirma que Cuba 'superará os obstáculos', enquanto Trump diz que os Castros podem deixar o país (crise, 6) [abrir](https://www.bbc.com/portuguese/articles/cmgjj82nz1wyo?at_medium=RSS&at_campaign=rss)
-- Cancillería pide a mexicanos en Medio Oriente resguardarse en lugares seguros por los ataques contra Irán (crise, 3) [abrir](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b38678f1f2040adbceb729c054f46fa&url=https%3a%2f%2flatinus.us%2fmundo%2f2027%2f1%2f1%2fcancilleria-pide-a-mexicanos-en-medio-oriente-resguardarse-en-lugares-seguros-por-los-ataques-contra-iran-186899.html&c=4038806771048690527&mkt=es-mx)
+- Cancillería pide a mexicanos en Medio Oriente resguardarse en lugares seguros por los ataques contra Irán (crise, 3) [abrir](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3867e38bf4452bb9bee7282a47b6d4&url=https%3a%2f%2flatinus.us%2fmundo%2f2027%2f1%2f1%2fcancilleria-pide-a-mexicanos-en-medio-oriente-resguardarse-en-lugares-seguros-por-los-ataques-contra-iran-186899.html&c=4038806771048690527&mkt=es-mx)
 - Today in History: Jan. 1, 1804 — Haiti declares independence, becoming the first free Black republic (geral, 2) [abrir](https://haitiantimes.com/2027/01/01/haiti-declaration-of-independence-january-1-1804/)
-- US Intel Chiefs Detail Cuba's Drone Ties To China, Russia, Iran Amid Debate Over Threat (geral, 2) [abrir](https://www.rferl.org/a/cuba-attack-russia-iran-china-drone-intelligence/33931807.html)
-- Cuba says drones built at military site bombed by US were strictly for defence (crise, 2) [abrir](https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss)
 - Cuba abre visita a complexo bombardeado pelos EUA e diz que drones eram para defesa (crise, 2) [abrir](https://www.bbc.com/portuguese/articles/c6wyywx505jgo?at_medium=RSS&at_campaign=rss)
 - Rubio x Vance: o que o ataque a Cuba projeta para a sucessão de Trump (crise, 2) [abrir](https://www.bbc.com/portuguese/articles/cwlyy8v0rdygo?at_medium=RSS&at_campaign=rss)
 - Cuba admite que fabricaba drones en la base atacada por EE UU, pero solo de carácter “defensivo” (crise, 2) [abrir](https://elpais.com/america/2027-01-01/cuba-admite-que-fabricaba-drones-en-la-base-atacada-por-ee-uu-pero-solo-de-caracter-defensivo.html)
 - Expresidente Raúl Castro se pronuncia por primera vez tras el ataque de Estados Unidos a Cuba: 'Saldremos adelante y venceremos' (crise, 2) [abrir](https://www.eltiempo.com/mundo/latinoamerica/expresidente-raul-castro-se-pronuncia-por-primera-vez-tras-el-ataque-de-estados-unidos-a-cuba-saldremos-adelante-y-venceremos-3613096)
 - Raúl Castro expresses confidence that Cubans can ‘overcome all obstacles’ (crise, 2) [abrir](https://www.theguardian.com/world/2027/jan/01/raul-castro-confidence-cubans-overcome-obstacles)
+- No habrá doble Hoy No Circula el 2 de enero: suspenden contingencia ambiental en la CDMX y Estado de México (geral, 1) [abrir](https://www.infobae.com/mexico/2027/01/02/no-habra-doble-hoy-no-circula-el-2-de-enero-suspenden-contingencia-ambiental-en-la-cdmx-y-estado-de-mexico/)
+- 7 stories to watch in Mexico in 2027 (geral, 1) [abrir](https://mexiconewsdaily.com/news/mexico-2027-stories-to-watch/)
 
 ### Canadá (17)
 
@@ -93,33 +93,33 @@
 - “Adoro criadores de conteúdo, quero ver sempre o que fazem. (...) Mas façam coisas mais curtas, não tenho tempo para parte 2, parte 3” (geral, 1) [abrir](https://expresso.pt/podcasts/irritacoes/2027-01-01-adoro-criadores-de-conteudo-quero-ver-sempre-o-que-fazem.--.--mas-facam-coisas-mais-curtas-nao-tenho-tempo-para-parte-2-parte-3-9d89dd27)
 - Grécia é o 1° país da UE a proibir redes sociais a menores de 15 anos (geral, 1) [abrir](https://www.dw.com/pt-br/grécia-é-o-1°-país-da-ue-a-proibir-redes-sociais-a-menores-de-15-anos/a-80333186?maca=bra-rss-br-all-1030-rdf)
 
-### Europa central (grandes) (122)
+### Europa central (grandes) (119)
 
 - Reino Unido proíbe venda de tabaco a nascidos a partir de 2009, mesmo após os 18 anos (geral, 5) [abrir](https://www.rfi.fr/br/europa/20270101-reino-unido-pro%C3%ADbe-venda-de-tabaco-a-nascidos-a-partir-de-2009-mesmo-ap%C3%B3s-os-18-anos)
-- Pope urges peace and salvation for world dominated by 'worship of power' (geral, 5) [abrir](https://www.npr.org/2027/01/01/g-s1-162028/pope-new-year-message)
 - Macron delivers his final New Year's address ahead of departure this spring (geral, 5) [abrir](https://www.france24.com/en/macron-delivers-his-final-new-year-s-address-ahead-of-departure-this-spring)
+- Pope urges peace and salvation for world dominated by 'worship of power' (geral, 4) [abrir](https://www.npr.org/2027/01/01/g-s1-162028/pope-new-year-message)
 - 'Every step we take is a victory': One year on from deadly Swiss ski resort fire (crise, 4) [abrir](https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss)
 - France reels as ‘unprecedented’ Storm Eric leaves 550,000 without power (geral, 3) [abrir](https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power?traffic_source=rss)
-- First European country introduces lifetime cigarette sales ban (geral, 2) [abrir](https://rt-english.com/news/650885-uk-tobacco-sale-ban/?utm_source=rss&utm_medium=rss&utm_campaign=RSS)
 - EN DIRECT, tempête Eric : 550 000 foyers privés d’électricité en France, le gouvernement appelle à « la plus grande prudence » dans les départements touchés (crise, 2) [abrir](https://www.lemonde.fr/planete/live/2027/01/01/en-direct-tempete-eric-550-000-foyers-prives-d-electricite-en-france-le-gouvernement-appelle-a-la-plus-grande-prudence-dans-les-departements-touches_6827295_3244.html)
 - Germans debate ban after fireworks kill at least two during New Year celebrations (crise, 2) [abrir](https://www.euronews.com/2027/01/01/germans-debate-ban-after-fireworks-kill-at-least-two-during-new-year-celebrations)
 - Reino Unido retira “provisionalmente” a su personal en Irán debido a la “situación de seguridad” (geral, 2) [abrir](https://www.latercera.com/mundo/noticia/reino-unido-retira-provisionalmente-a-su-personal-en-iran-debido-a-la-situacion-de-seguridad/)
 - Papa faz apelo à proteção da vida e da liberdade religiosa em Moçambique (geral, 2) [abrir](https://expresso.pt/religiao/2027-01-01-papa-faz-apelo-a-protecao-da-vida-e-da-liberdade-religiosa-em-mocambique-bef92cf4)
+- Latest news bulletin | January 1st, 2027 – Evening (geral, 2) [abrir](https://www.euronews.com/video/2027/01/01/latest-news-bulletin-january-1st-2027-evening)
 
-### Índia e Sul da Ásia (91)
+### Índia e Sul da Ásia (75)
 
-- New Year’s 2027: Celebrations Around the World (geral, 6) [abrir](https://www.nytimes.com/2026/12/31/world/new-years-2027-celebrations-photos.html)
 - Avalanches kill dozens in the Indian Himalayas (crise, 5) [abrir](https://www.npr.org/2027/01/01/nx-s1-6097335/avalanches-kill-dozens-in-the-indian-himalayas)
 - Avalanches em Caxemira mataram pelo menos 72 pessoas (crise, 4) [abrir](https://expresso.pt/asia/2027-01-01-avalanches-em-caxemira-mataram-pelo-menos-72-pessoas-4bf0f786)
-- Deep snow, bad weather hamper rescue efforts at avalanche site in occupied Kashmir (crise, 2) [abrir](https://www.dawn.com/news/2055228/deep-snow-bad-weather-hamper-rescue-efforts-at-avalanche-site-in-occupied-kashmir)
+- Two children among seven burnt alive in Andhra Pradesh after truck collides with cars - WION (geral, 2) [abrir](https://news.google.com/rss/articles/CBMizwFBVV95cUxPd29ITF80YVlCeGxGZzB1NnAtcmtJTjVqNTBPeXZXaWZIWWN0UmZ2ckFHTEFZWWYtTTlKMTZ6cXQtMU8xQ3dsZGJYYV9GZ2hCWmN3OXBId1hGWnROWEF5cG5pNnJjeFAzTUdjUWk3c0VhZW0zOFlNVkpXVFkzR2pHZGh5NkFuUVpOLUVfNmM5UGhjZEtzQm5fVlZHdnNXOFV4cmV2YXk2ZWNvUW5pRVpkVk1SYlNyVjBuWXpFa2FZYmRSV2J2b2J6SXd5eFl1OGPSAdQBQVVfeXFMTWVoYXJXYWh0am9SbmJub1lieEVuclVjSDJkWWJ2eG5kODhtZmJmMUJkNTZSbTUxVjlaX1EtT3J2WGFTUTlLWU1mdkpSYkJtUFpfaXVSdXZodnh0MmhQWk85ZXJuUDQ4T0tXaXMzQzhzNHoxY0FqN2ozdUt6MXB2TWhZbERsdG5JZ2l1blZHdHNxV0hVSk5ISWhsSHhrd1lKLTQ1aGFTemc4NzVYSk00Z2JZU1NZdVB3MkZVa0h0OXo0X3BjV2RjTFhvWXJfYXY5QmRpc28?oc=5)
 - ACB to use AI to track assets held by benamis of corrupt officials: DG (geral, 1) [abrir](https://www.thehindu.com/news/national/andhra-pradesh/acb-to-use-ai-to-track-assets-held-by-benamis-of-corrupt-officials-dg/article71880360.ece)
 - Karnataka gets new Chief Justice (geral, 1) [abrir](https://www.thehindu.com/news/national/karnataka/karnataka-gets-new-chief-justice/article71881192.ece)
 - J&K avalanche updates on January 1, 2027: Death toll rises to 72; J&K CM says inquiry ordered into delay in mitigation works (crise, 1) [abrir](https://www.thehindu.com/news/national/jammu-and-kashmir/jammu-kashmir-bandipora-gurez-avalanche-death-toll-rescue-operations-weather-today-live-updates-january-1-2027/article71878842.ece)
 - Before Deadly Kashmir Avalanche, Villagers Warned of Danger Above Them (crise, 1) [abrir](https://www.nytimes.com/2027/01/01/world/asia/kashmir-avalanche-india-rescue.html)
 - Maharashtra to set up medicine warehouses with cold-chain facilities in 20 districts, including Mumbai (crise, 1) [abrir](https://www.thehindu.com/news/national/maharashtra/maharashtra-to-set-up-medicine-warehouses-with-cold-chain-facilities-in-20-districts-including-mumbai/article71880870.ece)
-- National cybersecurity capabilities must be aligned with modern requirements, PM says (geral, 1) [abrir](https://www.dawn.com/news/2055209/national-cybersecurity-capabilities-must-be-aligned-with-modern-requirements-pm-says)
+- Bank of Maharashtra 92.54cr cyber fraud: Indian woman shared account details with Chinese nationals in exchange for crypto - WION (geral, 1) [abrir](https://news.google.com/rss/articles/CBMi_wFBVV95cUxOZ1JKRlpaZDdXTHRSWkE1YnZTWFFyQktWMVZmVTlmV19BcHZRVDN5SC1fenNUTDBFLVFPLVBVTDRKdHp2LVVCdGFQTlJaM2ZSbl9xSmFDb0pEUkRoby1keFVYNzNZUGZBa3BvNVUwcnB6MFlhMUhqN2s1cUExcm5kZ2k0MXZqYW5JQTFPYnFvTTZ0Ml95Wkc4NnpEMndDZ2x3U2g5Q3RIdnEyZldfcFQ1RmJzQUpDcW8zYjM4RWI3LVUtUm9WRTlyNFJCanpGaTBkWEYwaGdfaVJKSGswaDBhc3NjT2ZQYWNFZUJZS1ZoSXZXdWpobGY0SkNRQzVEYm_SAYQCQVVfeXFMTURPbEJOd1pjQ2E5Tjl1VC1jMTlnTGZ4NFN2NjRkNEdDX0NELXdQaUFLNmNhN01QOGNNczVrZnFuenJYZkFPaWR4VjJuOThmMmlIN08xNExPelJMNjNYY1VYdGRDZEJheEx4azdXTjYxYnlhb19UekFuMFBLWGdLRktWMVhXQkNlMjBxUXowRUxyS3FkY1F0Zl82X0hxRk9fdjV5LXBnWVRza0FxTzZva3dVZmRoZzBTZTJLUUt1QUNHOXpfYzBKWmJrYU9KdFJFT1cteTRXSHlLZ0xuNG1jVk9DLTc1eXNnRzhDM3BVcGNVb2tEbTg4S2V4WnNZTmNiQW1wOFc?oc=5)
+- SBI data theft case: Maharashtra Cyber arrests 20-year-old polytechnic student from Madhya Pradesh (geral, 1) [abrir](https://www.thehindu.com/news/national/sbi-data-theft-case-maharashtra-cyber-arrests-20-year-old-polytechnic-student-from-madhya-pradesh/article71880729.ece)
 
-### China e Leste da Ásia (66)
+### China e Leste da Ásia (67)
 
 - South Korea’s annual exports rise fastest in 53 years on AI boom amid uneven growth fears (desenvolvimento, 2) [abrir](https://www.scmp.com/week-asia/economics/article/3380095/south-koreas-annual-exports-rise-fastest-53-years-ai-boom-amid-uneven-growth-fears)
 - What to Know About the UK’s New Smoking Ban, And Who It Affects (geral, 2) [abrir](https://www.nytimes.com/2027/01/01/world/europe/uk-smoking-ban-tobacco.html)
@@ -132,8 +132,9 @@
 - Frédéric Dabi : « Les dix personnalités préférées des 15-24 ans et celles des 65 ans et plus n’ont plus un seul nom en commun » (geral, 1) [abrir](https://www.lefigaro.fr/vox/societe/frederic-dabi-les-dix-personnalites-preferees-des-15-24-ans-et-celles-des-65-ans-et-plus-n-ont-plus-un-seul-nom-en-commun-20270101)
 - BMW und Mercedes: Rückruf von fast 800.000 Autos in China (geral, 1) [abrir](https://www.spiegel.de/wirtschaft/unternehmen/bmw-und-mercedes-rueckruf-von-fast-800-000-autos-in-china-a-738c706c-3382-451f-923a-629d8b605c4d#ref=rss)
 
-### Sudeste Asiático e Oceania (8)
+### Sudeste Asiático e Oceania (9)
 
+- Keralam govt. sparks controversy by marking Ayodhya temple consecration day on State calendar (geral, 2) [abrir](https://www.thehindu.com/news/national/kerala/keralam-govt-sparks-controversy-by-marking-ayodhya-temple-consecration-day-on-state-calendar/article71881122.ece)
 - Flash floods hit Indonesia’s Sulawesi island, leaving at least 4 dead and 13 missing (crise, 1) [abrir](https://abcnews.com/International/wireStory/flash-floods-hit-indonesias-sulawesi-island-leaving-4-139296098)
 - Perth in line for hottest day of summer as extreme heatwave grips WA and northern Australia (crise, 1) [abrir](https://www.theguardian.com/australia-news/2027/jan/02/perth-in-line-for-hottest-day-of-summer-as-extreme-heatwave-grips-wa-and-northern-australia)
 - Cambodia Says It Arrested a North Korean Cyber Scammer (geral, 1) [abrir](https://www.nytimes.com/2027/01/01/world/asia/cambodia-scam-crypto-north-korea.html)
@@ -174,12 +175,12 @@
 - Governador reduz pena de prisão perpétua de Brendan Dassey, da série 'Making a Murderer' (crise, 3) [abrir](https://g1.globo.com/pop-arte/tv-e-series/noticia/2027/01/01/governador-reduz-pena-de-prisao-perpetua-de-brendan-dassey-da-serie-making-a-murderer.ghtml)
 - EUA lançam "mãe de todas as bombas" no Irã (crise, 3) [abrir](https://www.dw.com/pt-br/eua-lançam-mãe-de-todas-as-bombas-no-irã/a-80334286?maca=bra-rss-br-all-1030-rdf)
 - Outcry after Trump seeks use of cold war-era anti-communist law (crise, 2) [abrir](https://www.theguardian.com/us-news/2027/jan/01/trump-anti-communist-law-reaction)
+- Virginia governor declares state of emergency to tackle cyber threats (crise, 2) [abrir](https://www.theguardian.com/us-news/2027/jan/01/virginia-state-of-emergency-cyber-threats)
 - Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles (crise, 2) [abrir](https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss)
 - Cómo es la “madre de todas las bombas” que Estados Unidos lanzó contra Irán (crise, 2) [abrir](https://www.infobae.com/estados-unidos/2027/01/02/como-es-la-madre-de-todas-las-bombas-que-estados-unidos-lanzo-contra-iran/)
 - EUA voltam a bombardear o Irã e Trump fala em 'algo raramente visto na era militar moderna' (crise, 2) [abrir](https://www.bbc.com/portuguese/articles/cmd662n1wq4eo?at_medium=RSS&at_campaign=rss)
 - JetBlue Plane Evacuated in Florida After Landing With Its Nose Gear Up (geral, 2) [abrir](https://www.nytimes.com/2027/01/01/us/jetblue-plane-crash-fort-lauderdale.html)
 - Trump y su equipo analizan las medidas que tomarán contra Irán (geral, 2) [abrir](https://www.jornada.com.mx/2026/12/31/mundo/019n2mun?partner=rss)
-- California top court rejects Newsom bid to commute hundreds of death sentences (crise, 2) [abrir](https://www.theguardian.com/us-news/2027/jan/01/california-supreme-court-gavin-newsom-mass-commutations-death-row)
 
 ### Brasil (13)
 
@@ -194,20 +195,21 @@
 - Brasil felicita a Pollard pero critica la "incapacidad" del Consejo de Seguridad de la ONU (geral, 1) [abrir](https://www.abc.com.py/internacionales/2027/01/01/brasil-felicita-a-pollard-pero-critica-la-incapacidad-del-consejo-de-seguridad-de-la-onu/)
 - Ano Novo 2027: veja a virada no Brasil e no mundo (geral, 1) [abrir](https://g1.globo.com/mundo/ao-vivo/ano-novo-2027.ghtml)
 
-## Fontes com problema (20 de 111)
+## Fontes com problema (21 de 111)
 
-- WION (Índia): HTTPError: HTTP Error 404: Not Found
 - How we made it in Africa: abriu, mas nada recente
 - Daily Maverick (África do Sul): abriu, mas nada recente
 - Premium Times (Nigéria): sem itens
 - MercoPress: abriu, mas nada recente
 - Buenos Aires Times: HTTPError: HTTP Error 504: Gateway Timeout
 - NODAL: URLError: <urlopen error [Errno 111] Connection refused>
+- Dawn (Paquistão): HTTPError: HTTP Error 403: Forbidden
 - Nikkei Asia: abriu, mas nada recente
 - RNZ Pacific: abriu, mas nada recente
 - Middle East Eye: sem itens
 - The Independent: sem itens
 - La Nación (Costa Rica): HTTPError: HTTP Error 404: Not Found
+- Le Monde diplomatique: URLError: <urlopen error [Errno 101] Network is unreachable>
 - The Daily Star (Bangladesh): abriu, mas nada recente
 - Addis Standard (Etiópia): HTTPError: HTTP Error 403: Forbidden
 - Morocco World News: HTTPError: HTTP Error 403: Forbidden

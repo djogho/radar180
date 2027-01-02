@@ -1,7 +1,7 @@
 {
- "gerado": "2027-01-01T23:57-03:00",
- "noticias_lidas": 1727,
- "historias": 1356,
+ "gerado": "2027-01-01T23:58-03:00",
+ "noticias_lidas": 1720,
+ "historias": 1346,
  "rodizio_do_dia": "Europa além do centro",
  "vagas": {
   "nao_ignorar": [
@@ -263,6 +263,48 @@
     ]
    },
    {
+    "titulo": "New Year’s 2027: Celebrations Around the World",
+    "resumo": "See how people across the globe ushered in the new year.",
+    "regiao": "África",
+    "regioes": [
+     "África",
+     "Europa central (grandes)"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 4,
+    "veiculos": [
+     "BBC",
+     "NBC News",
+     "New York Times",
+     "Washington Post"
+    ],
+    "locais": 2,
+    "nota": 17.42,
+    "links": [
+     {
+      "veiculo": "New York Times África",
+      "titulo": "New Year’s 2027: Celebrations Around the World",
+      "link": "https://www.nytimes.com/2026/12/31/world/new-years-2027-celebrations-photos.html"
+     },
+     {
+      "veiculo": "Washington Post",
+      "titulo": "See how the world celebrated to welcome in 2027",
+      "link": "https://www.washingtonpost.com/world/2027/01/01/see-how-world-celebrated-welcome-2027/"
+     },
+     {
+      "veiculo": "NBC News",
+      "titulo": "Watch New Year’s 2027 celebrations from around the world in 3 minutes",
+      "link": "https://www.nbcnews.com/video/watch-new-year-s-2027-celebrations-from-around-the-world-in-3-minutes-276160581656"
+     },
+     {
+      "veiculo": "BBC World",
+      "titulo": "In pictures: World rings in new year with spectacular celebrations",
+      "link": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
     "titulo": "Scholarships Without Roofs? India’s African Students and the Siddis of Hyderabad",
     "resumo": "Farah, an African undergraduate in Hyderabad, never even applied for a room at Osmania University’s international hostel. ‘The page says male postgraduate and doctoral only. I read it once and stopped looking.’ She attends an affiliated college. The college runs its own affairs and Osmania awards the degree. She rents a room in Tolichowki, a neighbourhood in western Hyderabad, with two other stude",
     "regiao": "África",
@@ -291,29 +333,6 @@
       "link": "https://africanarguments.org/2026/12/scholarships-without-roofs-indias-african-students-and-the-siddis-of-hyderabad/?utm_source=rss&utm_medium=rss&utm_campaign=scholarships-without-roofs-indias-african-students-and-the-siddis-of-hyderabad"
      }
     ]
-   },
-   {
-    "titulo": "Central Africa: 'Humanitarian Pause' in DR Congo Expected to Aid Relief Efforts But Miss Some Ebola Areas",
-    "resumo": "[allAfrica] A one-month humanitarian pause took effect late Thursday in parts of North and South Kivu provinces in the Democratic Republic of the Congo. The ceasefire follows an agreement between the DR Congo government in Kinshasa and a coalition of rebel groups known as the Front for the Refoundation of the Nation (FRN), headed by former Congolese President Joseph Kabila.",
-    "regiao": "África",
-    "regioes": [
-     "África"
-    ],
-    "tipo": "desenvolvimento",
-    "ruido": false,
-    "n_veiculos": 1,
-    "veiculos": [
-     "AllAfrica"
-    ],
-    "locais": 1,
-    "nota": 7.4,
-    "links": [
-     {
-      "veiculo": "AllAfrica",
-      "titulo": "Central Africa: 'Humanitarian Pause' in DR Congo Expected to Aid Relief Efforts But Miss Some Ebola Areas",
-      "link": "https://allafrica.com/stories/202701020001.html"
-     }
-    ]
    }
   ],
   "america_do_sul": [
@@ -335,7 +354,7 @@
      "g1 Mundo"
     ],
     "locais": 3,
-    "nota": 21.95,
+    "nota": 21.94,
     "links": [
      {
       "veiculo": "DW Brasil",
@@ -422,12 +441,12 @@
      "Latinus (México)"
     ],
     "locais": 2,
-    "nota": 11.83,
+    "nota": 11.93,
     "links": [
      {
       "veiculo": "Latinus (México)",
       "titulo": "El secretario de Guerra de EU promete “fuerza abrumadora” ante cualquier respuesta iraní",
-      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b38678f1f2040adbceb729c054f46fa&url=https%3a%2f%2flatinus.us%2feu%2f2027%2f1%2f1%2fel-secretario-de-guerra-de-eu-promete-fuerza-abrumadora-ante-cualquier-respuesta-irani-186900.html&c=3786357955847105841&mkt=es-mx"
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3867e38bf4452bb9bee7282a47b6d4&url=https%3a%2f%2flatinus.us%2feu%2f2027%2f1%2f1%2fel-secretario-de-guerra-de-eu-promete-fuerza-abrumadora-ante-cualquier-respuesta-irani-186900.html&c=3786357955847105841&mkt=es-mx"
      },
      {
       "veiculo": "ABC Color (Paraguai)",
@@ -557,6 +576,48 @@
  "por_regiao": {
   "África": [
    {
+    "titulo": "New Year’s 2027: Celebrations Around the World",
+    "resumo": "See how people across the globe ushered in the new year.",
+    "regiao": "África",
+    "regioes": [
+     "África",
+     "Europa central (grandes)"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 4,
+    "veiculos": [
+     "BBC",
+     "NBC News",
+     "New York Times",
+     "Washington Post"
+    ],
+    "locais": 2,
+    "nota": 17.42,
+    "links": [
+     {
+      "veiculo": "New York Times África",
+      "titulo": "New Year’s 2027: Celebrations Around the World",
+      "link": "https://www.nytimes.com/2026/12/31/world/new-years-2027-celebrations-photos.html"
+     },
+     {
+      "veiculo": "Washington Post",
+      "titulo": "See how the world celebrated to welcome in 2027",
+      "link": "https://www.washingtonpost.com/world/2027/01/01/see-how-world-celebrated-welcome-2027/"
+     },
+     {
+      "veiculo": "NBC News",
+      "titulo": "Watch New Year’s 2027 celebrations from around the world in 3 minutes",
+      "link": "https://www.nbcnews.com/video/watch-new-year-s-2027-celebrations-from-around-the-world-in-3-minutes-276160581656"
+     },
+     {
+      "veiculo": "BBC World",
+      "titulo": "In pictures: World rings in new year with spectacular celebrations",
+      "link": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
     "titulo": "Ebola outbreak surpasses 14,000 cases and 7,000 deaths in DR Congo",
     "resumo": "More than 14,000 confirmed Ebola cases and 7,184 deaths have been recorded across eight provinces of the Democratic Republic of the Congo (DRC) since the latest outbreak of the virus according to the Congolese health authorities.",
     "regiao": "África",
@@ -685,6 +746,36 @@
     ]
    },
    {
+    "titulo": "Cape Town welcomes 2027 with fireworks as world celebrates new year",
+    "resumo": "South African President Cyril Ramaphosa also delivered a New Year message, saying the country was entering 2027 in a stronger position, amid hopes for continued progress and economic improvement.",
+    "regiao": "África",
+    "regioes": [
+     "África",
+     "Índia e Sul da Ásia"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 2,
+    "veiculos": [
+     "Africanews",
+     "The Hindu"
+    ],
+    "locais": 2,
+    "nota": 10.69,
+    "links": [
+     {
+      "veiculo": "Africanews",
+      "titulo": "Cape Town welcomes 2027 with fireworks as world celebrates new year",
+      "link": "http://www.africanews.com/2027/01/01/cape-town-welcomes-2027-with-fireworks-as-world-celebrates-new-year/"
+     },
+     {
+      "veiculo": "The Hindu",
+      "titulo": "New Year celebrations Highlights: World welcomes 2027 with hopes and reflection",
+      "link": "https://www.thehindu.com/news/international/new-year-celebrations-across-world-2027/article71876204.ece"
+     }
+    ]
+   },
+   {
     "titulo": "Est de la RDC: la trêve déjà fragilisée, le FRN dénonce des attaques",
     "resumo": "Dans l'est de la RDC, les rebelles du Front pour la refondation de la nation (FRN) ont dénoncé, vendredi 1er janvier, des attaques subies quelques heures seulement après l'entrée en vigueur de la « pause humanitaire » d'un mois renouvelable, signée avec le gouvernement congolais. La plupart des observateurs se font peu d'illusions sur l'effectivité de cette nouvelle trêve.",
     "regiao": "África",
@@ -719,52 +810,6 @@
     ]
    },
    {
-    "titulo": "New humanitarian pause in DR Congo already undermined by accusations",
-    "resumo": "The one-month humanitarian pause agreed upon between the Congolese government and the Front for the Refoundation of the Nation is already facing its first tensions.",
-    "regiao": "África",
-    "regioes": [
-     "África",
-     "Oriente Médio",
-     "Estados Unidos"
-    ],
-    "tipo": "geral",
-    "ruido": false,
-    "n_veiculos": 2,
-    "veiculos": [
-     "Africanews",
-     "AllAfrica"
-    ],
-    "locais": 1,
-    "nota": 10.28,
-    "links": [
-     {
-      "veiculo": "Africanews",
-      "titulo": "New humanitarian pause in DR Congo already undermined by accusations",
-      "link": "http://www.africanews.com/2027/01/01/new-humanitarian-pause-in-dr-congo-already-undermined-by-accusations/"
-     },
-     {
-      "veiculo": "AllAfrica",
-      "titulo": "Congo-Kinshasa: DR Congo - UN Chief Urges All Sides to Honour One-Month 'Humanitarian Pause'",
-      "link": "https://allafrica.com/stories/202701010257.html"
-     },
-     {
-      "veiculo": "AllAfrica",
-      "titulo": "Congo-Kinshasa: Joint Statement on a Humanitarian Pause in DR Congo",
-      "link": "https://allafrica.com/stories/202701010196.html"
-     },
-     {
-      "veiculo": "AllAfrica",
-      "titulo": "Congo-Kinshasa: AU Chairman Welcomes Humanitarian Pause in the Democratic Republic of the Congo",
-      "link": "https://allafrica.com/stories/202701010197.html"
-     },
-     {
-      "veiculo": "AllAfrica",
-      "titulo": "Congo-Kinshasa: Kinshasa, FRN Agree to Humanitarian Pause",
-      "link": "https://allafrica.com/stories/202701010199.html"
-     }
-    ]
-   },
-   {
     "titulo": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
     "resumo": "Agreement covers areas of country’s east where conflict has made it harder to contain deadly outbreak of Ebola The Democratic Republic of the Congo government and rebel groups have agreed to a one-month ceasefire in the country’s east, where conflict has made it harder to contain an outbreak of Ebola. The ceasefire, described as a “humanitarian pause”, between the government and the Front for the ",
     "regiao": "África",
@@ -790,6 +835,52 @@
       "veiculo": "France 24",
       "titulo": "DR Congo and rebel alliance agree to month-long ceasefire",
       "link": "https://www.france24.com/en/tv-shows/eye-on-africa/20270101-dr-congo-and-rebel-alliance-agree-to-month-long-ceasefire"
+     }
+    ]
+   },
+   {
+    "titulo": "New humanitarian pause in DR Congo already undermined by accusations",
+    "resumo": "The one-month humanitarian pause agreed upon between the Congolese government and the Front for the Refoundation of the Nation is already facing its first tensions.",
+    "regiao": "África",
+    "regioes": [
+     "África",
+     "Oriente Médio",
+     "Estados Unidos"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 2,
+    "veiculos": [
+     "Africanews",
+     "AllAfrica"
+    ],
+    "locais": 1,
+    "nota": 10.27,
+    "links": [
+     {
+      "veiculo": "Africanews",
+      "titulo": "New humanitarian pause in DR Congo already undermined by accusations",
+      "link": "http://www.africanews.com/2027/01/01/new-humanitarian-pause-in-dr-congo-already-undermined-by-accusations/"
+     },
+     {
+      "veiculo": "AllAfrica",
+      "titulo": "Congo-Kinshasa: DR Congo - UN Chief Urges All Sides to Honour One-Month 'Humanitarian Pause'",
+      "link": "https://allafrica.com/stories/202701010257.html"
+     },
+     {
+      "veiculo": "AllAfrica",
+      "titulo": "Congo-Kinshasa: Joint Statement on a Humanitarian Pause in DR Congo",
+      "link": "https://allafrica.com/stories/202701010196.html"
+     },
+     {
+      "veiculo": "AllAfrica",
+      "titulo": "Congo-Kinshasa: AU Chairman Welcomes Humanitarian Pause in the Democratic Republic of the Congo",
+      "link": "https://allafrica.com/stories/202701010197.html"
+     },
+     {
+      "veiculo": "AllAfrica",
+      "titulo": "Congo-Kinshasa: Kinshasa, FRN Agree to Humanitarian Pause",
+      "link": "https://allafrica.com/stories/202701010199.html"
      }
     ]
    },
@@ -881,65 +972,6 @@
       "link": "https://www.myjoyonline.com/african-union-raises-concerns-over-us-measures-affecting-somalia-rwanda-and-south-africa/"
      }
     ]
-   },
-   {
-    "titulo": "CBN gives banks till September 2027 to move transaction data home",
-    "resumo": "The Central Bank of Nigeria (CBN) has extended the deadline for banks and payment service providers to localise payment transaction data by nine months, moving the compliance date from January 1 to September 30, 2027. While recent inspections confirmed that domestic data centres have the capacity to host the data, the extension gives financial institutions more time to finalise contracts, test sys",
-    "regiao": "África",
-    "regioes": [
-     "África"
-    ],
-    "tipo": "crise",
-    "ruido": false,
-    "n_veiculos": 2,
-    "veiculos": [
-     "AllAfrica",
-     "TechCabal"
-    ],
-    "locais": 1,
-    "nota": 9.58,
-    "links": [
-     {
-      "veiculo": "TechCabal",
-      "titulo": "CBN gives banks till September 2027 to move transaction data home",
-      "link": "https://techcabal.com/2026/12/31/cbn-data-localisation-extension-2027/"
-     },
-     {
-      "veiculo": "AllAfrica Negócios",
-      "titulo": "Nigeria: CBN Extends Data Localisation Deadline for Banks, Fintechs to Sept 2027",
-      "link": "https://allafrica.com/stories/202701010007.html"
-     }
-    ]
-   },
-   {
-    "titulo": "Al Jazeera Journalist Killed in Strikes on Sudan Hotel",
-    "resumo": "Eltayib Hassan, a cameraman, was among three civilians killed in drone strikes, as clashes between Sudan and Ethiopia risk a wider conflict between the two countries.",
-    "regiao": "África",
-    "regioes": [
-     "África",
-     "Estados Unidos"
-    ],
-    "tipo": "crise",
-    "ruido": false,
-    "n_veiculos": 2,
-    "veiculos": [
-     "AllAfrica",
-     "New York Times"
-    ],
-    "locais": 1,
-    "nota": 9.48,
-    "links": [
-     {
-      "veiculo": "New York Times África",
-      "titulo": "Al Jazeera Journalist Killed in Strikes on Sudan Hotel",
-      "link": "https://www.nytimes.com/2026/12/31/world/africa/aljazeera-cameraman-killed-sudan-ethiopa.html"
-     },
-     {
-      "veiculo": "AllAfrica",
-      "titulo": "Sudan: Al Jazeera Cameraman Eltayib Hassan Killed in Drone Strike in Sudan",
-      "link": "https://allafrica.com/stories/202701010023.html"
-     }
-    ]
    }
   ],
   "América do Sul": [
@@ -961,7 +993,7 @@
      "g1 Mundo"
     ],
     "locais": 3,
-    "nota": 21.95,
+    "nota": 21.94,
     "links": [
      {
       "veiculo": "DW Brasil",
@@ -1048,12 +1080,12 @@
      "Latinus (México)"
     ],
     "locais": 2,
-    "nota": 11.83,
+    "nota": 11.93,
     "links": [
      {
       "veiculo": "Latinus (México)",
       "titulo": "El secretario de Guerra de EU promete “fuerza abrumadora” ante cualquier respuesta iraní",
-      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b38678f1f2040adbceb729c054f46fa&url=https%3a%2f%2flatinus.us%2feu%2f2027%2f1%2f1%2fel-secretario-de-guerra-de-eu-promete-fuerza-abrumadora-ante-cualquier-respuesta-irani-186900.html&c=3786357955847105841&mkt=es-mx"
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3867e38bf4452bb9bee7282a47b6d4&url=https%3a%2f%2flatinus.us%2feu%2f2027%2f1%2f1%2fel-secretario-de-guerra-de-eu-promete-fuerza-abrumadora-ante-cualquier-respuesta-irani-186900.html&c=3786357955847105841&mkt=es-mx"
      },
      {
       "veiculo": "ABC Color (Paraguai)",
@@ -1337,12 +1369,12 @@
      "Todo Noticias (Argentina)"
     ],
     "locais": 2,
-    "nota": 14.77,
+    "nota": 14.76,
     "links": [
      {
       "veiculo": "Latinus (México)",
       "titulo": "Cancillería pide a mexicanos en Medio Oriente resguardarse en lugares seguros por los ataques contra Irán",
-      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b38678f1f2040adbceb729c054f46fa&url=https%3a%2f%2flatinus.us%2fmundo%2f2027%2f1%2f1%2fcancilleria-pide-a-mexicanos-en-medio-oriente-resguardarse-en-lugares-seguros-por-los-ataques-contra-iran-186899.html&c=4038806771048690527&mkt=es-mx"
+      "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3867e38bf4452bb9bee7282a47b6d4&url=https%3a%2f%2flatinus.us%2fmundo%2f2027%2f1%2f1%2fcancilleria-pide-a-mexicanos-en-medio-oriente-resguardarse-en-lugares-seguros-por-los-ataques-contra-iran-186899.html&c=4038806771048690527&mkt=es-mx"
      },
      {
       "veiculo": "Todo Noticias (Argentina)",
@@ -1383,67 +1415,6 @@
       "veiculo": "Yonhap (Coreia do Sul)",
       "titulo": "Today in Korean history",
       "link": "https://en.yna.co.kr/view/AEN20270101001500320"
-     }
-    ]
-   },
-   {
-    "titulo": "US Intel Chiefs Detail Cuba's Drone Ties To China, Russia, Iran Amid Debate Over Threat",
-    "resumo": "A newly declassified US intelligence assessment seen by RFE/RL has shed fresh light on Cuba's expanding military drone program and its growing security cooperation with Russia, Iran, China, and Nicaragua.",
-    "regiao": "México, América Central e Caribe",
-    "regioes": [
-     "México, América Central e Caribe",
-     "China e Leste da Ásia",
-     "Oriente Médio"
-    ],
-    "tipo": "geral",
-    "ruido": false,
-    "n_veiculos": 2,
-    "veiculos": [
-     "Al Jazeera",
-     "Radio Free Europe"
-    ],
-    "locais": 2,
-    "nota": 11.64,
-    "links": [
-     {
-      "veiculo": "Radio Free Europe",
-      "titulo": "US Intel Chiefs Detail Cuba's Drone Ties To China, Russia, Iran Amid Debate Over Threat",
-      "link": "https://www.rferl.org/a/cuba-attack-russia-iran-china-drone-intelligence/33931807.html"
-     },
-     {
-      "veiculo": "Al Jazeera",
-      "titulo": "Cuba relying on China to develop drones, US intel assessment claims",
-      "link": "https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report?traffic_source=rss"
-     }
-    ]
-   },
-   {
-    "titulo": "Cuba says drones built at military site bombed by US were strictly for defence",
-    "resumo": "Cuba said on Friday that ​drones manufactured at a military-industrial complex struck by US ‌bombs were intended strictly for defensive purposes, as officials confirmed that at least one of the buildings destroyed in the attack had ​housed a drone manufacturing facility. US President Donald Trump said ​ the strikes were meant to eliminate Cuba’s “offensive drone ⁠and missile programme” and that th",
-    "regiao": "México, América Central e Caribe",
-    "regioes": [
-     "México, América Central e Caribe",
-     "Estados Unidos"
-    ],
-    "tipo": "crise",
-    "ruido": false,
-    "n_veiculos": 2,
-    "veiculos": [
-     "BBC",
-     "Dawn (Paquistão)"
-    ],
-    "locais": 2,
-    "nota": 11.44,
-    "links": [
-     {
-      "veiculo": "BBC World",
-      "titulo": "Cuba says drones targeted in US strikes were for 'defensive' use",
-      "link": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "veiculo": "Dawn (Paquistão)",
-      "titulo": "Cuba says drones built at military site bombed by US were strictly for defence",
-      "link": "https://www.dawn.com/news/2055239/cuba-says-drones-built-at-military-site-bombed-by-us-were-strictly-for-defence"
      }
     ]
    },
@@ -1523,7 +1494,7 @@
      "La Tercera (Chile)"
     ],
     "locais": 1,
-    "nota": 9.74,
+    "nota": 9.73,
     "links": [
      {
       "veiculo": "El País América",
@@ -1583,7 +1554,7 @@
      "The Guardian"
     ],
     "locais": 1,
-    "nota": 9.24,
+    "nota": 9.23,
     "links": [
      {
       "veiculo": "The Guardian",
@@ -1594,6 +1565,53 @@
       "veiculo": "Euronews",
       "titulo": "Raúl Castro says Cuba can 'overcome all obstacles' in first remarks since US attack",
       "link": "https://www.euronews.com/2027/01/01/raul-castro-says-cuba-can-overcome-all-obstacles-in-first-remarks-since-us-attack"
+     }
+    ]
+   },
+   {
+    "titulo": "No habrá doble Hoy No Circula el 2 de enero: suspenden contingencia ambiental en la CDMX y Estado de México",
+    "resumo": "La medida se implementó el primero de enero por la quema de pirotecnia en la capital del país",
+    "regiao": "México, América Central e Caribe",
+    "regioes": [
+     "México, América Central e Caribe"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 1,
+    "veiculos": [
+     "Infobae"
+    ],
+    "locais": 1,
+    "nota": 7.29,
+    "links": [
+     {
+      "veiculo": "Infobae",
+      "titulo": "No habrá doble Hoy No Circula el 2 de enero: suspenden contingencia ambiental en la CDMX y Estado de México",
+      "link": "https://www.infobae.com/mexico/2027/01/02/no-habra-doble-hoy-no-circula-el-2-de-enero-suspenden-contingencia-ambiental-en-la-cdmx-y-estado-de-mexico/"
+     }
+    ]
+   },
+   {
+    "titulo": "7 stories to watch in Mexico in 2027",
+    "resumo": "From tense talks with Washington to a high-stakes election, shorter workweeks and new trains, these are the tests and milestones that could define Mexico’s upcoming year. The post 7 stories to watch in Mexico in 2027 appeared first on Mexico News Daily",
+    "regiao": "México, América Central e Caribe",
+    "regioes": [
+     "México, América Central e Caribe",
+     "Estados Unidos"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 1,
+    "veiculos": [
+     "Mexico News Daily"
+    ],
+    "locais": 1,
+    "nota": 7.29,
+    "links": [
+     {
+      "veiculo": "Mexico News Daily",
+      "titulo": "7 stories to watch in Mexico in 2027",
+      "link": "https://mexiconewsdaily.com/news/mexico-2027-stories-to-watch/"
      }
     ]
    }
@@ -1836,7 +1854,7 @@
      "Global News"
     ],
     "locais": 1,
-    "nota": 6.54,
+    "nota": 6.53,
     "links": [
      {
       "veiculo": "Global News",
@@ -2067,7 +2085,7 @@
      "Observador (Portugal)"
     ],
     "locais": 1,
-    "nota": 8.35,
+    "nota": 8.34,
     "links": [
      {
       "veiculo": "Expresso (Portugal)",
@@ -2224,53 +2242,6 @@
     ]
    },
    {
-    "titulo": "Pope urges peace and salvation for world dominated by 'worship of power'",
-    "resumo": "Pope Leo XIV opened the new year on Friday by calling for peace and salvation for a world dominated by the \"worship of power\" and thirst for technological progress.",
-    "regiao": "Europa central (grandes)",
-    "regioes": [
-     "Europa central (grandes)"
-    ],
-    "tipo": "geral",
-    "ruido": false,
-    "n_veiculos": 5,
-    "veiculos": [
-     "ABC News",
-     "Dawn (Paquistão)",
-     "Euronews",
-     "NPR",
-     "New York Times"
-    ],
-    "locais": 2,
-    "nota": 20.43,
-    "links": [
-     {
-      "veiculo": "NPR",
-      "titulo": "Pope urges peace and salvation for world dominated by 'worship of power'",
-      "link": "https://www.npr.org/2027/01/01/g-s1-162028/pope-new-year-message"
-     },
-     {
-      "veiculo": "New York Times",
-      "titulo": "As Conflicts Rage Globally, Pope Leo XIV Appeals for Peace",
-      "link": "https://www.nytimes.com/2027/01/01/world/europe/pope-peace-day-homily.html"
-     },
-     {
-      "veiculo": "Euronews",
-      "titulo": "Pope urges salvation for world dominated by 'worship of power' in New Year's address",
-      "link": "https://www.euronews.com/2027/01/01/pope-urges-salvation-for-world-dominated-by-worship-of-power-in-new-years-address"
-     },
-     {
-      "veiculo": "ABC News",
-      "titulo": "Pope in New Year's message urges peace for world dominated by 'worship of power'",
-      "link": "https://abcnews.com/International/wireStory/pope-new-years-message-urges-peace-salvation-world-139296418"
-     },
-     {
-      "veiculo": "Dawn (Paquistão)",
-      "titulo": "Pope warns against 'worship of power' in New Year homily",
-      "link": "https://www.dawn.com/news/2055215/pope-warns-against-worship-of-power-in-new-year-homily"
-     }
-    ]
-   },
-   {
     "titulo": "Macron delivers his final New Year's address ahead of departure this spring",
     "resumo": "French President Emmanuel Macron delivered his annual New Year's Eve address on Thursday night, marking his final such speech before leaving office this spring. Simon Moritz looks back at the key moments and messages from his address.",
     "regiao": "Europa central (grandes)",
@@ -2315,6 +2286,47 @@
       "veiculo": "Euronews",
       "titulo": "'History will judge my years in office', French president Emmanuel Macron says in final New Year address",
       "link": "https://www.euronews.com/2027/01/01/history-will-judge-my-years-in-office-french-president-emmanuel-macron-says-in-final-new-y"
+     }
+    ]
+   },
+   {
+    "titulo": "Pope urges peace and salvation for world dominated by 'worship of power'",
+    "resumo": "Pope Leo XIV opened the new year on Friday by calling for peace and salvation for a world dominated by the \"worship of power\" and thirst for technological progress.",
+    "regiao": "Europa central (grandes)",
+    "regioes": [
+     "Europa central (grandes)"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 4,
+    "veiculos": [
+     "ABC News",
+     "Euronews",
+     "NPR",
+     "New York Times"
+    ],
+    "locais": 1,
+    "nota": 15.93,
+    "links": [
+     {
+      "veiculo": "NPR",
+      "titulo": "Pope urges peace and salvation for world dominated by 'worship of power'",
+      "link": "https://www.npr.org/2027/01/01/g-s1-162028/pope-new-year-message"
+     },
+     {
+      "veiculo": "New York Times",
+      "titulo": "As Conflicts Rage Globally, Pope Leo XIV Appeals for Peace",
+      "link": "https://www.nytimes.com/2027/01/01/world/europe/pope-peace-day-homily.html"
+     },
+     {
+      "veiculo": "Euronews",
+      "titulo": "Pope urges salvation for world dominated by 'worship of power' in New Year's address",
+      "link": "https://www.euronews.com/2027/01/01/pope-urges-salvation-for-world-dominated-by-worship-of-power-in-new-years-address"
+     },
+     {
+      "veiculo": "ABC News",
+      "titulo": "Pope in New Year's message urges peace for world dominated by 'worship of power'",
+      "link": "https://abcnews.com/International/wireStory/pope-new-years-message-urges-peace-salvation-world-139296418"
      }
     ]
    },
@@ -2385,7 +2397,7 @@
      "France 24"
     ],
     "locais": 1,
-    "nota": 13.46,
+    "nota": 13.36,
     "links": [
      {
       "veiculo": "Al Jazeera",
@@ -2401,35 +2413,6 @@
       "veiculo": "France 24",
       "titulo": "France hit with travel disruptions as Storm Eric leaves half a million without power",
       "link": "https://www.france24.com/en/france/20270101-france-hit-with-travel-disruptions-as-storm-eric-brings-blast-of-wind-rain-and-snow"
-     }
-    ]
-   },
-   {
-    "titulo": "First European country introduces lifetime cigarette sales ban",
-    "resumo": "The UK has introduced a generational ban that permanently bars anyone born after 2008 from buying cigarettes and other tobacco products Read Full Article at RT.com",
-    "regiao": "Europa central (grandes)",
-    "regioes": [
-     "Europa central (grandes)"
-    ],
-    "tipo": "geral",
-    "ruido": false,
-    "n_veiculos": 2,
-    "veiculos": [
-     "Dawn (Paquistão)",
-     "RT (estatal russa)"
-    ],
-    "locais": 2,
-    "nota": 11.03,
-    "links": [
-     {
-      "veiculo": "RT (estatal russa)",
-      "titulo": "First European country introduces lifetime cigarette sales ban",
-      "link": "https://rt-english.com/news/650885-uk-tobacco-sale-ban/?utm_source=rss&utm_medium=rss&utm_campaign=RSS"
-     },
-     {
-      "veiculo": "Dawn (Paquistão)",
-      "titulo": "Britain becomes first in Europe to enforce generational tobacco sales ban",
-      "link": "https://www.dawn.com/news/2055220/britain-becomes-first-in-europe-to-enforce-generational-tobacco-sales-ban"
      }
     ]
    },
@@ -2552,64 +2535,63 @@
       "link": "https://g1.globo.com/mundo/noticia/2027/01/01/papa-leao-xiv-alerta-contra-a-adoracao-do-poder-em-missa-de-ano-novo.ghtml"
      }
     ]
-   }
-  ],
-  "Índia e Sul da Ásia": [
+   },
    {
-    "titulo": "New Year’s 2027: Celebrations Around the World",
-    "resumo": "See how people across the globe ushered in the new year.",
-    "regiao": "Índia e Sul da Ásia",
+    "titulo": "Latest news bulletin | January 1st, 2027 – Evening",
+    "resumo": "Catch up with the most important stories from around Europe and beyond this January 1st, 2027 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+    "regiao": "Europa central (grandes)",
     "regioes": [
-     "Índia e Sul da Ásia",
-     "África",
      "Europa central (grandes)"
     ],
     "tipo": "geral",
     "ruido": false,
-    "n_veiculos": 6,
+    "n_veiculos": 2,
     "veiculos": [
-     "BBC",
-     "Dawn (Paquistão)",
-     "NBC News",
-     "New York Times",
-     "The Hindu",
-     "Washington Post"
+     "Euronews",
+     "WION (Índia)"
     ],
-    "locais": 3,
-    "nota": 24.99,
+    "locais": 1,
+    "nota": 9.68,
     "links": [
      {
-      "veiculo": "New York Times África",
-      "titulo": "New Year’s 2027: Celebrations Around the World",
-      "link": "https://www.nytimes.com/2026/12/31/world/new-years-2027-celebrations-photos.html"
+      "veiculo": "Euronews",
+      "titulo": "Latest news bulletin | January 1st, 2027 – Evening",
+      "link": "https://www.euronews.com/video/2027/01/01/latest-news-bulletin-january-1st-2027-evening"
      },
      {
-      "veiculo": "Washington Post",
-      "titulo": "See how the world celebrated to welcome in 2027",
-      "link": "https://www.washingtonpost.com/world/2027/01/01/see-how-world-celebrated-welcome-2027/"
+      "veiculo": "WION (Índia)",
+      "titulo": "Entertainment News - Latest Entertainment News, Breaking Entertainment News, Entertainment News Headlines - WION",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9UOVctQ0NTbk9UUVdNVTd3aDd6OG8yQlpxQWltb0xTMUduektJb3VOVzRQcVZaeHFVeHF5WGQ1ODZKNUkwWUFkV3Z1cnc2QQ?oc=5"
      },
      {
-      "veiculo": "NBC News",
-      "titulo": "Watch New Year’s 2027 celebrations from around the world in 3 minutes",
-      "link": "https://www.nbcnews.com/video/watch-new-year-s-2027-celebrations-from-around-the-world-in-3-minutes-276160581656"
+      "veiculo": "Euronews",
+      "titulo": "Latest news bulletin | January 1st, 2027 – Midday",
+      "link": "https://www.euronews.com/video/2027/01/01/latest-news-bulletin-january-1st-2027-midday"
      },
      {
-      "veiculo": "BBC World",
-      "titulo": "In pictures: World rings in new year with spectacular celebrations",
-      "link": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss"
+      "veiculo": "WION (Índia)",
+      "titulo": "World News - Latest World News, Breaking World News, World News Headlines - WION",
+      "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE84SkpGYnNhQzE4N043RkYyS2tKc2ZSOVd0NVAtN0dyZ0dBVTRid2lRbVpqZG9iakQyRmJmM1ZGek0xVHc?oc=5"
      },
      {
-      "veiculo": "Dawn (Paquistão)",
-      "titulo": "In pictures: How people around the world welcomed 2027",
-      "link": "https://www.dawn.com/news/2055204/in-pictures-how-people-around-the-world-welcomed-2027"
+      "veiculo": "WION (Índia)",
+      "titulo": "Defence Pulse News - Latest Defence Pulse News, Breaking Defence Pulse News, Defence Pulse News Headlines - WION",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8xVmdmVFIxMHR1SlJzOXljZEk4cEltRWZ5X0w2RE9uWmFMRHFsLWs3aUlNZXRPZGI5TXVHb2g0YnE4anAwM2NEV0ZPU2FJZw?oc=5"
      },
      {
-      "veiculo": "The Hindu",
-      "titulo": "New Year celebrations Highlights: World welcomes 2027 with hopes and reflection",
-      "link": "https://www.thehindu.com/news/international/new-year-celebrations-across-world-2027/article71876204.ece"
+      "veiculo": "Euronews",
+      "titulo": "Latest news bulletin | January 1st, 2027 – Morning",
+      "link": "https://www.euronews.com/video/2027/01/01/latest-news-bulletin-january-1st-2027-morning"
+     },
+     {
+      "veiculo": "WION (Índia)",
+      "titulo": "Trending News - Latest Trending News, Breaking Trending News, Trending News Headlines - WION",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFAwa0lIb0Q1RE53b2ltY19saHpHNXk3RG5WRy01MkRMUEQyTG52VTI2UlVQQzNqZGUtZkx3THlMMHR3ck5nOEFv?oc=5"
      }
     ]
-   },
+   }
+  ],
+  "Índia e Sul da Ásia": [
    {
     "titulo": "Avalanches kill dozens in the Indian Himalayas",
     "resumo": "Dozens of people have died or gone missing after avalanches buried a remote village in the Gurez valley this week.",
@@ -2714,31 +2696,31 @@
     ]
    },
    {
-    "titulo": "Deep snow, bad weather hamper rescue efforts at avalanche site in occupied Kashmir",
-    "resumo": "Deep snow and freezing temperatures are hampering rescue efforts in a remote avalanche-hit village in India-occupied Kashmir, an Indian army official said on Friday, as more bodies were recovered and people from nearby areas were evacuated. At least 65 people were killed by the massive avalanche that buried GG Sheikh village in the Himalayan Gurez Valley, federal minister Jitendra Singh said on Th",
+    "titulo": "Two children among seven burnt alive in Andhra Pradesh after truck collides with cars - WION",
+    "resumo": "Two children among seven burnt alive in Andhra Pradesh after truck collides with cars WION",
     "regiao": "Índia e Sul da Ásia",
     "regioes": [
      "Índia e Sul da Ásia"
     ],
-    "tipo": "crise",
+    "tipo": "geral",
     "ruido": false,
     "n_veiculos": 2,
     "veiculos": [
-     "Dawn (Paquistão)",
-     "The Guardian"
+     "The Hindu",
+     "WION (Índia)"
     ],
     "locais": 2,
-    "nota": 11.05,
+    "nota": 9.97,
     "links": [
      {
-      "veiculo": "Dawn (Paquistão)",
-      "titulo": "Deep snow, bad weather hamper rescue efforts at avalanche site in occupied Kashmir",
-      "link": "https://www.dawn.com/news/2055228/deep-snow-bad-weather-hamper-rescue-efforts-at-avalanche-site-in-occupied-kashmir"
+      "veiculo": "WION (Índia)",
+      "titulo": "Two children among seven burnt alive in Andhra Pradesh after truck collides with cars - WION",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPd29ITF80YVlCeGxGZzB1NnAtcmtJTjVqNTBPeXZXaWZIWWN0UmZ2ckFHTEFZWWYtTTlKMTZ6cXQtMU8xQ3dsZGJYYV9GZ2hCWmN3OXBId1hGWnROWEF5cG5pNnJjeFAzTUdjUWk3c0VhZW0zOFlNVkpXVFkzR2pHZGh5NkFuUVpOLUVfNmM5UGhjZEtzQm5fVlZHdnNXOFV4cmV2YXk2ZWNvUW5pRVpkVk1SYlNyVjBuWXpFa2FZYmRSV2J2b2J6SXd5eFl1OGPSAdQBQVVfeXFMTWVoYXJXYWh0am9SbmJub1lieEVuclVjSDJkWWJ2eG5kODhtZmJmMUJkNTZSbTUxVjlaX1EtT3J2WGFTUTlLWU1mdkpSYkJtUFpfaXVSdXZodnh0MmhQWk85ZXJuUDQ4T0tXaXMzQzhzNHoxY0FqN2ozdUt6MXB2TWhZbERsdG5JZ2l1blZHdHNxV0hVSk5ISWhsSHhrd1lKLTQ1aGFTemc4NzVYSk00Z2JZU1NZdVB3MkZVa0h0OXo0X3BjV2RjTFhvWXJfYXY5QmRpc28?oc=5"
      },
      {
-      "veiculo": "The Guardian",
-      "titulo": "Deep snow hampers rescue efforts in avalanche-hit Kashmir region",
-      "link": "https://www.theguardian.com/world/2027/jan/01/rescue-efforts-avalanche-gund-gul-sheikh-kashmir"
+      "veiculo": "The Hindu",
+      "titulo": "Seven people burnt alive as container lorry crushes two cars in Sri Sathya Sai district of Andhra Pradesh",
+      "link": "https://www.thehindu.com/news/national/andhra-pradesh/seven-people-burnt-alive-as-container-lorry-crushes-two-cars-in-sri-sathya-sai-district-of-andhra-pradesh/article71880250.ece"
      }
     ]
    },
@@ -2779,7 +2761,7 @@
      "The Hindu"
     ],
     "locais": 1,
-    "nota": 7.2,
+    "nota": 7.19,
     "links": [
      {
       "veiculo": "The Hindu",
@@ -2858,8 +2840,32 @@
     ]
    },
    {
-    "titulo": "National cybersecurity capabilities must be aligned with modern requirements, PM says",
-    "resumo": "Prime Minister Shehbaz Sharif on Friday called for national cybersecurity capabilities to be brought in line with modern requirements amid emerging digital threats. The premier made the remarks while chairing an important meeting on cybersecurity, according to a statement by the Prime Minister’s Office (PMO). A briefing also took place on measures put in place by the newly-created Cybersecurity Ta",
+    "titulo": "Bank of Maharashtra 92.54cr cyber fraud: Indian woman shared account details with Chinese nationals in exchange for crypto - WION",
+    "resumo": "Bank of Maharashtra 92.54cr cyber fraud: Indian woman shared account details with Chinese nationals in exchange for crypto WION",
+    "regiao": "Índia e Sul da Ásia",
+    "regioes": [
+     "Índia e Sul da Ásia",
+     "China e Leste da Ásia"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 1,
+    "veiculos": [
+     "WION (Índia)"
+    ],
+    "locais": 1,
+    "nota": 6.88,
+    "links": [
+     {
+      "veiculo": "WION (Índia)",
+      "titulo": "Bank of Maharashtra 92.54cr cyber fraud: Indian woman shared account details with Chinese nationals in exchange for crypto - WION",
+      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOZ1JKRlpaZDdXTHRSWkE1YnZTWFFyQktWMVZmVTlmV19BcHZRVDN5SC1fenNUTDBFLVFPLVBVTDRKdHp2LVVCdGFQTlJaM2ZSbl9xSmFDb0pEUkRoby1keFVYNzNZUGZBa3BvNVUwcnB6MFlhMUhqN2s1cUExcm5kZ2k0MXZqYW5JQTFPYnFvTTZ0Ml95Wkc4NnpEMndDZ2x3U2g5Q3RIdnEyZldfcFQ1RmJzQUpDcW8zYjM4RWI3LVUtUm9WRTlyNFJCanpGaTBkWEYwaGdfaVJKSGswaDBhc3NjT2ZQYWNFZUJZS1ZoSXZXdWpobGY0SkNRQzVEYm_SAYQCQVVfeXFMTURPbEJOd1pjQ2E5Tjl1VC1jMTlnTGZ4NFN2NjRkNEdDX0NELXdQaUFLNmNhN01QOGNNczVrZnFuenJYZkFPaWR4VjJuOThmMmlIN08xNExPelJMNjNYY1VYdGRDZEJheEx4azdXTjYxYnlhb19UekFuMFBLWGdLRktWMVhXQkNlMjBxUXowRUxyS3FkY1F0Zl82X0hxRk9fdjV5LXBnWVRza0FxTzZva3dVZmRoZzBTZTJLUUt1QUNHOXpfYzBKWmJrYU9KdFJFT1cteTRXSHlLZ0xuNG1jVk9DLTc1eXNnRzhDM3BVcGNVb2tEbTg4S2V4WnNZTmNiQW1wOFc?oc=5"
+     }
+    ]
+   },
+   {
+    "titulo": "SBI data theft case: Maharashtra Cyber arrests 20-year-old polytechnic student from Madhya Pradesh",
+    "resumo": "The accused allegedly operated a Telegram channel named ‘Scam Privately’ and circulated compromised SBI customer data among cybercriminals; second arrest in the case so far",
     "regiao": "Índia e Sul da Ásia",
     "regioes": [
      "Índia e Sul da Ásia"
@@ -2868,15 +2874,15 @@
     "ruido": false,
     "n_veiculos": 1,
     "veiculos": [
-     "Dawn (Paquistão)"
+     "The Hindu"
     ],
     "locais": 1,
-    "nota": 6.97,
+    "nota": 6.86,
     "links": [
      {
-      "veiculo": "Dawn (Paquistão)",
-      "titulo": "National cybersecurity capabilities must be aligned with modern requirements, PM says",
-      "link": "https://www.dawn.com/news/2055209/national-cybersecurity-capabilities-must-be-aligned-with-modern-requirements-pm-says"
+      "veiculo": "The Hindu",
+      "titulo": "SBI data theft case: Maharashtra Cyber arrests 20-year-old polytechnic student from Madhya Pradesh",
+      "link": "https://www.thehindu.com/news/national/sbi-data-theft-case-maharashtra-cyber-arrests-20-year-old-polytechnic-student-from-madhya-pradesh/article71880729.ece"
      }
     ]
    }
@@ -3156,6 +3162,36 @@
   ],
   "Sudeste Asiático e Oceania": [
    {
+    "titulo": "Keralam govt. sparks controversy by marking Ayodhya temple consecration day on State calendar",
+    "resumo": "Critics say the move signals a shift toward Hindutva alignment under Chief Minister V. D. Satheesan, prompting calls for an explanation from national Congress leadership and a possible reissue of the calendar.",
+    "regiao": "Sudeste Asiático e Oceania",
+    "regioes": [
+     "Sudeste Asiático e Oceania",
+     "Índia e Sul da Ásia"
+    ],
+    "tipo": "geral",
+    "ruido": false,
+    "n_veiculos": 2,
+    "veiculos": [
+     "The Hindu",
+     "WION (Índia)"
+    ],
+    "locais": 2,
+    "nota": 9.59,
+    "links": [
+     {
+      "veiculo": "The Hindu",
+      "titulo": "Keralam govt. sparks controversy by marking Ayodhya temple consecration day on State calendar",
+      "link": "https://www.thehindu.com/news/national/kerala/keralam-govt-sparks-controversy-by-marking-ayodhya-temple-consecration-day-on-state-calendar/article71881122.ece"
+     },
+     {
+      "veiculo": "WION (Índia)",
+      "titulo": "Ex-Australian minister sparks 9/11 controversy - WION",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObmp3Tzdpdzc3MWZfc1UyelZRcDJkTnZPczVxUkstbzdOdzQ4UVFBYnlPbVdEcWVOS3V1U1FmNGdFXzRQNUltelM2NFlQMW92WHBFZ21DSzk2VkZIQWhtQ3JWR09BZ1FyX21ORXU5TkZCOFJRcHZNR1RQNW5WaDVtSHhiYzJyYVQ2SmFIb0NBbVl1ZzJmX1HSAZsBQVVfeXFMTmRRRE1wdEZGWmU4cGdGMFVxZnAwTUhOeWNpa2l1R2wxY3JlSTNZNHNOVEdmUHJoMnJTU2dGSUF0V0EwRmktWjhGWFNEQlc1Q2hJWnRZVHBMckdnTUJkcDJHQV9BR014c1Q1TkozZkw5TzJkbThrMjNXM1Awb1V3YklBYy11OG9xRGY0V05XWnZJVUVVcUFpYUs5ajA?oc=5"
+     }
+    ]
+   },
+   {
     "titulo": "Flash floods hit Indonesia’s Sulawesi island, leaving at least 4 dead and 13 missing",
     "resumo": "Disaster officials say flash floods triggered by heavy rains have killed at least four people and left 13 others missing on Indonesia’s Sulawesi island",
     "regiao": "Sudeste Asiático e Oceania",
@@ -3314,7 +3350,7 @@
      "South China Morning Post"
     ],
     "locais": 1,
-    "nota": 4.66,
+    "nota": 4.65,
     "links": [
      {
       "veiculo": "South China Morning Post",
@@ -3936,7 +3972,7 @@
      "Kyiv Independent"
     ],
     "locais": 1,
-    "nota": 6.26,
+    "nota": 6.25,
     "links": [
      {
       "veiculo": "Kyiv Independent",
@@ -4197,6 +4233,35 @@
     ]
    },
    {
+    "titulo": "Virginia governor declares state of emergency to tackle cyber threats",
+    "resumo": "Abigail Spanberger makes Virginia fifth state to move to combat AI-powered attacks on agencies in past month Virginia’s governor, Abigail Spanberger, has declared a state of emergency in response to “escalating cyber threats”, making it the fifth state in the US to combat AI-powered attacks on government agencies in the past month. The Democrat issued the declaration on 31 December, and stated in ",
+    "regiao": "Estados Unidos",
+    "regioes": [
+     "Estados Unidos"
+    ],
+    "tipo": "crise",
+    "ruido": false,
+    "n_veiculos": 2,
+    "veiculos": [
+     "The Guardian",
+     "WION (Índia)"
+    ],
+    "locais": 2,
+    "nota": 11.01,
+    "links": [
+     {
+      "veiculo": "The Guardian EUA",
+      "titulo": "Virginia governor declares state of emergency to tackle cyber threats",
+      "link": "https://www.theguardian.com/us-news/2027/jan/01/virginia-state-of-emergency-cyber-threats"
+     },
+     {
+      "veiculo": "WION (Índia)",
+      "titulo": "America under cyberattack? Virginia becomes fifth US state in a month to declare emergency over AI threats - WION",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOa18xRG8wXzFOS2FabnFoemlxUEwzeTVKZFhYR1pWLTZseEdveWczTjBoVWFWZ1RvLTJzWjIxYU92cFJPNXNiUU1FNkptRDdEUnZpNnpLV1BSX1J0azh1Z0xSVE1IZ1NBVFk2ZGgybnBrTldaQ0p1XzZrZVV2Y0M1U2JkbGZCMVI4cXpiM0NNWmVEOFhIc3BKLTVzLUtxbE5QUS1hblo0Z3dhLWs2cEk3WVdKY1NNRXFEdTBGQkN0aE9FMmh1ZVpMVzJnRVlqS2JsRm1pcXljUzlyenJwV29aLWdSY9IB6AFBVV95cUxObzlJYzZkaHJKYzlOcDcxOFQxbVhOa29RRkE2Nm9XVXAwbHMwU2NJOGN1SndsYnVsMzQ5VzJEaXZtTTFIWU1XaTZaLWI1SkU0OGFDcU01Y3NndmhXZXVoYkdXZWVmZ3QzQkhIdUpJdU5GcXkxV3BsQk1QenlZYm4tTG5jdjNTTkd0blM4SkRJa1ZldjN4TFZjOHF3OC00Nm54SFdpejliVVZ0bDNJS01IUmg0UjB5cWpaTGxteWhhVjlJbDNtUGZySnJCWmdDTFRlNXd4X29yMFNoYklacktGMmZMWkV2Z3RI?oc=5"
+     }
+    ]
+   },
+   {
     "titulo": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
     "resumo": "Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history.",
     "regiao": "Estados Unidos",
@@ -4211,7 +4276,7 @@
      "The Guardian"
     ],
     "locais": 2,
-    "nota": 10.69,
+    "nota": 10.68,
     "links": [
      {
       "veiculo": "BBC World",
@@ -4276,7 +4341,7 @@
      "Folha Mundo"
     ],
     "locais": 1,
-    "nota": 10.39,
+    "nota": 10.38,
     "links": [
      {
       "veiculo": "BBC News Brasil",
@@ -4335,7 +4400,7 @@
      "La Tercera (Chile)"
     ],
     "locais": 2,
-    "nota": 9.93,
+    "nota": 9.92,
     "links": [
      {
       "veiculo": "La Jornada",
@@ -4346,35 +4411,6 @@
       "veiculo": "La Tercera (Chile)",
       "titulo": "Trump vuelve a reunir a su equipo de seguridad nacional para evaluar una nueva ofensiva militar contra Irán",
       "link": "https://www.latercera.com/mundo/noticia/trump-vuelve-a-reunir-a-su-equipo-de-seguridad-nacional-para-evaluar-una-nueva-ofensiva-militar-contra-iran/"
-     }
-    ]
-   },
-   {
-    "titulo": "California top court rejects Newsom bid to commute hundreds of death sentences",
-    "resumo": "The California Supreme Court on Thursday denied Governor Gavin Newsom’s request to commute hundreds of death sentences in the state, according to a letter to the governor from its top judge. Newsom said in November he was commuting all death sentences across California to life imprisonment, renewing the spotlight on the death penalty in the United States, one of the few wealthy countries to retain",
-    "regiao": "Estados Unidos",
-    "regioes": [
-     "Estados Unidos"
-    ],
-    "tipo": "crise",
-    "ruido": false,
-    "n_veiculos": 2,
-    "veiculos": [
-     "South China Morning Post",
-     "The Guardian"
-    ],
-    "locais": 2,
-    "nota": 9.77,
-    "links": [
-     {
-      "veiculo": "The Guardian",
-      "titulo": "California supreme court blocks Newsom’s mass commutations for death row inmates",
-      "link": "https://www.theguardian.com/us-news/2027/jan/01/california-supreme-court-gavin-newsom-mass-commutations-death-row"
-     },
-     {
-      "veiculo": "South China Morning Post",
-      "titulo": "California top court rejects Newsom bid to commute hundreds of death sentences",
-      "link": "https://www.scmp.com/news/world/united-states-canada/article/3380021/california-top-court-rejects-newsom-bid-commute-hundreds-death-sentences"
      }
     ]
    }
@@ -4618,10 +4654,10 @@
   "México, América Central e Caribe": 117,
   "Canadá": 17,
   "Europa além do centro": 105,
-  "Europa central (grandes)": 122,
-  "Índia e Sul da Ásia": 91,
-  "China e Leste da Ásia": 66,
-  "Sudeste Asiático e Oceania": 8,
+  "Europa central (grandes)": 119,
+  "Índia e Sul da Ásia": 75,
+  "China e Leste da Ásia": 67,
+  "Sudeste Asiático e Oceania": 9,
   "Oriente Médio": 153,
   "Rússia e Ásia Central": 15,
   "Estados Unidos": 95,
@@ -4659,9 +4695,9 @@
   {
    "veiculo": "WION (Índia)",
    "regiao": "Mundo",
-   "recentes": 0,
-   "erro": "HTTPError: HTTP Error 404: Not Found",
-   "url": "https://www.wionews.com/feeds/world/rss.xml"
+   "recentes": 23,
+   "erro": "",
+   "url": "https://news.google.com/rss/search?q=site:wionews.com+when:2d&hl=en-IN&gl=IN&ceid=IN:en"
   },
   {
    "veiculo": "Deutsche Welle",
@@ -5016,8 +5052,8 @@
   {
    "veiculo": "Dawn (Paquistão)",
    "regiao": "Índia e Sul da Ásia",
-   "recentes": 26,
-   "erro": "",
+   "recentes": 0,
+   "erro": "HTTPError: HTTP Error 403: Forbidden",
    "url": "https://www.dawn.com/feeds/home"
   },
   {
@@ -5177,8 +5213,8 @@
   {
    "veiculo": "Le Monde diplomatique",
    "regiao": "Mundo",
-   "recentes": 4,
-   "erro": "",
+   "recentes": 0,
+   "erro": "URLError: <urlopen error [Errno 101] Network is unreachable>",
    "url": "https://www.monde-diplomatique.fr/rss/"
   },
   {
